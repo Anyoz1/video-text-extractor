@@ -1,0 +1,33 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Input:** JSON-like data containing `video_id`, `chunk_id`, `start`, `end`, `audio_segments` (empty), `readable_ocr_snippets` (two OCR snippets), `extracted_entities` (phones, urls, telegram, banks, amounts, promo_codes), `risk_signals` (empty).
+    *   **Constraints:** Respond in plain text, no JSON. Extract useful claims, entities, risk signals, and timestamped evidence. Do not translate Russian/Kazakh. Do not invent facts. Use only supplied ASR/readable OCR evidence.
+
+2.  **Analyze the Input Data:**
+    *   `video_id`: "1043980681"
+    *   `chunk_id`: 2
+    *   `start`: 14.0
+    *   `end`: 16.0
+    *   `audio_segments`: [] (Empty)
+    *   `readable_ocr_snippets`:
+        *   Snippet 1 (start: 14.0, end: 14.0):
+            *   Text: "cnrivhuozv@outlook.com ЮРИЙ ЛИ $ТОР_РИВАМИОА К Сегодня 13:3 Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top e abbW.tOp Updated 2 hours ago Domain Information Domair abbw.top Registrar JIANGSU BANGNING SCIENCE TECHNOLOGY CO. САЙ Expires Ог 2024-06-30 ЙЕ ӨЗДЕРІН КАЗПОШТАМЫЗ ДЕП Registrant Contact State guizhou"
+        *   Snippet 2 (start: 16.0, end: 16.0):
+            *   Text: "<ө ey cnriuvhuozv@outlook.com ЮРИЙ ЛИ STOP_PIRAMIDAKZ Сегодня Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top abbW.tOp Updated 2 hours ago Dom e, 7*’77 й В OHbIH АТЫНА ПАКЕТ КЕЛДІ ДЕЙДІ,/ Registrar JIANGSU BANGNING SCIENCE TECHNOLOGY CO. LTD Registered Ог 2023-06-30 Expires Ог 2024-06-30 БАИТ а ғ Вр ЗАРЕГИСТРИРОВАН В ГУИЧЖОУ, КИТАЙ ЗЬ ыы State guizhou"
+    *   `extracted_entities`:
+        *   phones: []
+        *   urls: ["outlook.com", "https://postkz.abbw.top", "rory.ns.cloudflare.com"]
+        *   telegram: []
+        *   banks: []
+        *   amounts: []
+        *   promo_codes: []
+    *   `risk_signals`: [] (Empty in input, but I need to analyze based on content).
+
+3.  **Identify Claims & Entities:**
+    *   **Email:** cnrivhuozv@outlook.com (appears in both snippets).
+    *   **Name:** ЮРИЙ ЛИ (Yuriy Li) (appears in both snippets).
+    *   **Message Content:** "КАЗАКСТАН ПОШТАСЫ: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top" (Kazakhstan Post: Your package arrived at the warehouse and delivery was temporarily suspended because there is no address on the package. Update: https://postkz.abbw.top).
+    *   **URL:** https://postkz.abb

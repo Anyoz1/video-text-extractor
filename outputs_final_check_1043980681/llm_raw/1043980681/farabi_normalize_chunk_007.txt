@@ -1,0 +1,28 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+    *   **Input:** JSON data containing audio segments, OCR snippets, and extracted entities (mostly empty).
+    *   **Content:** A warning about pyramid schemes, scam links, and financial data protection.
+
+2.  **Analyze the Input Data:**
+    *   **Audio:**
+        *   Segment 1 (60.14-65.14): "Уважаемый друзья, пожалуйста, не проходите ни по каким ссылкам от неизвестных источников," (Dear friends, please do not click on any links from unknown sources,)
+        *   Segment 2 (65.14-71.14): "и тогда вы убережете свой персональный информацию и данные в вашей деньги будут сохраненности." (and then you will protect your personal information and data in your money will be preserved.) -> *Note: "в вашей деньги будут сохраненности" is likely ASR error. Should be "и ваши деньги будут в безопасности" or similar. "сохраненности" is not standard Russian. "персональный информацию" is grammatically incorrect (should be "информацию").*
+    *   **OCR:**
+        *   Text: "STOP_PIRAMIDA.KZ" (Repeated)
+        *   Text: "stop_piramida.kz 26 ы 'А -\"1 публикации подписчики ПОДПИСКИ І Ли Юрий 00 ABTOP ЦИФРОВОГО KOHTEHTA 7070 ФРАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ и НЕТОЛЬКО@ K ГОЙ БЕСПЛАТНЫЕ КОНСУЛЬТАЦИИИ ещё T taplink.cc/stoppiramidakz ABTOP 16 х^ х х^ КІЛІШНЕБЕШЕШІ, 33 АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ. ОПРОЕКТЕ (=l а БТӨР оНУ e Й --о AN ey БЕСІРЕДЕЛ М 00 с бе ЫЛс БШЫТАЛТЕЕ р”дспэ.пв“кдд РАСПАКОВКА ү) INVESTGURU WOMAN INVEST ре 7Е/ N Y S"
+        *   *Observation:* This OCR text is very messy, likely from a video overlay or a screenshot of a profile page. It contains Kazakh text ("КІЛІШНЕБЕШЕШІ", "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ"), Russian text ("ФИНАНСОВЫХ ПИРАМИД", "МОШЕННИКОВ"), and some garbled characters.
+        *   *Key URL:* `taplink.cc/stoppiramidakz` (OCR has `stoppiramidakz`, likely correct).
+        *   *Key Domain:* `STOP_PIRAMIDA.KZ` (OCR has `STOP_PIRAMIDA.KZ` and `stop_piramida.kz`).
+        *   *Key Name:* "Юрий" (likely the author/channel name).
+        *   *Key Phrase:* "РАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И МОШЕННИКОВ" (Unpacking financial pyramids and scammers).
+        *   *Kazakh Text:* "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ" (This looks like "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ" -> "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ" is likely "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ" -> "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ" -> "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙС

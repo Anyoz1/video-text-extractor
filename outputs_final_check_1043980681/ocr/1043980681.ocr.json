@@ -1,0 +1,4300 @@
+{
+  "video_id": "1043980681",
+  "frames": [
+    {
+      "frame": "frame_000001_0.00.jpg",
+      "timestamp": 0.0,
+      "text": "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ. ) БҰЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ. БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН. B 3Т0М ВИДЕОРОЛИКЕ ИСПОЛЬЗУЮТСЯ ДАННЫЕ ИВИЗУАЛЬНЫЕ МАТЕРИАЛЫ ИЗ ОТКРЫТЫХ ИСТОЧНИКОВ ДЛЯ ИНФОРМАЦИОННОГО ОБЗОРА И КРИТИКИ. ДАННЫЙ РОЛИК НЕ НОСИТ ЦЕЛИ МОНЕТИЗАЦИИ ИЛИ КОММЕРЧЕСКОЙ ВЫГОДЫ. ДАННЫЙ РОЛИК НАПРАВЛЕН НА ПОВЫШЕНИЕ ОСВЕДОМЛЕННОСТИ О ПРИНИМАЕМЫХ ФИНАНСОВЫХ РЕШЕНИЯХ. THIS VIDED USES ОАТА АМО VISUAL MATERIALS FROM ОРЕМ SOURCES FOR INFORMATIONAL REVIEW AND CRITICISM. THIS VIDEO IS NOT INTENDED FOR MONETIZATION ОВ COMMERCIAL GAIN, THIS VIDED IS AIMED AT RAISING AWARENESS ABOUT FINANCIAL DECISIONS.",
+      "items": [
+        {
+          "text": "БҰЛ",
+          "confidence": 0.87
+        },
+        {
+          "text": "БЕЙНЕРОЛИКТЕ",
+          "confidence": 0.7911
+        },
+        {
+          "text": "АҚПАРАТТЫҚ",
+          "confidence": 0.8667
+        },
+        {
+          "text": "ШОЛУ",
+          "confidence": 0.8758
+        },
+        {
+          "text": "МЕН",
+          "confidence": 0.9163
+        },
+        {
+          "text": "СЫН",
+          "confidence": 0.8723
+        },
+        {
+          "text": "ҮШІН",
+          "confidence": 0.9205
+        },
+        {
+          "text": "АШЫК",
+          "confidence": 0.774
+        },
+        {
+          "text": "КӨЗДЕРДЕН",
+          "confidence": 0.9264
+        },
+        {
+          "text": "АЛЫНҒАН",
+          "confidence": 0.9322
+        },
+        {
+          "text": "ДЕРЕКТЕР",
+          "confidence": 0.9262
+        },
+        {
+          "text": "МЕН",
+          "confidence": 0.9328
+        },
+        {
+          "text": "ВИЗУАЛДЫ",
+          "confidence": 0.9028
+        },
+        {
+          "text": "МАТЕРИАЛДАР",
+          "confidence": 0.9201
+        },
+        {
+          "text": "ПАЙДАЛАНЫЛАДЫ.",
+          "confidence": 0.8921
+        },
+        {
+          "text": ")",
+          "confidence": 0.6977
+        },
+        {
+          "text": "БҰЛ",
+          "confidence": 0.9287
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.8126
+        },
+        {
+          "text": "КОММЕРЦИЯЛЫҚ",
+          "confidence": 0.7846
+        },
+        {
+          "text": "ПАЙДАНЫ",
+          "confidence": 0.9229
+        },
+        {
+          "text": "КӨЗДЕМЕЙДІ.",
+          "confidence": 0.7913
+        },
+        {
+          "text": "БҰЛ",
+          "confidence": 0.9253
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.9129
+        },
+        {
+          "text": "ҚАРЖЫЛЫҚ",
+          "confidence": 0.9186
+        },
+        {
+          "text": "ШЕШІМДЕР",
+          "confidence": 0.9103
+        },
+        {
+          "text": "ТУРАЛЫ",
+          "confidence": 0.93
+        },
+        {
+          "text": "МАҒЛҰМАТТЫ",
+          "confidence": 0.8791
+        },
+        {
+          "text": "АРТТЫРУҒА",
+          "confidence": 0.781
+        },
+        {
+          "text": "БАҒЫТТАЛҒАН.",
+          "confidence": 0.8978
+        },
+        {
+          "text": "B",
+          "confidence": 0.9323
+        },
+        {
+          "text": "3Т0М",
+          "confidence": 0.7521
+        },
+        {
+          "text": "ВИДЕОРОЛИКЕ",
+          "confidence": 0.8569
+        },
+        {
+          "text": "ИСПОЛЬЗУЮТСЯ",
+          "confidence": 0.8569
+        },
+        {
+          "text": "ДАННЫЕ",
+          "confidence": 0.9258
+        },
+        {
+          "text": "ИВИЗУАЛЬНЫЕ",
+          "confidence": 0.8927
+        },
+        {
+          "text": "МАТЕРИАЛЫ",
+          "confidence": 0.9266
+        },
+        {
+          "text": "ИЗ",
+          "confidence": 0.8252
+        },
+        {
+          "text": "ОТКРЫТЫХ",
+          "confidence": 0.7447
+        },
+        {
+          "text": "ИСТОЧНИКОВ",
+          "confidence": 0.7447
+        },
+        {
+          "text": "ДЛЯ",
+          "confidence": 0.8297
+        },
+        {
+          "text": "ИНФОРМАЦИОННОГО",
+          "confidence": 0.8919
+        },
+        {
+          "text": "ОБЗОРА",
+          "confidence": 0.8948
+        },
+        {
+          "text": "И",
+          "confidence": 0.9106
+        },
+        {
+          "text": "КРИТИКИ.",
+          "confidence": 0.8647
+        },
+        {
+          "text": "ДАННЫЙ",
+          "confidence": 0.904
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.8665
+        },
+        {
+          "text": "НЕ",
+          "confidence": 0.9317
+        },
+        {
+          "text": "НОСИТ",
+          "confidence": 0.8112
+        },
+        {
+          "text": "ЦЕЛИ",
+          "confidence": 0.8112
+        },
+        {
+          "text": "МОНЕТИЗАЦИИ",
+          "confidence": 0.8925
+        },
+        {
+          "text": "ИЛИ",
+          "confidence": 0.9179
+        },
+        {
+          "text": "КОММЕРЧЕСКОЙ",
+          "confidence": 0.8091
+        },
+        {
+          "text": "ВЫГОДЫ.",
+          "confidence": 0.9007
+        },
+        {
+          "text": "ДАННЫЙ",
+          "confidence": 0.8501
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.9304
+        },
+        {
+          "text": "НАПРАВЛЕН",
+          "confidence": 0.9043
+        },
+        {
+          "text": "НА",
+          "confidence": 0.6401
+        },
+        {
+          "text": "ПОВЫШЕНИЕ",
+          "confidence": 0.6401
+        },
+        {
+          "text": "ОСВЕДОМЛЕННОСТИ",
+          "confidence": 0.8284
+        },
+        {
+          "text": "О",
+          "confidence": 0.8952
+        },
+        {
+          "text": "ПРИНИМАЕМЫХ",
+          "confidence": 0.9055
+        },
+        {
+          "text": "ФИНАНСОВЫХ",
+          "confidence": 0.886
+        },
+        {
+          "text": "РЕШЕНИЯХ.",
+          "confidence": 0.8388
+        },
+        {
+          "text": "THIS",
+          "confidence": 0.8899
+        },
+        {
+          "text": "VIDED",
+          "confidence": 0.6835
+        },
+        {
+          "text": "USES",
+          "confidence": 0.9168
+        },
+        {
+          "text": "ОАТА",
+          "confidence": 0.8228
+        },
+        {
+          "text": "АМО",
+          "confidence": 0.795
+        },
+        {
+          "text": "VISUAL",
+          "confidence": 0.9209
+        },
+        {
+          "text": "MATERIALS",
+          "confidence": 0.9226
+        },
+        {
+          "text": "FROM",
+          "confidence": 0.9249
+        },
+        {
+          "text": "ОРЕМ",
+          "confidence": 0.9159
+        },
+        {
+          "text": "SOURCES",
+          "confidence": 0.8594
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9271
+        },
+        {
+          "text": "INFORMATIONAL",
+          "confidence": 0.8566
+        },
+        {
+          "text": "REVIEW",
+          "confidence": 0.8586
+        },
+        {
+          "text": "AND",
+          "confidence": 0.9286
+        },
+        {
+          "text": "CRITICISM.",
+          "confidence": 0.7296
+        },
+        {
+          "text": "THIS",
+          "confidence": 0.899
+        },
+        {
+          "text": "VIDEO",
+          "confidence": 0.8386
+        },
+        {
+          "text": "IS",
+          "confidence": 0.9327
+        },
+        {
+          "text": "NOT",
+          "confidence": 0.9225
+        },
+        {
+          "text": "INTENDED",
+          "confidence": 0.9251
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9065
+        },
+        {
+          "text": "MONETIZATION",
+          "confidence": 0.9065
+        },
+        {
+          "text": "ОВ",
+          "confidence": 0.9119
+        },
+        {
+          "text": "COMMERCIAL",
+          "confidence": 0.8877
+        },
+        {
+          "text": "GAIN,",
+          "confidence": 0.4113
+        },
+        {
+          "text": "THIS",
+          "confidence": 0.8788
+        },
+        {
+          "text": "VIDED",
+          "confidence": 0.5529
+        },
+        {
+          "text": "IS",
+          "confidence": 0.933
+        },
+        {
+          "text": "AIMED",
+          "confidence": 0.877
+        },
+        {
+          "text": "AT",
+          "confidence": 0.9329
+        },
+        {
+          "text": "RAISING",
+          "confidence": 0.8829
+        },
+        {
+          "text": "AWARENESS",
+          "confidence": 0.8758
+        },
+        {
+          "text": "ABOUT",
+          "confidence": 0.9067
+        },
+        {
+          "text": "FINANCIAL",
+          "confidence": 0.9216
+        },
+        {
+          "text": "DECISIONS.",
+          "confidence": 0.8897
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000002_2.00.jpg",
+      "timestamp": 2.0,
+      "text": "С Е 572 | e , (0ОТАР, БІЗ БҮГІН ФИШИНГ ТАҚЫРЫБЫН",
+      "items": [
+        {
+          "text": "С",
+          "confidence": 0.2477
+        },
+        {
+          "text": "Е",
+          "confidence": 0.3068
+        },
+        {
+          "text": "572",
+          "confidence": 0.6145
+        },
+        {
+          "text": "|",
+          "confidence": 0.8037
+        },
+        {
+          "text": "e",
+          "confidence": 0.4144
+        },
+        {
+          "text": ",",
+          "confidence": 0.5406
+        },
+        {
+          "text": "(0ОТАР,",
+          "confidence": 0.0903
+        },
+        {
+          "text": "БІЗ",
+          "confidence": 0.8285
+        },
+        {
+          "text": "БҮГІН",
+          "confidence": 0.9088
+        },
+        {
+          "text": "ФИШИНГ",
+          "confidence": 0.7285
+        },
+        {
+          "text": "ТАҚЫРЫБЫН",
+          "confidence": 0.8556
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000003_4.00.jpg",
+      "timestamp": 4.0,
+      "text": "% _ PiRANIDA МИ ШШ ФИШИНГ",
+      "items": [
+        {
+          "text": "%",
+          "confidence": 0.9569
+        },
+        {
+          "text": "_",
+          "confidence": 0.5298
+        },
+        {
+          "text": "PiRANIDA",
+          "confidence": 0.5842
+        },
+        {
+          "text": "МИ",
+          "confidence": 0.3047
+        },
+        {
+          "text": "ШШ",
+          "confidence": 0.0149
+        },
+        {
+          "text": "ФИШИНГ",
+          "confidence": 0.8178
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000004_6.00.jpg",
+      "timestamp": 6.0,
+      "text": "/т ШЛЕР БІТБҮГІ Ф/ШИНГДЯҚЫРЫЕЫН АШАМЫЗ. ФИШИНГ",
+      "items": [
+        {
+          "text": "/т",
+          "confidence": 0.5296
+        },
+        {
+          "text": "ШЛЕР",
+          "confidence": 0.0
+        },
+        {
+          "text": "БІТБҮГІ",
+          "confidence": 0.0
+        },
+        {
+          "text": "Ф/ШИНГДЯҚЫРЫЕЫН",
+          "confidence": 0.0768
+        },
+        {
+          "text": "АШАМЫЗ.",
+          "confidence": 0.2328
+        },
+        {
+          "text": "ФИШИНГ",
+          "confidence": 0.5774
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000005_8.00.jpg",
+      "timestamp": 8.0,
+      "text": "10PHA ЛИ / & , Ч STOP_PIRAMIDA.KZ „ A IRAMIDA ЖӘНЕЗ/Л ҚАЗАҚОТАНДА ҚАЛАЙ ЖУМЫС",
+      "items": [
+        {
+          "text": "10PHA",
+          "confidence": 0.5845
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.7883
+        },
+        {
+          "text": "/",
+          "confidence": 0.6288
+        },
+        {
+          "text": "&",
+          "confidence": 0.8126
+        },
+        {
+          "text": ",",
+          "confidence": 0.2613
+        },
+        {
+          "text": "Ч",
+          "confidence": 0.5067
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.8309
+        },
+        {
+          "text": "„",
+          "confidence": 0.8696
+        },
+        {
+          "text": "A",
+          "confidence": 0.5621
+        },
+        {
+          "text": "IRAMIDA",
+          "confidence": 0.9144
+        },
+        {
+          "text": "ЖӘНЕЗ/Л",
+          "confidence": 0.7221
+        },
+        {
+          "text": "ҚАЗАҚОТАНДА",
+          "confidence": 0.8309
+        },
+        {
+          "text": "ҚАЛАЙ",
+          "confidence": 0.8875
+        },
+        {
+          "text": "ЖУМЫС",
+          "confidence": 0.6853
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000006_10.00.jpg",
+      "timestamp": 10.0,
+      "text": "ЮРИЙ ЛИ STOP_PIRAMIDAKZ х WAV Y ! қ ХМАН ШГ ИИ ™ а ҮЕ “ «З Хөткмілу ү/ » \\ > э ханңарныңы? т ЭОМОр = w== Фегіңіз. SMS e жо-с тоқтатыңыз, МӘ Ty Сгтезлесін қайтз ннн «жиесе сілтемені Хабы- еее ‚ б тіініңНІ 1|’ ЭР 1 \"l‘l\"“‘ll A o й",
+      "items": [
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8105
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.9065
+        },
+        {
+          "text": "STOP_PIRAMIDAKZ",
+          "confidence": 0.7322
+        },
+        {
+          "text": "х",
+          "confidence": 0.1746
+        },
+        {
+          "text": "WAV",
+          "confidence": 0.0732
+        },
+        {
+          "text": "Y",
+          "confidence": 0.0405
+        },
+        {
+          "text": "!",
+          "confidence": 0.8958
+        },
+        {
+          "text": "қ",
+          "confidence": 0.0323
+        },
+        {
+          "text": "ХМАН",
+          "confidence": 0.1814
+        },
+        {
+          "text": "ШГ",
+          "confidence": 0.3874
+        },
+        {
+          "text": "ИИ",
+          "confidence": 0.0351
+        },
+        {
+          "text": "™",
+          "confidence": 0.7068
+        },
+        {
+          "text": "а",
+          "confidence": 0.2173
+        },
+        {
+          "text": "ҮЕ",
+          "confidence": 0.3721
+        },
+        {
+          "text": "“",
+          "confidence": 0.9402
+        },
+        {
+          "text": "«З",
+          "confidence": 0.3336
+        },
+        {
+          "text": "Хөткмілу",
+          "confidence": 0.0
+        },
+        {
+          "text": "ү/",
+          "confidence": 0.0652
+        },
+        {
+          "text": "»",
+          "confidence": 0.3203
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8504
+        },
+        {
+          "text": ">",
+          "confidence": 0.6634
+        },
+        {
+          "text": "э",
+          "confidence": 0.3774
+        },
+        {
+          "text": "ханңарныңы?",
+          "confidence": 0.1073
+        },
+        {
+          "text": "т",
+          "confidence": 0.3204
+        },
+        {
+          "text": "ЭОМОр",
+          "confidence": 0.495
+        },
+        {
+          "text": "=",
+          "confidence": 0.9104
+        },
+        {
+          "text": "w==",
+          "confidence": 0.3238
+        },
+        {
+          "text": "Фегіңіз.",
+          "confidence": 0.4438
+        },
+        {
+          "text": "SMS",
+          "confidence": 0.9202
+        },
+        {
+          "text": "e",
+          "confidence": 0.1544
+        },
+        {
+          "text": "жо-с",
+          "confidence": 0.2705
+        },
+        {
+          "text": "тоқтатыңыз,",
+          "confidence": 0.756
+        },
+        {
+          "text": "МӘ",
+          "confidence": 0.4021
+        },
+        {
+          "text": "Ty",
+          "confidence": 0.2825
+        },
+        {
+          "text": "Сгтезлесін",
+          "confidence": 0.0
+        },
+        {
+          "text": "қайтз",
+          "confidence": 0.2958
+        },
+        {
+          "text": "ннн",
+          "confidence": 0.1042
+        },
+        {
+          "text": "«жиесе",
+          "confidence": 0.0
+        },
+        {
+          "text": "сілтемені",
+          "confidence": 0.5843
+        },
+        {
+          "text": "Хабы-",
+          "confidence": 0.6091
+        },
+        {
+          "text": "еее",
+          "confidence": 0.0
+        },
+        {
+          "text": "‚",
+          "confidence": 0.8209
+        },
+        {
+          "text": "б",
+          "confidence": 0.1206
+        },
+        {
+          "text": "тіініңНІ",
+          "confidence": 0.4148
+        },
+        {
+          "text": "1|’",
+          "confidence": 0.633
+        },
+        {
+          "text": "ЭР",
+          "confidence": 0.4171
+        },
+        {
+          "text": "1",
+          "confidence": 0.8007
+        },
+        {
+          "text": "\"l‘l\"“‘ll",
+          "confidence": 0.5475
+        },
+        {
+          "text": "A",
+          "confidence": 0.1895
+        },
+        {
+          "text": "o",
+          "confidence": 0.0761
+        },
+        {
+          "text": "й",
+          "confidence": 0.6904
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000007_12.00.jpg",
+      "timestamp": 12.0,
+      "text": "<ө - = “, „” cnrivhuozv@outlook.com ЮРИЙ ЛИ Messaqe STOP_PIRAMIDA.KZ Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top ————— (Y деп жауап беріңіз. SMS шығыңыз және тоқтатыңыз, 5М5 белсендіру сілтемесін қайта ашыңыз немесе сілтемені Safari- ге көшіріп, оны ашыңыз)",
+      "items": [
+        {
+          "text": "<ө",
+          "confidence": 0.867
+        },
+        {
+          "text": "-",
+          "confidence": 0.0
+        },
+        {
+          "text": "=",
+          "confidence": 0.5434
+        },
+        {
+          "text": "“,",
+          "confidence": 0.8159
+        },
+        {
+          "text": "„”",
+          "confidence": 0.915
+        },
+        {
+          "text": "cnrivhuozv@outlook.com",
+          "confidence": 0.6576
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.885
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8249
+        },
+        {
+          "text": "Messaqe",
+          "confidence": 0.6039
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.27
+        },
+        {
+          "text": "Қазақстан",
+          "confidence": 0.9232
+        },
+        {
+          "text": "поштасы:",
+          "confidence": 0.9095
+        },
+        {
+          "text": "Сіздің",
+          "confidence": 0.928
+        },
+        {
+          "text": "пакетіңіз",
+          "confidence": 0.9307
+        },
+        {
+          "text": "қоймаға",
+          "confidence": 0.9084
+        },
+        {
+          "text": "келді",
+          "confidence": 0.9294
+        },
+        {
+          "text": "және",
+          "confidence": 0.8433
+        },
+        {
+          "text": "пакетте",
+          "confidence": 0.9283
+        },
+        {
+          "text": "үй",
+          "confidence": 0.9325
+        },
+        {
+          "text": "нөмірі",
+          "confidence": 0.9326
+        },
+        {
+          "text": "жоқ",
+          "confidence": 0.9313
+        },
+        {
+          "text": "болғандықтан",
+          "confidence": 0.9196
+        },
+        {
+          "text": "жеткізу",
+          "confidence": 0.9266
+        },
+        {
+          "text": "уақытша",
+          "confidence": 0.925
+        },
+        {
+          "text": "тоқтатылды.",
+          "confidence": 0.9212
+        },
+        {
+          "text": "Жаңартыңыз:",
+          "confidence": 0.9163
+        },
+        {
+          "text": "https://postkz.abbw.top",
+          "confidence": 0.6357
+        },
+        {
+          "text": "—————",
+          "confidence": 0.0911
+        },
+        {
+          "text": "(Y",
+          "confidence": 0.9307
+        },
+        {
+          "text": "деп",
+          "confidence": 0.9329
+        },
+        {
+          "text": "жауап",
+          "confidence": 0.9282
+        },
+        {
+          "text": "беріңіз.",
+          "confidence": 0.9169
+        },
+        {
+          "text": "SMS",
+          "confidence": 0.9189
+        },
+        {
+          "text": "шығыңыз",
+          "confidence": 0.9241
+        },
+        {
+          "text": "және",
+          "confidence": 0.8092
+        },
+        {
+          "text": "тоқтатыңыз,",
+          "confidence": 0.9229
+        },
+        {
+          "text": "5М5",
+          "confidence": 0.9247
+        },
+        {
+          "text": "белсендіру",
+          "confidence": 0.9184
+        },
+        {
+          "text": "сілтемесін",
+          "confidence": 0.9229
+        },
+        {
+          "text": "қайта",
+          "confidence": 0.9229
+        },
+        {
+          "text": "ашыңыз",
+          "confidence": 0.9158
+        },
+        {
+          "text": "немесе",
+          "confidence": 0.9158
+        },
+        {
+          "text": "сілтемені",
+          "confidence": 0.9261
+        },
+        {
+          "text": "Safari-",
+          "confidence": 0.9163
+        },
+        {
+          "text": "ге",
+          "confidence": 0.9325
+        },
+        {
+          "text": "көшіріп,",
+          "confidence": 0.9282
+        },
+        {
+          "text": "оны",
+          "confidence": 0.9294
+        },
+        {
+          "text": "ашыңыз)",
+          "confidence": 0.9234
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000008_14.00.jpg",
+      "timestamp": 14.0,
+      "text": "cnrivhuozv@outlook.com ЮРИЙ ЛИ $ТОР_РИВАМИОА К Сегодня 13:3 Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top e —— abbW.tOp @ Updated 2 hours ago () Domain Information Domair abbw.top Registrar JIANGSU BANGNING SCIENCE & TECHNOLOGY CO. LTD . ” САЙ Expires Ог 2024-06-30 ЙЕ ӨЗДЕРІН КАЗПОШТАМЫЗ ДЕП Registrant Contact State guizhou",
+      "items": [
+        {
+          "text": "cnrivhuozv@outlook.com",
+          "confidence": 0.6736
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8472
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8946
+        },
+        {
+          "text": "$ТОР_РИВАМИОА",
+          "confidence": 0.6623
+        },
+        {
+          "text": "К",
+          "confidence": 0.7139
+        },
+        {
+          "text": "Сегодня",
+          "confidence": 0.9175
+        },
+        {
+          "text": "13:3",
+          "confidence": 0.9134
+        },
+        {
+          "text": "Қазақстан",
+          "confidence": 0.9275
+        },
+        {
+          "text": "поштасы:",
+          "confidence": 0.9179
+        },
+        {
+          "text": "Сіздің",
+          "confidence": 0.9179
+        },
+        {
+          "text": "пакетіңіз",
+          "confidence": 0.9171
+        },
+        {
+          "text": "қоймаға",
+          "confidence": 0.9149
+        },
+        {
+          "text": "келді",
+          "confidence": 0.928
+        },
+        {
+          "text": "және",
+          "confidence": 0.8505
+        },
+        {
+          "text": "пакетте",
+          "confidence": 0.921
+        },
+        {
+          "text": "үй",
+          "confidence": 0.9279
+        },
+        {
+          "text": "нөмірі",
+          "confidence": 0.9133
+        },
+        {
+          "text": "жоқ",
+          "confidence": 0.9131
+        },
+        {
+          "text": "болғандықтан",
+          "confidence": 0.9261
+        },
+        {
+          "text": "жеткізу",
+          "confidence": 0.9297
+        },
+        {
+          "text": "уақытша",
+          "confidence": 0.9303
+        },
+        {
+          "text": "тоқтатылды.",
+          "confidence": 0.9235
+        },
+        {
+          "text": "Жаңартыңыз:",
+          "confidence": 0.9228
+        },
+        {
+          "text": "https://postkz.abbw.top",
+          "confidence": 0.6564
+        },
+        {
+          "text": "e",
+          "confidence": 0.0
+        },
+        {
+          "text": "——",
+          "confidence": 0.0
+        },
+        {
+          "text": "abbW.tOp",
+          "confidence": 0.7689
+        },
+        {
+          "text": "@",
+          "confidence": 0.414
+        },
+        {
+          "text": "Updated",
+          "confidence": 0.8997
+        },
+        {
+          "text": "2",
+          "confidence": 0.9329
+        },
+        {
+          "text": "hours",
+          "confidence": 0.9217
+        },
+        {
+          "text": "ago",
+          "confidence": 0.9239
+        },
+        {
+          "text": "()",
+          "confidence": 0.5267
+        },
+        {
+          "text": "Domain",
+          "confidence": 0.9278
+        },
+        {
+          "text": "Information",
+          "confidence": 0.9256
+        },
+        {
+          "text": "Domair",
+          "confidence": 0.8974
+        },
+        {
+          "text": "abbw.top",
+          "confidence": 0.8983
+        },
+        {
+          "text": "Registrar",
+          "confidence": 0.9203
+        },
+        {
+          "text": "JIANGSU",
+          "confidence": 0.9217
+        },
+        {
+          "text": "BANGNING",
+          "confidence": 0.9253
+        },
+        {
+          "text": "SCIENCE",
+          "confidence": 0.9249
+        },
+        {
+          "text": "&",
+          "confidence": 0.9326
+        },
+        {
+          "text": "TECHNOLOGY",
+          "confidence": 0.9148
+        },
+        {
+          "text": "CO.",
+          "confidence": 0.8843
+        },
+        {
+          "text": "LTD",
+          "confidence": 0.8843
+        },
+        {
+          "text": ".",
+          "confidence": 0.2299
+        },
+        {
+          "text": "”",
+          "confidence": 0.9168
+        },
+        {
+          "text": "САЙ",
+          "confidence": 0.8903
+        },
+        {
+          "text": "Expires",
+          "confidence": 0.9074
+        },
+        {
+          "text": "Ог",
+          "confidence": 0.9344
+        },
+        {
+          "text": "2024-06-30",
+          "confidence": 0.925
+        },
+        {
+          "text": "ЙЕ",
+          "confidence": 0.4902
+        },
+        {
+          "text": "ӨЗДЕРІН",
+          "confidence": 0.3916
+        },
+        {
+          "text": "КАЗПОШТАМЫЗ",
+          "confidence": 0.877
+        },
+        {
+          "text": "ДЕП",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Registrant",
+          "confidence": 0.9225
+        },
+        {
+          "text": "Contact",
+          "confidence": 0.9169
+        },
+        {
+          "text": "State",
+          "confidence": 0.7332
+        },
+        {
+          "text": "guizhou",
+          "confidence": 0.9254
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000009_16.00.jpg",
+      "timestamp": 16.0,
+      "text": "<ө ey ; cnriuvhuozv@outlook.com ЮРИЙ ЛИ STOP_PIRAMIDAKZ Сегодня Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top abbW.tOp Updated 2 hours ago () Dom e, 7*’77 й В OHbIH АТЫНА ПАКЕТ КЕЛДІ ДЕЙДІ,/ Registrar JIANGSU BANGNING SCIENCE & TECHNOLOGY CO. LTD Registered Ог 2023-06-30 = Expires Ог 2024-06-30 БАИТ а ғ Вр ЗАРЕГИСТРИРОВАН В ГУИЧЖОУ, КИТАЙ ЗЬ ыы State guizhou Name Servers alexia.ns.cloudfle rory.ns.cloudflare.com Registrant Contact Srganizatior ше State guizhou",
+      "items": [
+        {
+          "text": "<ө",
+          "confidence": 0.8461
+        },
+        {
+          "text": "ey",
+          "confidence": 0.2614
+        },
+        {
+          "text": ";",
+          "confidence": 0.3336
+        },
+        {
+          "text": "cnriuvhuozv@outlook.com",
+          "confidence": 0.3903
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8698
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8643
+        },
+        {
+          "text": "STOP_PIRAMIDAKZ",
+          "confidence": 0.7601
+        },
+        {
+          "text": "Сегодня",
+          "confidence": 0.9073
+        },
+        {
+          "text": "Қазақстан",
+          "confidence": 0.9181
+        },
+        {
+          "text": "поштасы:",
+          "confidence": 0.9283
+        },
+        {
+          "text": "Сіздің",
+          "confidence": 0.9218
+        },
+        {
+          "text": "пакетіңіз",
+          "confidence": 0.9184
+        },
+        {
+          "text": "қоймаға",
+          "confidence": 0.9176
+        },
+        {
+          "text": "келді",
+          "confidence": 0.9298
+        },
+        {
+          "text": "және",
+          "confidence": 0.8534
+        },
+        {
+          "text": "пакетте",
+          "confidence": 0.9256
+        },
+        {
+          "text": "үй",
+          "confidence": 0.9326
+        },
+        {
+          "text": "нөмірі",
+          "confidence": 0.9089
+        },
+        {
+          "text": "жоқ",
+          "confidence": 0.9154
+        },
+        {
+          "text": "болғандықтан",
+          "confidence": 0.9274
+        },
+        {
+          "text": "жеткізу",
+          "confidence": 0.9249
+        },
+        {
+          "text": "уақытша",
+          "confidence": 0.9269
+        },
+        {
+          "text": "тоқтатылды.",
+          "confidence": 0.9101
+        },
+        {
+          "text": "Жаңартыңыз:",
+          "confidence": 0.9217
+        },
+        {
+          "text": "https://postkz.abbw.top",
+          "confidence": 0.7188
+        },
+        {
+          "text": "abbW.tOp",
+          "confidence": 0.7823
+        },
+        {
+          "text": "Updated",
+          "confidence": 0.9077
+        },
+        {
+          "text": "2",
+          "confidence": 0.9329
+        },
+        {
+          "text": "hours",
+          "confidence": 0.9213
+        },
+        {
+          "text": "ago",
+          "confidence": 0.8948
+        },
+        {
+          "text": "()",
+          "confidence": 0.6808
+        },
+        {
+          "text": "Dom",
+          "confidence": 0.8618
+        },
+        {
+          "text": "e,",
+          "confidence": 0.1906
+        },
+        {
+          "text": "7*’77",
+          "confidence": 0.3188
+        },
+        {
+          "text": "й",
+          "confidence": 0.7897
+        },
+        {
+          "text": "В",
+          "confidence": 0.2661
+        },
+        {
+          "text": "OHbIH",
+          "confidence": 0.6867
+        },
+        {
+          "text": "АТЫНА",
+          "confidence": 0.9081
+        },
+        {
+          "text": "ПАКЕТ",
+          "confidence": 0.8954
+        },
+        {
+          "text": "КЕЛДІ",
+          "confidence": 0.923
+        },
+        {
+          "text": "ДЕЙДІ,/",
+          "confidence": 0.7151
+        },
+        {
+          "text": "Registrar",
+          "confidence": 0.9186
+        },
+        {
+          "text": "JIANGSU",
+          "confidence": 0.9177
+        },
+        {
+          "text": "BANGNING",
+          "confidence": 0.9236
+        },
+        {
+          "text": "SCIENCE",
+          "confidence": 0.9191
+        },
+        {
+          "text": "&",
+          "confidence": 0.9315
+        },
+        {
+          "text": "TECHNOLOGY",
+          "confidence": 0.921
+        },
+        {
+          "text": "CO.",
+          "confidence": 0.8928
+        },
+        {
+          "text": "LTD",
+          "confidence": 0.8987
+        },
+        {
+          "text": "Registered",
+          "confidence": 0.8138
+        },
+        {
+          "text": "Ог",
+          "confidence": 0.9183
+        },
+        {
+          "text": "2023-06-30",
+          "confidence": 0.9083
+        },
+        {
+          "text": "=",
+          "confidence": 0.6164
+        },
+        {
+          "text": "Expires",
+          "confidence": 0.9139
+        },
+        {
+          "text": "Ог",
+          "confidence": 0.8921
+        },
+        {
+          "text": "2024-06-30",
+          "confidence": 0.8938
+        },
+        {
+          "text": "БАИТ",
+          "confidence": 0.7053
+        },
+        {
+          "text": "а",
+          "confidence": 0.8793
+        },
+        {
+          "text": "ғ",
+          "confidence": 0.8762
+        },
+        {
+          "text": "Вр",
+          "confidence": 0.1823
+        },
+        {
+          "text": "ЗАРЕГИСТРИРОВАН",
+          "confidence": 0.9009
+        },
+        {
+          "text": "В",
+          "confidence": 0.931
+        },
+        {
+          "text": "ГУИЧЖОУ,",
+          "confidence": 0.7805
+        },
+        {
+          "text": "КИТАЙ",
+          "confidence": 0.9001
+        },
+        {
+          "text": "ЗЬ",
+          "confidence": 0.0
+        },
+        {
+          "text": "ыы",
+          "confidence": 0.3782
+        },
+        {
+          "text": "State",
+          "confidence": 0.9144
+        },
+        {
+          "text": "guizhou",
+          "confidence": 0.9083
+        },
+        {
+          "text": "Name",
+          "confidence": 0.9189
+        },
+        {
+          "text": "Servers",
+          "confidence": 0.9199
+        },
+        {
+          "text": "alexia.ns.cloudfle",
+          "confidence": 0.0968
+        },
+        {
+          "text": "rory.ns.cloudflare.com",
+          "confidence": 0.9096
+        },
+        {
+          "text": "Registrant",
+          "confidence": 0.911
+        },
+        {
+          "text": "Contact",
+          "confidence": 0.9088
+        },
+        {
+          "text": "Srganizatior",
+          "confidence": 0.3062
+        },
+        {
+          "text": "ше",
+          "confidence": 0.0396
+        },
+        {
+          "text": "State",
+          "confidence": 0.929
+        },
+        {
+          "text": "guizhou",
+          "confidence": 0.9139
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000010_18.00.jpg",
+      "timestamp": 18.0,
+      "text": ",‘\\ ё’ зтшжж\\%ш B ФИШИНГ",
+      "items": [
+        {
+          "text": ",‘\\",
+          "confidence": 0.4511
+        },
+        {
+          "text": "ё’",
+          "confidence": 0.5337
+        },
+        {
+          "text": "зтшжж\\%ш",
+          "confidence": 0.4953
+        },
+        {
+          "text": "B",
+          "confidence": 0.4458
+        },
+        {
+          "text": "ФИШИНГ",
+          "confidence": 0.4988
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000011_20.00.jpg",
+      "timestamp": 20.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000010_18.00.jpg"
+    },
+    {
+      "frame": "frame_000012_22.00.jpg",
+      "timestamp": 22.0,
+      "text": "ЮРИЙ ЛИ . Р STOP_PIRAMIDA.KZ %’ 3 „‹_„’ А РІКАМ/рА ) — @",
+      "items": [
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.7716
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.7716
+        },
+        {
+          "text": ".",
+          "confidence": 0.8814
+        },
+        {
+          "text": "Р",
+          "confidence": 0.9251
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.8424
+        },
+        {
+          "text": "%’",
+          "confidence": 0.572
+        },
+        {
+          "text": "3",
+          "confidence": 0.8744
+        },
+        {
+          "text": "„‹_„’",
+          "confidence": 0.5025
+        },
+        {
+          "text": "А",
+          "confidence": 0.9523
+        },
+        {
+          "text": "РІКАМ/рА",
+          "confidence": 0.7332
+        },
+        {
+          "text": ")",
+          "confidence": 0.721
+        },
+        {
+          "text": "—",
+          "confidence": 0.4967
+        },
+        {
+          "text": "@",
+          "confidence": 0.4936
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000013_24.00.jpg",
+      "timestamp": 24.0,
+      "text": "| . ' о’ АААа ОСЫТЕГЛТЕМЕЖРКЫЛЫ ЕТЕМІ? ЖӘНЕ БЙ ФҮШИНГ",
+      "items": [
+        {
+          "text": "|",
+          "confidence": 0.4598
+        },
+        {
+          "text": ".",
+          "confidence": 0.6909
+        },
+        {
+          "text": "'",
+          "confidence": 0.8187
+        },
+        {
+          "text": "о’",
+          "confidence": 0.2959
+        },
+        {
+          "text": "АААа",
+          "confidence": 0.0
+        },
+        {
+          "text": "ОСЫТЕГЛТЕМЕЖРКЫЛЫ",
+          "confidence": 0.0
+        },
+        {
+          "text": "ЕТЕМІ?",
+          "confidence": 0.0437
+        },
+        {
+          "text": "ЖӘНЕ",
+          "confidence": 0.0437
+        },
+        {
+          "text": "БЙ",
+          "confidence": 0.0
+        },
+        {
+          "text": "ФҮШИНГ",
+          "confidence": 0.0845
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000014_26.00.jpg",
+      "timestamp": 26.0,
+      "text": "= — POST.KZ Қызметтерменсервистер Меніңжіберілімдерім Истор Жеткізу жағдайы Сіздің пакет нөміріңіз: 531849320 Жеткізу туралы хабарлама “ Жеткізу мекен-жайы анық емес болғандықтан, сіздің пакетіңіз жеткізілмейді “ Сіздің пакетіңіз біздің жұмыс орталығына оралды “ Сіздің мекен-жайыңызды жаңартыңыз, біз қайтадан 08.04.2024 жеткіземіз 1 : () , | ПОШТА БӘГЕ НӨМІР БРД/ |",
+      "items": [
+        {
+          "text": "=",
+          "confidence": 0.9689
+        },
+        {
+          "text": "—",
+          "confidence": 0.3628
+        },
+        {
+          "text": "POST.KZ",
+          "confidence": 0.5024
+        },
+        {
+          "text": "Қызметтерменсервистер",
+          "confidence": 0.8985
+        },
+        {
+          "text": "Меніңжіберілімдерім",
+          "confidence": 0.8985
+        },
+        {
+          "text": "Истор",
+          "confidence": 0.6512
+        },
+        {
+          "text": "Жеткізу",
+          "confidence": 0.9236
+        },
+        {
+          "text": "жағдайы",
+          "confidence": 0.9115
+        },
+        {
+          "text": "Сіздің",
+          "confidence": 0.922
+        },
+        {
+          "text": "пакет",
+          "confidence": 0.9208
+        },
+        {
+          "text": "нөміріңіз:",
+          "confidence": 0.9279
+        },
+        {
+          "text": "531849320",
+          "confidence": 0.9218
+        },
+        {
+          "text": "Жеткізу",
+          "confidence": 0.9279
+        },
+        {
+          "text": "туралы",
+          "confidence": 0.9236
+        },
+        {
+          "text": "хабарлама",
+          "confidence": 0.923
+        },
+        {
+          "text": "“",
+          "confidence": 0.753
+        },
+        {
+          "text": "Жеткізу",
+          "confidence": 0.753
+        },
+        {
+          "text": "мекен-жайы",
+          "confidence": 0.9102
+        },
+        {
+          "text": "анық",
+          "confidence": 0.9317
+        },
+        {
+          "text": "емес",
+          "confidence": 0.9253
+        },
+        {
+          "text": "болғандықтан,",
+          "confidence": 0.9245
+        },
+        {
+          "text": "сіздің",
+          "confidence": 0.932
+        },
+        {
+          "text": "пакетіңіз",
+          "confidence": 0.9264
+        },
+        {
+          "text": "жеткізілмейді",
+          "confidence": 0.9129
+        },
+        {
+          "text": "“",
+          "confidence": 0.8611
+        },
+        {
+          "text": "Сіздің",
+          "confidence": 0.8611
+        },
+        {
+          "text": "пакетіңіз",
+          "confidence": 0.9322
+        },
+        {
+          "text": "біздің",
+          "confidence": 0.9303
+        },
+        {
+          "text": "жұмыс",
+          "confidence": 0.9263
+        },
+        {
+          "text": "орталығына",
+          "confidence": 0.9205
+        },
+        {
+          "text": "оралды",
+          "confidence": 0.9244
+        },
+        {
+          "text": "“",
+          "confidence": 0.7431
+        },
+        {
+          "text": "Сіздің",
+          "confidence": 0.7431
+        },
+        {
+          "text": "мекен-жайыңызды",
+          "confidence": 0.9214
+        },
+        {
+          "text": "жаңартыңыз,",
+          "confidence": 0.9267
+        },
+        {
+          "text": "біз",
+          "confidence": 0.9205
+        },
+        {
+          "text": "қайтадан",
+          "confidence": 0.9214
+        },
+        {
+          "text": "08.04.2024",
+          "confidence": 0.924
+        },
+        {
+          "text": "жеткіземіз",
+          "confidence": 0.9229
+        },
+        {
+          "text": "1",
+          "confidence": 0.8157
+        },
+        {
+          "text": ":",
+          "confidence": 0.5187
+        },
+        {
+          "text": "()",
+          "confidence": 0.6888
+        },
+        {
+          "text": ",",
+          "confidence": 0.8053
+        },
+        {
+          "text": "|",
+          "confidence": 0.967
+        },
+        {
+          "text": "ПОШТА",
+          "confidence": 0.8326
+        },
+        {
+          "text": "БӘГЕ",
+          "confidence": 0.8021
+        },
+        {
+          "text": "НӨМІР",
+          "confidence": 0.7493
+        },
+        {
+          "text": "БРД/",
+          "confidence": 0.0
+        },
+        {
+          "text": "|",
+          "confidence": 0.7206
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000015_28.00.jpg",
+      "timestamp": 28.0,
+      "text": "27 “а ФИШИНГ",
+      "items": [
+        {
+          "text": "27",
+          "confidence": 0.5552
+        },
+        {
+          "text": "“а",
+          "confidence": 0.1272
+        },
+        {
+          "text": "ФИШИНГ",
+          "confidence": 0.836
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000016_30.00.jpg",
+      "timestamp": 30.0,
+      "text": "427 ЮРИЙ ЛИ ; щ / STOP_PIRAMIDAKZ -” ст @ р ӘР",
+      "items": [
+        {
+          "text": "427",
+          "confidence": 0.1319
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.7227
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.713
+        },
+        {
+          "text": ";",
+          "confidence": 0.8316
+        },
+        {
+          "text": "щ",
+          "confidence": 0.5506
+        },
+        {
+          "text": "/",
+          "confidence": 0.9031
+        },
+        {
+          "text": "STOP_PIRAMIDAKZ",
+          "confidence": 0.3411
+        },
+        {
+          "text": "-”",
+          "confidence": 0.304
+        },
+        {
+          "text": "ст",
+          "confidence": 0.3675
+        },
+        {
+          "text": "@",
+          "confidence": 0.6204
+        },
+        {
+          "text": "р",
+          "confidence": 0.7442
+        },
+        {
+          "text": "ӘР",
+          "confidence": 0.369
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000017_32.00.jpg",
+      "timestamp": 32.0,
+      "text": "р V/ STOP_PIRAMIDA.KZ - L ? 4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК TAPYIObI ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО — ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки / История запросов Адреса доставки “ Найти посылку 531849320 росз: RF270145546CN Информация о посы Полный маршрут посылки кі (= S НОО а се а O қ т S ТЕ) hitps//post kz/servic Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность :;;“:;ш:?\" cepauco трек-номера, либо дождитесь прибытия почтового отправления на территорию",
+      "items": [
+        {
+          "text": "р",
+          "confidence": 0.4556
+        },
+        {
+          "text": "V/",
+          "confidence": 0.5402
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.7099
+        },
+        {
+          "text": "-",
+          "confidence": 0.0
+        },
+        {
+          "text": "L",
+          "confidence": 0.492
+        },
+        {
+          "text": "?",
+          "confidence": 0.4853
+        },
+        {
+          "text": "4",
+          "confidence": 0.8821
+        },
+        {
+          "text": "ПОЧТОВЫЕ",
+          "confidence": 0.7364
+        },
+        {
+          "text": "УСЛУГИ",
+          "confidence": 0.8714
+        },
+        {
+          "text": "ПЛАТЕЖИ",
+          "confidence": 0.8718
+        },
+        {
+          "text": "МОЙБАНК",
+          "confidence": 0.8845
+        },
+        {
+          "text": "TAPYIObI",
+          "confidence": 0.2847
+        },
+        {
+          "text": "ИНВЕСТИЦИИ",
+          "confidence": 0.758
+        },
+        {
+          "text": "FULFILLMENT",
+          "confidence": 0.3131
+        },
+        {
+          "text": "ПАРТНЕРСТВО",
+          "confidence": 0.9218
+        },
+        {
+          "text": "—",
+          "confidence": 0.8397
+        },
+        {
+          "text": "ИНТЕРНЕТ",
+          "confidence": 0.8175
+        },
+        {
+          "text": "БАНКИНГ",
+          "confidence": 0.8175
+        },
+        {
+          "text": "Услуги",
+          "confidence": 0.9281
+        },
+        {
+          "text": "и",
+          "confidence": 0.9061
+        },
+        {
+          "text": "сервисы",
+          "confidence": 0.8177
+        },
+        {
+          "text": "Мой",
+          "confidence": 0.6379
+        },
+        {
+          "text": "посылки",
+          "confidence": 0.8718
+        },
+        {
+          "text": "/",
+          "confidence": 0.3001
+        },
+        {
+          "text": "История",
+          "confidence": 0.8885
+        },
+        {
+          "text": "запросов",
+          "confidence": 0.8327
+        },
+        {
+          "text": "Адреса",
+          "confidence": 0.8343
+        },
+        {
+          "text": "доставки",
+          "confidence": 0.9279
+        },
+        {
+          "text": "“",
+          "confidence": 0.8364
+        },
+        {
+          "text": "Найти",
+          "confidence": 0.9308
+        },
+        {
+          "text": "посылку",
+          "confidence": 0.9038
+        },
+        {
+          "text": "531849320",
+          "confidence": 0.9232
+        },
+        {
+          "text": "росз:",
+          "confidence": 0.874
+        },
+        {
+          "text": "RF270145546CN",
+          "confidence": 0.8992
+        },
+        {
+          "text": "Информация",
+          "confidence": 0.9087
+        },
+        {
+          "text": "о",
+          "confidence": 0.8987
+        },
+        {
+          "text": "посы",
+          "confidence": 0.9154
+        },
+        {
+          "text": "Полный",
+          "confidence": 0.9117
+        },
+        {
+          "text": "маршрут",
+          "confidence": 0.92
+        },
+        {
+          "text": "посылки",
+          "confidence": 0.9131
+        },
+        {
+          "text": "кі",
+          "confidence": 0.2133
+        },
+        {
+          "text": "(=",
+          "confidence": 0.3773
+        },
+        {
+          "text": "S",
+          "confidence": 0.0525
+        },
+        {
+          "text": "НОО",
+          "confidence": 0.0
+        },
+        {
+          "text": "а",
+          "confidence": 0.0
+        },
+        {
+          "text": "се",
+          "confidence": 0.0
+        },
+        {
+          "text": "а",
+          "confidence": 0.1268
+        },
+        {
+          "text": "O",
+          "confidence": 0.0
+        },
+        {
+          "text": "қ",
+          "confidence": 0.2234
+        },
+        {
+          "text": "т",
+          "confidence": 0.2234
+        },
+        {
+          "text": "S",
+          "confidence": 0.2806
+        },
+        {
+          "text": "ТЕ)",
+          "confidence": 0.2483
+        },
+        {
+          "text": "hitps//post",
+          "confidence": 0.078
+        },
+        {
+          "text": "kz/servic",
+          "confidence": 0.7071
+        },
+        {
+          "text": "Полный",
+          "confidence": 0.925
+        },
+        {
+          "text": "маршрут",
+          "confidence": 0.9282
+        },
+        {
+          "text": "посылки",
+          "confidence": 0.9114
+        },
+        {
+          "text": "Отсутствует",
+          "confidence": 0.9232
+        },
+        {
+          "text": "информация",
+          "confidence": 0.9294
+        },
+        {
+          "text": "по",
+          "confidence": 0.9245
+        },
+        {
+          "text": "данному",
+          "confidence": 0.9191
+        },
+        {
+          "text": "трек",
+          "confidence": 0.9203
+        },
+        {
+          "text": "номеру",
+          "confidence": 0.9203
+        },
+        {
+          "text": "531849320.",
+          "confidence": 0.9176
+        },
+        {
+          "text": "Проверьте",
+          "confidence": 0.9209
+        },
+        {
+          "text": "правильность",
+          "confidence": 0.8977
+        },
+        {
+          "text": ":;;“:;ш:?\"",
+          "confidence": 0.5299
+        },
+        {
+          "text": "cepauco",
+          "confidence": 0.5666
+        },
+        {
+          "text": "трек-номера,",
+          "confidence": 0.8568
+        },
+        {
+          "text": "либо",
+          "confidence": 0.9212
+        },
+        {
+          "text": "дождитесь",
+          "confidence": 0.9291
+        },
+        {
+          "text": "прибытия",
+          "confidence": 0.9158
+        },
+        {
+          "text": "почтового",
+          "confidence": 0.9287
+        },
+        {
+          "text": "отправления",
+          "confidence": 0.922
+        },
+        {
+          "text": "на",
+          "confidence": 0.9039
+        },
+        {
+          "text": "территорию",
+          "confidence": 0.9113
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000018_34.00.jpg",
+      "timestamp": 34.0,
+      "text": ". - , wibia . ЮРИЙ ЛИ . ..J’ услуги и қомпағии же/ ? СУЛ,4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК ТАРИФЫ. ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО — ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки — История запросов Адреса доставки Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность : трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана ; Информация о посы TR SRS e AR ¥ еее e аа Ы ИО і TOMIDI WY | | () : | Ь к . |для отслежи! % | 0051.К2/5егуіс Полный маршрут пәсолки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность Ц;;‘;&“;:“ сервисо трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана n в",
+      "items": [
+        {
+          "text": ".",
+          "confidence": 0.5302
+        },
+        {
+          "text": "-",
+          "confidence": 0.6451
+        },
+        {
+          "text": ",",
+          "confidence": 0.8534
+        },
+        {
+          "text": "wibia",
+          "confidence": 0.3202
+        },
+        {
+          "text": ".",
+          "confidence": 0.2
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8234
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8891
+        },
+        {
+          "text": ".",
+          "confidence": 0.1937
+        },
+        {
+          "text": "..J’",
+          "confidence": 0.58
+        },
+        {
+          "text": "услуги",
+          "confidence": 0.4927
+        },
+        {
+          "text": "и",
+          "confidence": 0.9509
+        },
+        {
+          "text": "қомпағии",
+          "confidence": 0.2183
+        },
+        {
+          "text": "же/",
+          "confidence": 0.1474
+        },
+        {
+          "text": "?",
+          "confidence": 0.2093
+        },
+        {
+          "text": "СУЛ,4",
+          "confidence": 0.2093
+        },
+        {
+          "text": "ПОЧТОВЫЕ",
+          "confidence": 0.8634
+        },
+        {
+          "text": "УСЛУГИ",
+          "confidence": 0.893
+        },
+        {
+          "text": "ПЛАТЕЖИ",
+          "confidence": 0.8395
+        },
+        {
+          "text": "МОЙБАНК",
+          "confidence": 0.8845
+        },
+        {
+          "text": "ТАРИФЫ.",
+          "confidence": 0.2163
+        },
+        {
+          "text": "ИНВЕСТИЦИИ",
+          "confidence": 0.918
+        },
+        {
+          "text": "FULFILLMENT",
+          "confidence": 0.4549
+        },
+        {
+          "text": "ПАРТНЕРСТВО",
+          "confidence": 0.915
+        },
+        {
+          "text": "—",
+          "confidence": 0.7792
+        },
+        {
+          "text": "ИНТЕРНЕТ",
+          "confidence": 0.7905
+        },
+        {
+          "text": "БАНКИНГ",
+          "confidence": 0.7905
+        },
+        {
+          "text": "Услуги",
+          "confidence": 0.9259
+        },
+        {
+          "text": "и",
+          "confidence": 0.5659
+        },
+        {
+          "text": "сервисы",
+          "confidence": 0.7935
+        },
+        {
+          "text": "Мой",
+          "confidence": 0.6481
+        },
+        {
+          "text": "посылки",
+          "confidence": 0.851
+        },
+        {
+          "text": "—",
+          "confidence": 0.8386
+        },
+        {
+          "text": "История",
+          "confidence": 0.8878
+        },
+        {
+          "text": "запросов",
+          "confidence": 0.8853
+        },
+        {
+          "text": "Адреса",
+          "confidence": 0.9114
+        },
+        {
+          "text": "доставки",
+          "confidence": 0.889
+        },
+        {
+          "text": "Полный",
+          "confidence": 0.9195
+        },
+        {
+          "text": "маршрут",
+          "confidence": 0.9194
+        },
+        {
+          "text": "посылки",
+          "confidence": 0.89
+        },
+        {
+          "text": "Отсутствует",
+          "confidence": 0.9185
+        },
+        {
+          "text": "информация",
+          "confidence": 0.9231
+        },
+        {
+          "text": "по",
+          "confidence": 0.9227
+        },
+        {
+          "text": "данному",
+          "confidence": 0.9329
+        },
+        {
+          "text": "трек",
+          "confidence": 0.9285
+        },
+        {
+          "text": "номеру",
+          "confidence": 0.9285
+        },
+        {
+          "text": "531849320.",
+          "confidence": 0.9258
+        },
+        {
+          "text": "Проверьте",
+          "confidence": 0.921
+        },
+        {
+          "text": "правильность",
+          "confidence": 0.8996
+        },
+        {
+          "text": ":",
+          "confidence": 0.6744
+        },
+        {
+          "text": "трек-номера,",
+          "confidence": 0.9214
+        },
+        {
+          "text": "либо",
+          "confidence": 0.9235
+        },
+        {
+          "text": "дождитесь",
+          "confidence": 0.9163
+        },
+        {
+          "text": "прибытия",
+          "confidence": 0.9143
+        },
+        {
+          "text": "почтового",
+          "confidence": 0.9092
+        },
+        {
+          "text": "отправления",
+          "confidence": 0.9183
+        },
+        {
+          "text": "на",
+          "confidence": 0.9275
+        },
+        {
+          "text": "территорию",
+          "confidence": 0.9176
+        },
+        {
+          "text": "Казахстана",
+          "confidence": 0.9284
+        },
+        {
+          "text": ";",
+          "confidence": 0.4665
+        },
+        {
+          "text": "Информация",
+          "confidence": 0.8388
+        },
+        {
+          "text": "о",
+          "confidence": 0.8684
+        },
+        {
+          "text": "посы",
+          "confidence": 0.9097
+        },
+        {
+          "text": "TR",
+          "confidence": 0.2329
+        },
+        {
+          "text": "SRS",
+          "confidence": 0.1624
+        },
+        {
+          "text": "e",
+          "confidence": 0.0675
+        },
+        {
+          "text": "AR",
+          "confidence": 0.0
+        },
+        {
+          "text": "¥",
+          "confidence": 0.2648
+        },
+        {
+          "text": "еее",
+          "confidence": 0.5027
+        },
+        {
+          "text": "e",
+          "confidence": 0.2691
+        },
+        {
+          "text": "аа",
+          "confidence": 0.183
+        },
+        {
+          "text": "Ы",
+          "confidence": 0.3887
+        },
+        {
+          "text": "ИО",
+          "confidence": 0.2848
+        },
+        {
+          "text": "і",
+          "confidence": 0.6382
+        },
+        {
+          "text": "TOMIDI",
+          "confidence": 0.5972
+        },
+        {
+          "text": "WY",
+          "confidence": 0.0
+        },
+        {
+          "text": "|",
+          "confidence": 0.8839
+        },
+        {
+          "text": "|",
+          "confidence": 0.9232
+        },
+        {
+          "text": "()",
+          "confidence": 0.5223
+        },
+        {
+          "text": ":",
+          "confidence": 0.9239
+        },
+        {
+          "text": "|",
+          "confidence": 0.9444
+        },
+        {
+          "text": "Ь",
+          "confidence": 0.4012
+        },
+        {
+          "text": "к",
+          "confidence": 0.2567
+        },
+        {
+          "text": ".",
+          "confidence": 0.7294
+        },
+        {
+          "text": "|для",
+          "confidence": 0.598
+        },
+        {
+          "text": "отслежи!",
+          "confidence": 0.7025
+        },
+        {
+          "text": "%",
+          "confidence": 0.9434
+        },
+        {
+          "text": "|",
+          "confidence": 0.6621
+        },
+        {
+          "text": "0051.К2/5егуіс",
+          "confidence": 0.6439
+        },
+        {
+          "text": "Полный",
+          "confidence": 0.7915
+        },
+        {
+          "text": "маршрут",
+          "confidence": 0.7571
+        },
+        {
+          "text": "пәсолки",
+          "confidence": 0.2337
+        },
+        {
+          "text": "Отсутствует",
+          "confidence": 0.9102
+        },
+        {
+          "text": "информация",
+          "confidence": 0.9285
+        },
+        {
+          "text": "по",
+          "confidence": 0.9306
+        },
+        {
+          "text": "данному",
+          "confidence": 0.9283
+        },
+        {
+          "text": "трек",
+          "confidence": 0.9255
+        },
+        {
+          "text": "номеру",
+          "confidence": 0.9258
+        },
+        {
+          "text": "531849320.",
+          "confidence": 0.9195
+        },
+        {
+          "text": "Проверьте",
+          "confidence": 0.9272
+        },
+        {
+          "text": "правильность",
+          "confidence": 0.9116
+        },
+        {
+          "text": "Ц;;‘;&“;:“",
+          "confidence": 0.4887
+        },
+        {
+          "text": "сервисо",
+          "confidence": 0.6293
+        },
+        {
+          "text": "трек-номера,",
+          "confidence": 0.912
+        },
+        {
+          "text": "либо",
+          "confidence": 0.9277
+        },
+        {
+          "text": "дождитесь",
+          "confidence": 0.9216
+        },
+        {
+          "text": "прибытия",
+          "confidence": 0.9184
+        },
+        {
+          "text": "почтового",
+          "confidence": 0.9222
+        },
+        {
+          "text": "отправления",
+          "confidence": 0.9254
+        },
+        {
+          "text": "на",
+          "confidence": 0.9002
+        },
+        {
+          "text": "территорию",
+          "confidence": 0.9071
+        },
+        {
+          "text": "Казахстана",
+          "confidence": 0.9288
+        },
+        {
+          "text": "n",
+          "confidence": 0.7529
+        },
+        {
+          "text": "в",
+          "confidence": 0.6694
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000019_36.00.jpg",
+      "timestamp": 36.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000018_34.00.jpg"
+    },
+    {
+      "frame": "frame_000020_38.00.jpg",
+      "timestamp": 38.0,
+      "text": "ЮРИЙ ЛИ - А PIRAMIDA \" шшшишшшшш Ш ФҮШИНГ",
+      "items": [
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.5026
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8522
+        },
+        {
+          "text": "-",
+          "confidence": 0.4716
+        },
+        {
+          "text": "А",
+          "confidence": 0.5232
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.8545
+        },
+        {
+          "text": "\"",
+          "confidence": 0.4967
+        },
+        {
+          "text": "шшшишшшшш",
+          "confidence": 0.663
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.3653
+        },
+        {
+          "text": "ФҮШИНГ",
+          "confidence": 0.358
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000021_40.00.jpg",
+      "timestamp": 40.0,
+      "text": "\\\\ а / smpgmﬂnm.xz -- ЕТІІ",
+      "items": [
+        {
+          "text": "\\\\",
+          "confidence": 0.5566
+        },
+        {
+          "text": "а",
+          "confidence": 0.499
+        },
+        {
+          "text": "/",
+          "confidence": 0.6528
+        },
+        {
+          "text": "smpgmﬂnm.xz",
+          "confidence": 0.4566
+        },
+        {
+          "text": "--",
+          "confidence": 0.404
+        },
+        {
+          "text": "ЕТІІ",
+          "confidence": 0.404
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000022_42.00.jpg",
+      "timestamp": 42.0,
+      "text": "Жеткізілім Мекен-Жайы Толық Мекен-Жайы (Міндетті Емес) ЮРИЙ ЛИ STOP_PIRAMIDA.KZ Kana Штат/ Аудан / Аймақ Пошта Индексі 8 kzpostal.abxi.top — частный доступ ^ М Готово П M uy KEHT T WW 3 X ) ПЛДАРДЫ ВТІРІК ТОЛТЫРДЫҚ. е«жячсмитьБЮю « а— \" далз (^ „ АРФ Вр",
+      "items": [
+        {
+          "text": "Жеткізілім",
+          "confidence": 0.9234
+        },
+        {
+          "text": "Мекен-Жайы",
+          "confidence": 0.9178
+        },
+        {
+          "text": "Толық",
+          "confidence": 0.9235
+        },
+        {
+          "text": "Мекен-Жайы",
+          "confidence": 0.9208
+        },
+        {
+          "text": "(Міндетті",
+          "confidence": 0.9262
+        },
+        {
+          "text": "Емес)",
+          "confidence": 0.9288
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8403
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8961
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.8261
+        },
+        {
+          "text": "Kana",
+          "confidence": 0.924
+        },
+        {
+          "text": "Штат/",
+          "confidence": 0.9286
+        },
+        {
+          "text": "Аудан",
+          "confidence": 0.9218
+        },
+        {
+          "text": "/",
+          "confidence": 0.9269
+        },
+        {
+          "text": "Аймақ",
+          "confidence": 0.9256
+        },
+        {
+          "text": "Пошта",
+          "confidence": 0.925
+        },
+        {
+          "text": "Индексі",
+          "confidence": 0.925
+        },
+        {
+          "text": "8",
+          "confidence": 0.8817
+        },
+        {
+          "text": "kzpostal.abxi.top",
+          "confidence": 0.9174
+        },
+        {
+          "text": "—",
+          "confidence": 0.9205
+        },
+        {
+          "text": "частный",
+          "confidence": 0.8917
+        },
+        {
+          "text": "доступ",
+          "confidence": 0.9202
+        },
+        {
+          "text": "^",
+          "confidence": 0.333
+        },
+        {
+          "text": "М",
+          "confidence": 0.333
+        },
+        {
+          "text": "Готово",
+          "confidence": 0.8852
+        },
+        {
+          "text": "П",
+          "confidence": 0.8299
+        },
+        {
+          "text": "M",
+          "confidence": 0.7453
+        },
+        {
+          "text": "uy",
+          "confidence": 0.7499
+        },
+        {
+          "text": "KEHT",
+          "confidence": 0.4934
+        },
+        {
+          "text": "T",
+          "confidence": 0.4252
+        },
+        {
+          "text": "WW",
+          "confidence": 0.4252
+        },
+        {
+          "text": "3",
+          "confidence": 0.9485
+        },
+        {
+          "text": "X",
+          "confidence": 0.9581
+        },
+        {
+          "text": ")",
+          "confidence": 0.848
+        },
+        {
+          "text": "ПЛДАРДЫ",
+          "confidence": 0.584
+        },
+        {
+          "text": "ВТІРІК",
+          "confidence": 0.9122
+        },
+        {
+          "text": "ТОЛТЫРДЫҚ.",
+          "confidence": 0.9166
+        },
+        {
+          "text": "е«жячсмитьБЮю",
+          "confidence": 0.3738
+        },
+        {
+          "text": "«",
+          "confidence": 0.9251
+        },
+        {
+          "text": "а—",
+          "confidence": 0.1898
+        },
+        {
+          "text": "\"",
+          "confidence": 0.064
+        },
+        {
+          "text": "далз",
+          "confidence": 0.4441
+        },
+        {
+          "text": "(^",
+          "confidence": 0.8183
+        },
+        {
+          "text": "„",
+          "confidence": 0.3886
+        },
+        {
+          "text": "АРФ",
+          "confidence": 0.0
+        },
+        {
+          "text": "Вр",
+          "confidence": 0.0
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000023_44.00.jpg",
+      "timestamp": 44.0,
+      "text": "Пошта Индексі Электрондық Пошта Телефон Нөмірі Дереу Жаңартыңыз ‘ @ е Ев Ес) & Бастапқы бет Сэлем-саукаттар Банк Телемдер Профиль 8 kzpostal.abxi.top — частный доступ ^` Готово ПНатИМ ЕГЕ 1 Ё І в і 2 i “\" n‘\": ‘ll ! _7 R — _:‚ ь, - 9__ Ф ХЦч шшыы ьэюя : H a (]",
+      "items": [
+        {
+          "text": "Пошта",
+          "confidence": 0.9212
+        },
+        {
+          "text": "Индексі",
+          "confidence": 0.9012
+        },
+        {
+          "text": "Электрондық",
+          "confidence": 0.9284
+        },
+        {
+          "text": "Пошта",
+          "confidence": 0.9222
+        },
+        {
+          "text": "Телефон",
+          "confidence": 0.9126
+        },
+        {
+          "text": "Нөмірі",
+          "confidence": 0.9269
+        },
+        {
+          "text": "Дереу",
+          "confidence": 0.926
+        },
+        {
+          "text": "Жаңартыңыз",
+          "confidence": 0.924
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4774
+        },
+        {
+          "text": "@",
+          "confidence": 0.435
+        },
+        {
+          "text": "е",
+          "confidence": 0.6304
+        },
+        {
+          "text": "Ев",
+          "confidence": 0.6455
+        },
+        {
+          "text": "Ес)",
+          "confidence": 0.6516
+        },
+        {
+          "text": "&",
+          "confidence": 0.7935
+        },
+        {
+          "text": "Бастапқы",
+          "confidence": 0.9146
+        },
+        {
+          "text": "бет",
+          "confidence": 0.9285
+        },
+        {
+          "text": "Сэлем-саукаттар",
+          "confidence": 0.9115
+        },
+        {
+          "text": "Банк",
+          "confidence": 0.9228
+        },
+        {
+          "text": "Телемдер",
+          "confidence": 0.9101
+        },
+        {
+          "text": "Профиль",
+          "confidence": 0.7864
+        },
+        {
+          "text": "8",
+          "confidence": 0.8733
+        },
+        {
+          "text": "kzpostal.abxi.top",
+          "confidence": 0.9187
+        },
+        {
+          "text": "—",
+          "confidence": 0.9288
+        },
+        {
+          "text": "частный",
+          "confidence": 0.9131
+        },
+        {
+          "text": "доступ",
+          "confidence": 0.9169
+        },
+        {
+          "text": "^`",
+          "confidence": 0.644
+        },
+        {
+          "text": "Готово",
+          "confidence": 0.9021
+        },
+        {
+          "text": "ПНатИМ",
+          "confidence": 0.0
+        },
+        {
+          "text": "ЕГЕ",
+          "confidence": 0.1106
+        },
+        {
+          "text": "1",
+          "confidence": 0.6261
+        },
+        {
+          "text": "Ё",
+          "confidence": 0.5948
+        },
+        {
+          "text": "І",
+          "confidence": 0.7541
+        },
+        {
+          "text": "в",
+          "confidence": 0.6208
+        },
+        {
+          "text": "і",
+          "confidence": 0.6386
+        },
+        {
+          "text": "2",
+          "confidence": 0.5898
+        },
+        {
+          "text": "i",
+          "confidence": 0.863
+        },
+        {
+          "text": "“\"",
+          "confidence": 0.2057
+        },
+        {
+          "text": "n‘\":",
+          "confidence": 0.676
+        },
+        {
+          "text": "‘ll",
+          "confidence": 0.6822
+        },
+        {
+          "text": "!",
+          "confidence": 0.6526
+        },
+        {
+          "text": "_7",
+          "confidence": 0.8016
+        },
+        {
+          "text": "R",
+          "confidence": 0.0
+        },
+        {
+          "text": "—",
+          "confidence": 0.0
+        },
+        {
+          "text": "_:‚",
+          "confidence": 0.547
+        },
+        {
+          "text": "ь,",
+          "confidence": 0.422
+        },
+        {
+          "text": "-",
+          "confidence": 0.5431
+        },
+        {
+          "text": "9__",
+          "confidence": 0.6955
+        },
+        {
+          "text": "Ф",
+          "confidence": 0.0
+        },
+        {
+          "text": "ХЦч",
+          "confidence": 0.0
+        },
+        {
+          "text": "шшыы",
+          "confidence": 0.8008
+        },
+        {
+          "text": "ьэюя",
+          "confidence": 0.8737
+        },
+        {
+          "text": ":",
+          "confidence": 0.5908
+        },
+        {
+          "text": "H",
+          "confidence": 0.9299
+        },
+        {
+          "text": "a",
+          "confidence": 0.901
+        },
+        {
+          "text": "(]",
+          "confidence": 0.5307
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000024_46.00.jpg",
+      "timestamp": 46.0,
+      "text": "= — POSTKZ Қызметтерменсервистер Меніңжіберілімдерім — Истор Онлайн төлем Жеткізу үшін бізге кейбір қызмет ақысын төлеу керек. Төлемнен кейін сіздің пакетіңіз қайта шығарылады паушалдық сома: 25 Т Карта Ұстаушы Карточка Нөмірі ОНДА БАНК КАРТАСЫНЫҢ БАРЛЫҚ Бе o ДЕРЕКТЕРІН, ;",
+      "items": [
+        {
+          "text": "=",
+          "confidence": 0.9692
+        },
+        {
+          "text": "—",
+          "confidence": 0.2291
+        },
+        {
+          "text": "POSTKZ",
+          "confidence": 0.2062
+        },
+        {
+          "text": "Қызметтерменсервистер",
+          "confidence": 0.8426
+        },
+        {
+          "text": "Меніңжіберілімдерім",
+          "confidence": 0.9212
+        },
+        {
+          "text": "—",
+          "confidence": 0.7335
+        },
+        {
+          "text": "Истор",
+          "confidence": 0.7335
+        },
+        {
+          "text": "Онлайн",
+          "confidence": 0.9315
+        },
+        {
+          "text": "төлем",
+          "confidence": 0.9328
+        },
+        {
+          "text": "Жеткізу",
+          "confidence": 0.9289
+        },
+        {
+          "text": "үшін",
+          "confidence": 0.9297
+        },
+        {
+          "text": "бізге",
+          "confidence": 0.9237
+        },
+        {
+          "text": "кейбір",
+          "confidence": 0.9187
+        },
+        {
+          "text": "қызмет",
+          "confidence": 0.9201
+        },
+        {
+          "text": "ақысын",
+          "confidence": 0.9232
+        },
+        {
+          "text": "төлеу",
+          "confidence": 0.9265
+        },
+        {
+          "text": "керек.",
+          "confidence": 0.9323
+        },
+        {
+          "text": "Төлемнен",
+          "confidence": 0.9208
+        },
+        {
+          "text": "кейін",
+          "confidence": 0.9261
+        },
+        {
+          "text": "сіздің",
+          "confidence": 0.9302
+        },
+        {
+          "text": "пакетіңіз",
+          "confidence": 0.9154
+        },
+        {
+          "text": "қайта",
+          "confidence": 0.9154
+        },
+        {
+          "text": "шығарылады",
+          "confidence": 0.9243
+        },
+        {
+          "text": "паушалдық",
+          "confidence": 0.9277
+        },
+        {
+          "text": "сома:",
+          "confidence": 0.9275
+        },
+        {
+          "text": "25",
+          "confidence": 0.9657
+        },
+        {
+          "text": "Т",
+          "confidence": 0.9656
+        },
+        {
+          "text": "Карта",
+          "confidence": 0.9259
+        },
+        {
+          "text": "Ұстаушы",
+          "confidence": 0.9145
+        },
+        {
+          "text": "Карточка",
+          "confidence": 0.929
+        },
+        {
+          "text": "Нөмірі",
+          "confidence": 0.9252
+        },
+        {
+          "text": "ОНДА",
+          "confidence": 0.8609
+        },
+        {
+          "text": "БАНК",
+          "confidence": 0.8962
+        },
+        {
+          "text": "КАРТАСЫНЫҢ",
+          "confidence": 0.6289
+        },
+        {
+          "text": "БАРЛЫҚ",
+          "confidence": 0.925
+        },
+        {
+          "text": "Бе",
+          "confidence": 0.5393
+        },
+        {
+          "text": "o",
+          "confidence": 0.241
+        },
+        {
+          "text": "ДЕРЕКТЕРІН,",
+          "confidence": 0.916
+        },
+        {
+          "text": ";",
+          "confidence": 0.6224
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000025_48.00.jpg",
+      "timestamp": 48.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000024_46.00.jpg"
+    },
+    {
+      "frame": "frame_000026_50.00.jpg",
+      "timestamp": 50.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000024_46.00.jpg"
+    },
+    {
+      "frame": "frame_000027_52.00.jpg",
+      "timestamp": 52.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000024_46.00.jpg"
+    },
+    {
+      "frame": "frame_000028_54.00.jpg",
+      "timestamp": 54.0,
+      "text": "а’ ЮЮРИЙ Л/ Ф ' o STOP_PIRAMIDA.KZ . | | PIRAMIDA s ФИШИНГ",
+      "items": [
+        {
+          "text": "а’",
+          "confidence": 0.5339
+        },
+        {
+          "text": "ЮЮРИЙ",
+          "confidence": 0.3514
+        },
+        {
+          "text": "Л/",
+          "confidence": 0.7743
+        },
+        {
+          "text": "Ф",
+          "confidence": 0.8524
+        },
+        {
+          "text": "'",
+          "confidence": 0.4947
+        },
+        {
+          "text": "o",
+          "confidence": 0.4798
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.7594
+        },
+        {
+          "text": ".",
+          "confidence": 0.4762
+        },
+        {
+          "text": "|",
+          "confidence": 0.7259
+        },
+        {
+          "text": "|",
+          "confidence": 0.1292
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.7425
+        },
+        {
+          "text": "s",
+          "confidence": 0.0
+        },
+        {
+          "text": "ФИШИНГ",
+          "confidence": 0.5923
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000029_56.00.jpg",
+      "timestamp": 56.0,
+      "text": "Ж ё зтогтджкзш 21 \\\\\\\\ 4 Е l\\w‘;ﬂ, % \\:Ё* :і“'.“ 4 ST@ P > 1/ Ы",
+      "items": [
+        {
+          "text": "Ж",
+          "confidence": 0.4313
+        },
+        {
+          "text": "ё",
+          "confidence": 0.5575
+        },
+        {
+          "text": "зтогтджкзш",
+          "confidence": 0.4579
+        },
+        {
+          "text": "21",
+          "confidence": 0.3636
+        },
+        {
+          "text": "\\\\\\\\",
+          "confidence": 0.4025
+        },
+        {
+          "text": "4",
+          "confidence": 0.8231
+        },
+        {
+          "text": "Е",
+          "confidence": 0.8102
+        },
+        {
+          "text": "l\\w‘;ﬂ,",
+          "confidence": 0.3288
+        },
+        {
+          "text": "%",
+          "confidence": 0.6009
+        },
+        {
+          "text": "\\:Ё*",
+          "confidence": 0.3082
+        },
+        {
+          "text": ":і“'.“",
+          "confidence": 0.4814
+        },
+        {
+          "text": "4",
+          "confidence": 0.9517
+        },
+        {
+          "text": "ST@",
+          "confidence": 0.6342
+        },
+        {
+          "text": "P",
+          "confidence": 0.8964
+        },
+        {
+          "text": ">",
+          "confidence": 0.7233
+        },
+        {
+          "text": "1/",
+          "confidence": 0.4519
+        },
+        {
+          "text": "Ы",
+          "confidence": 0.2372
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000030_58.00.jpg",
+      "timestamp": 58.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000029_56.00.jpg"
+    },
+    {
+      "frame": "frame_000031_60.00.jpg",
+      "timestamp": 60.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000029_56.00.jpg"
+    },
+    {
+      "frame": "frame_000032_62.00.jpg",
+      "timestamp": 62.0,
+      "text": "ФИШИНГ _ ®",
+      "items": [
+        {
+          "text": "ФИШИНГ",
+          "confidence": 0.8249
+        },
+        {
+          "text": "_",
+          "confidence": 0.5738
+        },
+        {
+          "text": "®",
+          "confidence": 0.5738
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000033_64.00.jpg",
+      "timestamp": 64.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000032_62.00.jpg"
+    },
+    {
+      "frame": "frame_000034_66.00.jpg",
+      "timestamp": 66.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000032_62.00.jpg"
+    },
+    {
+      "frame": "frame_000035_68.00.jpg",
+      "timestamp": 68.0,
+      "text": "g = = ЮРИЙ ЛИ Ё STOP_PIRAMIDA.KZ '1 \\\\ < stop_piramida.kz © ’\\‹А 1V 891 40,2тыс. 26 \\ ы 'А -\"1 публикации подписчики ПОДПИСКИ ~ (ﬁ“ І Ли Юрий » 00 ¢ ABTOP ЦИФРОВОГО KOHTEHTA = 7070 ФРАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ ® % и НЕТОЛЬКО@ K ГОЙ % БЕСПЛАТНЫЕ КОНСУЛЬТАЦИИИ ещё T / @ taplink.cc/stoppiramidakz ABTOP 16 х^ х х^ КІЛІШНЕБЕШЕШІ, 33 АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ. - ОПРОЕКТЕ (=l а , / БТӨР оНУ e Й --о AN ey - БЕСІРЕДЕЛ М 00 — с бе ЫЛс БШЫТАЛТЕЕ р”дспэ.пв“кдд РАСПАКОВКА «=> ү) INVESTGURU WOMAN INVEST ре 7Е/ N Y - S",
+      "items": [
+        {
+          "text": "g",
+          "confidence": 0.2878
+        },
+        {
+          "text": "=",
+          "confidence": 0.2978
+        },
+        {
+          "text": "=",
+          "confidence": 0.4766
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.2166
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8385
+        },
+        {
+          "text": "Ё",
+          "confidence": 0.3702
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.5703
+        },
+        {
+          "text": "'1",
+          "confidence": 0.4667
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.8649
+        },
+        {
+          "text": "<",
+          "confidence": 0.7229
+        },
+        {
+          "text": "stop_piramida.kz",
+          "confidence": 0.7295
+        },
+        {
+          "text": "©",
+          "confidence": 0.6356
+        },
+        {
+          "text": "’\\‹А",
+          "confidence": 0.5045
+        },
+        {
+          "text": "1V",
+          "confidence": 0.2764
+        },
+        {
+          "text": "891",
+          "confidence": 0.8912
+        },
+        {
+          "text": "40,2тыс.",
+          "confidence": 0.7447
+        },
+        {
+          "text": "26",
+          "confidence": 0.9397
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7477
+        },
+        {
+          "text": "ы",
+          "confidence": 0.7606
+        },
+        {
+          "text": "'А",
+          "confidence": 0.411
+        },
+        {
+          "text": "-\"1",
+          "confidence": 0.6464
+        },
+        {
+          "text": "публикации",
+          "confidence": 0.8473
+        },
+        {
+          "text": "подписчики",
+          "confidence": 0.9182
+        },
+        {
+          "text": "ПОДПИСКИ",
+          "confidence": 0.8859
+        },
+        {
+          "text": "~",
+          "confidence": 0.9249
+        },
+        {
+          "text": "(ﬁ“",
+          "confidence": 0.4381
+        },
+        {
+          "text": "І",
+          "confidence": 0.6778
+        },
+        {
+          "text": "Ли",
+          "confidence": 0.9199
+        },
+        {
+          "text": "Юрий",
+          "confidence": 0.9013
+        },
+        {
+          "text": "»",
+          "confidence": 0.377
+        },
+        {
+          "text": "00",
+          "confidence": 0.1919
+        },
+        {
+          "text": "¢",
+          "confidence": 0.5668
+        },
+        {
+          "text": "ABTOP",
+          "confidence": 0.9209
+        },
+        {
+          "text": "ЦИФРОВОГО",
+          "confidence": 0.921
+        },
+        {
+          "text": "KOHTEHTA",
+          "confidence": 0.906
+        },
+        {
+          "text": "=",
+          "confidence": 0.6059
+        },
+        {
+          "text": "7070",
+          "confidence": 0.5944
+        },
+        {
+          "text": "ФРАСПАКОВКА",
+          "confidence": 0.6146
+        },
+        {
+          "text": "ФИНАНСОВЫХ",
+          "confidence": 0.9216
+        },
+        {
+          "text": "ПИРАМИД",
+          "confidence": 0.9221
+        },
+        {
+          "text": "И",
+          "confidence": 0.97
+        },
+        {
+          "text": "s",
+          "confidence": 0.2394
+        },
+        {
+          "text": "МОШЕННИКОВ",
+          "confidence": 0.8622
+        },
+        {
+          "text": "®",
+          "confidence": 0.8343
+        },
+        {
+          "text": "%",
+          "confidence": 0.9049
+        },
+        {
+          "text": "и",
+          "confidence": 0.7658
+        },
+        {
+          "text": "НЕТОЛЬКО@",
+          "confidence": 0.5051
+        },
+        {
+          "text": "K",
+          "confidence": 0.7331
+        },
+        {
+          "text": "ГОЙ",
+          "confidence": 0.177
+        },
+        {
+          "text": "%",
+          "confidence": 0.8528
+        },
+        {
+          "text": "БЕСПЛАТНЫЕ",
+          "confidence": 0.9088
+        },
+        {
+          "text": "КОНСУЛЬТАЦИИИ",
+          "confidence": 0.912
+        },
+        {
+          "text": "ещё",
+          "confidence": 0.8071
+        },
+        {
+          "text": "T",
+          "confidence": 0.4691
+        },
+        {
+          "text": "/",
+          "confidence": 0.9034
+        },
+        {
+          "text": "@",
+          "confidence": 0.7855
+        },
+        {
+          "text": "taplink.cc/stoppiramidakz",
+          "confidence": 0.9108
+        },
+        {
+          "text": "ABTOP",
+          "confidence": 0.9235
+        },
+        {
+          "text": "16",
+          "confidence": 0.8238
+        },
+        {
+          "text": "х^",
+          "confidence": 0.4258
+        },
+        {
+          "text": "х",
+          "confidence": 0.0
+        },
+        {
+          "text": "х^",
+          "confidence": 0.4176
+        },
+        {
+          "text": "КІЛІШНЕБЕШЕШІ,",
+          "confidence": 0.2179
+        },
+        {
+          "text": "33",
+          "confidence": 0.2179
+        },
+        {
+          "text": "АҚПАРАТЫҢЫЗДЫ",
+          "confidence": 0.0
+        },
+        {
+          "text": "ЕЛҚТАЙСЫЗ.",
+          "confidence": 0.0
+        },
+        {
+          "text": "-",
+          "confidence": 0.9148
+        },
+        {
+          "text": "ОПРОЕКТЕ",
+          "confidence": 0.8265
+        },
+        {
+          "text": "(=l",
+          "confidence": 0.0
+        },
+        {
+          "text": "а",
+          "confidence": 0.5538
+        },
+        {
+          "text": ",",
+          "confidence": 0.4195
+        },
+        {
+          "text": "/",
+          "confidence": 0.8666
+        },
+        {
+          "text": "БТӨР",
+          "confidence": 0.757
+        },
+        {
+          "text": "оНУ",
+          "confidence": 0.0012
+        },
+        {
+          "text": "e",
+          "confidence": 0.0912
+        },
+        {
+          "text": "Й",
+          "confidence": 0.5761
+        },
+        {
+          "text": "--о",
+          "confidence": 0.6386
+        },
+        {
+          "text": "AN",
+          "confidence": 0.3991
+        },
+        {
+          "text": "ey",
+          "confidence": 0.3041
+        },
+        {
+          "text": "-",
+          "confidence": 0.863
+        },
+        {
+          "text": "БЕСІРЕДЕЛ",
+          "confidence": 0.7082
+        },
+        {
+          "text": "М",
+          "confidence": 0.0
+        },
+        {
+          "text": "00",
+          "confidence": 0.0
+        },
+        {
+          "text": "—",
+          "confidence": 0.578
+        },
+        {
+          "text": "с",
+          "confidence": 0.8652
+        },
+        {
+          "text": "бе",
+          "confidence": 0.5183
+        },
+        {
+          "text": "ЫЛс",
+          "confidence": 0.0
+        },
+        {
+          "text": "БШЫТАЛТЕЕ",
+          "confidence": 0.0042
+        },
+        {
+          "text": "р”дспэ.пв“кдд",
+          "confidence": 0.4878
+        },
+        {
+          "text": "РАСПАКОВКА",
+          "confidence": 0.8669
+        },
+        {
+          "text": "«=>",
+          "confidence": 0.6203
+        },
+        {
+          "text": "ү)",
+          "confidence": 0.8184
+        },
+        {
+          "text": "INVESTGURU",
+          "confidence": 0.907
+        },
+        {
+          "text": "WOMAN",
+          "confidence": 0.9197
+        },
+        {
+          "text": "INVEST",
+          "confidence": 0.9084
+        },
+        {
+          "text": "ре",
+          "confidence": 0.6026
+        },
+        {
+          "text": "7Е/",
+          "confidence": 0.3031
+        },
+        {
+          "text": "N",
+          "confidence": 0.2129
+        },
+        {
+          "text": "Y",
+          "confidence": 0.5592
+        },
+        {
+          "text": "-",
+          "confidence": 0.368
+        },
+        {
+          "text": "S",
+          "confidence": 0.3127
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000036_70.00.jpg",
+      "timestamp": 70.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000035_68.00.jpg"
+    }
+  ],
+  "full_text": "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ. ) БҰЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ. БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН. B 3Т0М ВИДЕОРОЛИКЕ ИСПОЛЬЗУЮТСЯ ДАННЫЕ ИВИЗУАЛЬНЫЕ МАТЕРИАЛЫ ИЗ ОТКРЫТЫХ ИСТОЧНИКОВ ДЛЯ ИНФОРМАЦИОННОГО ОБЗОРА И КРИТИКИ. ДАННЫЙ РОЛИК НЕ НОСИТ ЦЕЛИ МОНЕТИЗАЦИИ ИЛИ КОММЕРЧЕСКОЙ ВЫГОДЫ. ДАННЫЙ РОЛИК НАПРАВЛЕН НА ПОВЫШЕНИЕ ОСВЕДОМЛЕННОСТИ О ПРИНИМАЕМЫХ ФИНАНСОВЫХ РЕШЕНИЯХ. THIS VIDED USES ОАТА АМО VISUAL MATERIALS FROM ОРЕМ SOURCES FOR INFORMATIONAL REVIEW AND CRITICISM. THIS VIDEO IS NOT INTENDED FOR MONETIZATION ОВ COMMERCIAL GAIN, THIS VIDED IS AIMED AT RAISING AWARENESS ABOUT FINANCIAL DECISIONS.\nС Е 572 | e , (0ОТАР, БІЗ БҮГІН ФИШИНГ ТАҚЫРЫБЫН\n% _ PiRANIDA МИ ШШ ФИШИНГ\n/т ШЛЕР БІТБҮГІ Ф/ШИНГДЯҚЫРЫЕЫН АШАМЫЗ. ФИШИНГ\n10PHA ЛИ / & , Ч STOP_PIRAMIDA.KZ „ A IRAMIDA ЖӘНЕЗ/Л ҚАЗАҚОТАНДА ҚАЛАЙ ЖУМЫС\nЮРИЙ ЛИ STOP_PIRAMIDAKZ х WAV Y ! қ ХМАН ШГ ИИ ™ а ҮЕ “ «З Хөткмілу ү/ » \\ > э ханңарныңы? т ЭОМОр = w== Фегіңіз. SMS e жо-с тоқтатыңыз, МӘ Ty Сгтезлесін қайтз ннн «жиесе сілтемені Хабы- еее ‚ б тіініңНІ 1|’ ЭР 1 \"l‘l\"“‘ll A o й\n<ө - = “, „” cnrivhuozv@outlook.com ЮРИЙ ЛИ Messaqe STOP_PIRAMIDA.KZ Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top ————— (Y деп жауап беріңіз. SMS шығыңыз және тоқтатыңыз, 5М5 белсендіру сілтемесін қайта ашыңыз немесе сілтемені Safari- ге көшіріп, оны ашыңыз)\ncnrivhuozv@outlook.com ЮРИЙ ЛИ $ТОР_РИВАМИОА К Сегодня 13:3 Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top e —— abbW.tOp @ Updated 2 hours ago () Domain Information Domair abbw.top Registrar JIANGSU BANGNING SCIENCE & TECHNOLOGY CO. LTD . ” САЙ Expires Ог 2024-06-30 ЙЕ ӨЗДЕРІН КАЗПОШТАМЫЗ ДЕП Registrant Contact State guizhou\n<ө ey ; cnriuvhuozv@outlook.com ЮРИЙ ЛИ STOP_PIRAMIDAKZ Сегодня Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top abbW.tOp Updated 2 hours ago () Dom e, 7*’77 й В OHbIH АТЫНА ПАКЕТ КЕЛДІ ДЕЙДІ,/ Registrar JIANGSU BANGNING SCIENCE & TECHNOLOGY CO. LTD Registered Ог 2023-06-30 = Expires Ог 2024-06-30 БАИТ а ғ Вр ЗАРЕГИСТРИРОВАН В ГУИЧЖОУ, КИТАЙ ЗЬ ыы State guizhou Name Servers alexia.ns.cloudfle rory.ns.cloudflare.com Registrant Contact Srganizatior ше State guizhou\n,‘\\ ё’ зтшжж\\%ш B ФИШИНГ\nЮРИЙ ЛИ . Р STOP_PIRAMIDA.KZ %’ 3 „‹_„’ А РІКАМ/рА ) — @\n| . ' о’ АААа ОСЫТЕГЛТЕМЕЖРКЫЛЫ ЕТЕМІ? ЖӘНЕ БЙ ФҮШИНГ\n= — POST.KZ Қызметтерменсервистер Меніңжіберілімдерім Истор Жеткізу жағдайы Сіздің пакет нөміріңіз: 531849320 Жеткізу туралы хабарлама “ Жеткізу мекен-жайы анық емес болғандықтан, сіздің пакетіңіз жеткізілмейді “ Сіздің пакетіңіз біздің жұмыс орталығына оралды “ Сіздің мекен-жайыңызды жаңартыңыз, біз қайтадан 08.04.2024 жеткіземіз 1 : () , | ПОШТА БӘГЕ НӨМІР БРД/ |\n27 “а ФИШИНГ\n427 ЮРИЙ ЛИ ; щ / STOP_PIRAMIDAKZ -” ст @ р ӘР\nр V/ STOP_PIRAMIDA.KZ - L ? 4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК TAPYIObI ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО — ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки / История запросов Адреса доставки “ Найти посылку 531849320 росз: RF270145546CN Информация о посы Полный маршрут посылки кі (= S НОО а се а O қ т S ТЕ) hitps//post kz/servic Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность :;;“:;ш:?\" cepauco трек-номера, либо дождитесь прибытия почтового отправления на территорию\n. - , wibia . ЮРИЙ ЛИ . ..J’ услуги и қомпағии же/ ? СУЛ,4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК ТАРИФЫ. ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО — ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки — История запросов Адреса доставки Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность : трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана ; Информация о посы TR SRS e AR ¥ еее e аа Ы ИО і TOMIDI WY | | () : | Ь к . |для отслежи! % | 0051.К2/5егуіс Полный маршрут пәсолки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность Ц;;‘;&“;:“ сервисо трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана n в\nЮРИЙ ЛИ - А PIRAMIDA \" шшшишшшшш Ш ФҮШИНГ\n\\\\ а / smpgmﬂnm.xz -- ЕТІІ\nЖеткізілім Мекен-Жайы Толық Мекен-Жайы (Міндетті Емес) ЮРИЙ ЛИ STOP_PIRAMIDA.KZ Kana Штат/ Аудан / Аймақ Пошта Индексі 8 kzpostal.abxi.top — частный доступ ^ М Готово П M uy KEHT T WW 3 X ) ПЛДАРДЫ ВТІРІК ТОЛТЫРДЫҚ. е«жячсмитьБЮю « а— \" далз (^ „ АРФ Вр\nПошта Индексі Электрондық Пошта Телефон Нөмірі Дереу Жаңартыңыз ‘ @ е Ев Ес) & Бастапқы бет Сэлем-саукаттар Банк Телемдер Профиль 8 kzpostal.abxi.top — частный доступ ^` Готово ПНатИМ ЕГЕ 1 Ё І в і 2 i “\" n‘\": ‘ll ! _7 R — _:‚ ь, - 9__ Ф ХЦч шшыы ьэюя : H a (]\n= — POSTKZ Қызметтерменсервистер Меніңжіберілімдерім — Истор Онлайн төлем Жеткізу үшін бізге кейбір қызмет ақысын төлеу керек. Төлемнен кейін сіздің пакетіңіз қайта шығарылады паушалдық сома: 25 Т Карта Ұстаушы Карточка Нөмірі ОНДА БАНК КАРТАСЫНЫҢ БАРЛЫҚ Бе o ДЕРЕКТЕРІН, ;\nа’ ЮЮРИЙ Л/ Ф ' o STOP_PIRAMIDA.KZ . | | PIRAMIDA s ФИШИНГ\nЖ ё зтогтджкзш 21 \\\\\\\\ 4 Е l\\w‘;ﬂ, % \\:Ё* :і“'.“ 4 ST@ P > 1/ Ы\nФИШИНГ _ ®\ng = = ЮРИЙ ЛИ Ё STOP_PIRAMIDA.KZ '1 \\\\ < stop_piramida.kz © ’\\‹А 1V 891 40,2тыс. 26 \\ ы 'А -\"1 публикации подписчики ПОДПИСКИ ~ (ﬁ“ І Ли Юрий » 00 ¢ ABTOP ЦИФРОВОГО KOHTEHTA = 7070 ФРАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ ® % и НЕТОЛЬКО@ K ГОЙ % БЕСПЛАТНЫЕ КОНСУЛЬТАЦИИИ ещё T / @ taplink.cc/stoppiramidakz ABTOP 16 х^ х х^ КІЛІШНЕБЕШЕШІ, 33 АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ. - ОПРОЕКТЕ (=l а , / БТӨР оНУ e Й --о AN ey - БЕСІРЕДЕЛ М 00 — с бе ЫЛс БШЫТАЛТЕЕ р”дспэ.пв“кдд РАСПАКОВКА «=> ү) INVESTGURU WOMAN INVEST ре 7Е/ N Y - S",
+  "text_segments": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ. ) БҰЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ. БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН. B 3Т0М ВИДЕОРОЛИКЕ ИСПОЛЬЗУЮТСЯ ДАННЫЕ ИВИЗУАЛЬНЫЕ МАТЕРИАЛЫ ИЗ ОТКРЫТЫХ ИСТОЧНИКОВ ДЛЯ ИНФОРМАЦИОННОГО ОБЗОРА И КРИТИКИ. ДАННЫЙ РОЛИК НЕ НОСИТ ЦЕЛИ МОНЕТИЗАЦИИ ИЛИ КОММЕРЧЕСКОЙ ВЫГОДЫ. ДАННЫЙ РОЛИК НАПРАВЛЕН НА ПОВЫШЕНИЕ ОСВЕДОМЛЕННОСТИ О ПРИНИМАЕМЫХ ФИНАНСОВЫХ РЕШЕНИЯХ. THIS VIDED USES ОАТА АМО VISUAL MATERIALS FROM ОРЕМ SOURCES FOR INFORMATIONAL REVIEW AND CRITICISM. THIS VIDEO IS NOT INTENDED FOR MONETIZATION ОВ COMMERCIAL GAIN, THIS VIDED IS AIMED AT RAISING AWARENESS ABOUT FINANCIAL DECISIONS.",
+      "confidence": 0.863,
+      "source_frames": [
+        "frame_000001_0.00.jpg"
+      ]
+    },
+    {
+      "start": 2.0,
+      "end": 2.0,
+      "text": "С Е 572 | e , (0ОТАР, БІЗ БҮГІН ФИШИНГ ТАҚЫРЫБЫН",
+      "confidence": 0.5763,
+      "source_frames": [
+        "frame_000002_2.00.jpg"
+      ]
+    },
+    {
+      "start": 4.0,
+      "end": 4.0,
+      "text": "% _ PiRANIDA МИ ШШ ФИШИНГ",
+      "confidence": 0.5347,
+      "source_frames": [
+        "frame_000003_4.00.jpg"
+      ]
+    },
+    {
+      "start": 6.0,
+      "end": 6.0,
+      "text": "/т ШЛЕР БІТБҮГІ Ф/ШИНГДЯҚЫРЫЕЫН АШАМЫЗ. ФИШИНГ",
+      "confidence": 0.2361,
+      "source_frames": [
+        "frame_000004_6.00.jpg"
+      ]
+    },
+    {
+      "start": 8.0,
+      "end": 8.0,
+      "text": "10PHA ЛИ / & , Ч STOP_PIRAMIDA.KZ „ A IRAMIDA ЖӘНЕЗ/Л ҚАЗАҚОТАНДА ҚАЛАЙ ЖУМЫС",
+      "confidence": 0.7061,
+      "source_frames": [
+        "frame_000005_8.00.jpg"
+      ]
+    },
+    {
+      "start": 10.0,
+      "end": 10.0,
+      "text": "ЮРИЙ ЛИ STOP_PIRAMIDAKZ х WAV Y ! қ ХМАН ШГ ИИ ™ а ҮЕ “ «З Хөткмілу ү/ » \\ > э ханңарныңы? т ЭОМОр = w== Фегіңіз. SMS e жо-с тоқтатыңыз, МӘ Ty Сгтезлесін қайтз ннн «жиесе сілтемені Хабы- еее ‚ б тіініңНІ 1|’ ЭР 1 \"l‘l\"“‘ll A o й",
+      "confidence": 0.408,
+      "source_frames": [
+        "frame_000006_10.00.jpg"
+      ]
+    },
+    {
+      "start": 12.0,
+      "end": 12.0,
+      "text": "<ө - = “, „” cnrivhuozv@outlook.com ЮРИЙ ЛИ Messaqe STOP_PIRAMIDA.KZ Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top ————— (Y деп жауап беріңіз. SMS шығыңыз және тоқтатыңыз, 5М5 белсендіру сілтемесін қайта ашыңыз немесе сілтемені Safari- ге көшіріп, оны ашыңыз)",
+      "confidence": 0.837,
+      "source_frames": [
+        "frame_000007_12.00.jpg"
+      ]
+    },
+    {
+      "start": 14.0,
+      "end": 14.0,
+      "text": "cnrivhuozv@outlook.com ЮРИЙ ЛИ $ТОР_РИВАМИОА К Сегодня 13:3 Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top e —— abbW.tOp @ Updated 2 hours ago () Domain Information Domair abbw.top Registrar JIANGSU BANGNING SCIENCE & TECHNOLOGY CO. LTD . ” САЙ Expires Ог 2024-06-30 ЙЕ ӨЗДЕРІН КАЗПОШТАМЫЗ ДЕП Registrant Contact State guizhou",
+      "confidence": 0.8184,
+      "source_frames": [
+        "frame_000008_14.00.jpg"
+      ]
+    },
+    {
+      "start": 16.0,
+      "end": 16.0,
+      "text": "<ө ey ; cnriuvhuozv@outlook.com ЮРИЙ ЛИ STOP_PIRAMIDAKZ Сегодня Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top abbW.tOp Updated 2 hours ago () Dom e, 7*’77 й В OHbIH АТЫНА ПАКЕТ КЕЛДІ ДЕЙДІ,/ Registrar JIANGSU BANGNING SCIENCE & TECHNOLOGY CO. LTD Registered Ог 2023-06-30 = Expires Ог 2024-06-30 БАИТ а ғ Вр ЗАРЕГИСТРИРОВАН В ГУИЧЖОУ, КИТАЙ ЗЬ ыы State guizhou Name Servers alexia.ns.cloudfle rory.ns.cloudflare.com Registrant Contact Srganizatior ше State guizhou",
+      "confidence": 0.7795,
+      "source_frames": [
+        "frame_000009_16.00.jpg"
+      ]
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": ",‘\\ ё’ зтшжж\\%ш B ФИШИНГ",
+      "confidence": 0.4849,
+      "source_frames": [
+        "frame_000010_18.00.jpg",
+        "frame_000011_20.00.jpg"
+      ]
+    },
+    {
+      "start": 22.0,
+      "end": 22.0,
+      "text": "ЮРИЙ ЛИ . Р STOP_PIRAMIDA.KZ %’ 3 „‹_„’ А РІКАМ/рА ) — @",
+      "confidence": 0.7337,
+      "source_frames": [
+        "frame_000012_22.00.jpg"
+      ]
+    },
+    {
+      "start": 24.0,
+      "end": 24.0,
+      "text": "| . ' о’ АААа ОСЫТЕГЛТЕМЕЖРКЫЛЫ ЕТЕМІ? ЖӘНЕ БЙ ФҮШИНГ",
+      "confidence": 0.2437,
+      "source_frames": [
+        "frame_000013_24.00.jpg"
+      ]
+    },
+    {
+      "start": 26.0,
+      "end": 26.0,
+      "text": "= — POST.KZ Қызметтерменсервистер Меніңжіберілімдерім Истор Жеткізу жағдайы Сіздің пакет нөміріңіз: 531849320 Жеткізу туралы хабарлама “ Жеткізу мекен-жайы анық емес болғандықтан, сіздің пакетіңіз жеткізілмейді “ Сіздің пакетіңіз біздің жұмыс орталығына оралды “ Сіздің мекен-жайыңызды жаңартыңыз, біз қайтадан 08.04.2024 жеткіземіз 1 : () , | ПОШТА БӘГЕ НӨМІР БРД/ |",
+      "confidence": 0.8333,
+      "source_frames": [
+        "frame_000014_26.00.jpg"
+      ]
+    },
+    {
+      "start": 28.0,
+      "end": 28.0,
+      "text": "27 “а ФИШИНГ",
+      "confidence": 0.5061,
+      "source_frames": [
+        "frame_000015_28.00.jpg"
+      ]
+    },
+    {
+      "start": 30.0,
+      "end": 30.0,
+      "text": "427 ЮРИЙ ЛИ ; щ / STOP_PIRAMIDAKZ -” ст @ р ӘР",
+      "confidence": 0.5499,
+      "source_frames": [
+        "frame_000016_30.00.jpg"
+      ]
+    },
+    {
+      "start": 32.0,
+      "end": 32.0,
+      "text": "р V/ STOP_PIRAMIDA.KZ - L ? 4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК TAPYIObI ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО — ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки / История запросов Адреса доставки “ Найти посылку 531849320 росз: RF270145546CN Информация о посы Полный маршрут посылки кі (= S НОО а се а O қ т S ТЕ) hitps//post kz/servic Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность :;;“:;ш:?\" cepauco трек-номера, либо дождитесь прибытия почтового отправления на территорию",
+      "confidence": 0.6897,
+      "source_frames": [
+        "frame_000017_32.00.jpg"
+      ]
+    },
+    {
+      "start": 34.0,
+      "end": 36.0,
+      "text": ". - , wibia . ЮРИЙ ЛИ . ..J’ услуги и қомпағии же/ ? СУЛ,4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК ТАРИФЫ. ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО — ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки — История запросов Адреса доставки Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность : трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана ; Информация о посы TR SRS e AR ¥ еее e аа Ы ИО і TOMIDI WY | | () : | Ь к . |для отслежи! % | 0051.К2/5егуіс Полный маршрут пәсолки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность Ц;;‘;&“;:“ сервисо трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана n в",
+      "confidence": 0.7123,
+      "source_frames": [
+        "frame_000018_34.00.jpg",
+        "frame_000019_36.00.jpg"
+      ]
+    },
+    {
+      "start": 38.0,
+      "end": 38.0,
+      "text": "ЮРИЙ ЛИ - А PIRAMIDA \" шшшишшшшш Ш ФҮШИНГ",
+      "confidence": 0.5652,
+      "source_frames": [
+        "frame_000020_38.00.jpg"
+      ]
+    },
+    {
+      "start": 40.0,
+      "end": 40.0,
+      "text": "\\\\ а / smpgmﬂnm.xz -- ЕТІІ",
+      "confidence": 0.4955,
+      "source_frames": [
+        "frame_000021_40.00.jpg"
+      ]
+    },
+    {
+      "start": 42.0,
+      "end": 42.0,
+      "text": "Жеткізілім Мекен-Жайы Толық Мекен-Жайы (Міндетті Емес) ЮРИЙ ЛИ STOP_PIRAMIDA.KZ Kana Штат/ Аудан / Аймақ Пошта Индексі 8 kzpostal.abxi.top — частный доступ ^ М Готово П M uy KEHT T WW 3 X ) ПЛДАРДЫ ВТІРІК ТОЛТЫРДЫҚ. е«жячсмитьБЮю « а— \" далз (^ „ АРФ Вр",
+      "confidence": 0.7267,
+      "source_frames": [
+        "frame_000022_42.00.jpg"
+      ]
+    },
+    {
+      "start": 44.0,
+      "end": 44.0,
+      "text": "Пошта Индексі Электрондық Пошта Телефон Нөмірі Дереу Жаңартыңыз ‘ @ е Ев Ес) & Бастапқы бет Сэлем-саукаттар Банк Телемдер Профиль 8 kzpostal.abxi.top — частный доступ ^` Готово ПНатИМ ЕГЕ 1 Ё І в і 2 i “\" n‘\": ‘ll ! _7 R — _:‚ ь, - 9__ Ф ХЦч шшыы ьэюя : H a (]",
+      "confidence": 0.6749,
+      "source_frames": [
+        "frame_000023_44.00.jpg"
+      ]
+    },
+    {
+      "start": 46.0,
+      "end": 52.0,
+      "text": "= — POSTKZ Қызметтерменсервистер Меніңжіберілімдерім — Истор Онлайн төлем Жеткізу үшін бізге кейбір қызмет ақысын төлеу керек. Төлемнен кейін сіздің пакетіңіз қайта шығарылады паушалдық сома: 25 Т Карта Ұстаушы Карточка Нөмірі ОНДА БАНК КАРТАСЫНЫҢ БАРЛЫҚ Бе o ДЕРЕКТЕРІН, ;",
+      "confidence": 0.8345,
+      "source_frames": [
+        "frame_000024_46.00.jpg",
+        "frame_000025_48.00.jpg",
+        "frame_000026_50.00.jpg",
+        "frame_000027_52.00.jpg"
+      ]
+    },
+    {
+      "start": 54.0,
+      "end": 54.0,
+      "text": "а’ ЮЮРИЙ Л/ Ф ' o STOP_PIRAMIDA.KZ . | | PIRAMIDA s ФИШИНГ",
+      "confidence": 0.5317,
+      "source_frames": [
+        "frame_000028_54.00.jpg"
+      ]
+    },
+    {
+      "start": 56.0,
+      "end": 60.0,
+      "text": "Ж ё зтогтджкзш 21 \\\\\\\\ 4 Е l\\w‘;ﬂ, % \\:Ё* :і“'.“ 4 ST@ P > 1/ Ы",
+      "confidence": 0.5565,
+      "source_frames": [
+        "frame_000029_56.00.jpg",
+        "frame_000030_58.00.jpg",
+        "frame_000031_60.00.jpg"
+      ]
+    },
+    {
+      "start": 62.0,
+      "end": 66.0,
+      "text": "ФИШИНГ _ ®",
+      "confidence": 0.6575,
+      "source_frames": [
+        "frame_000032_62.00.jpg",
+        "frame_000033_64.00.jpg",
+        "frame_000034_66.00.jpg"
+      ]
+    },
+    {
+      "start": 68.0,
+      "end": 70.0,
+      "text": "g = = ЮРИЙ ЛИ Ё STOP_PIRAMIDA.KZ '1 \\\\ < stop_piramida.kz © ’\\‹А 1V 891 40,2тыс. 26 \\ ы 'А -\"1 публикации подписчики ПОДПИСКИ ~ (ﬁ“ І Ли Юрий » 00 ¢ ABTOP ЦИФРОВОГО KOHTEHTA = 7070 ФРАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ ® % и НЕТОЛЬКО@ K ГОЙ % БЕСПЛАТНЫЕ КОНСУЛЬТАЦИИИ ещё T / @ taplink.cc/stoppiramidakz ABTOP 16 х^ х х^ КІЛІШНЕБЕШЕШІ, 33 АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ. - ОПРОЕКТЕ (=l а , / БТӨР оНУ e Й --о AN ey - БЕСІРЕДЕЛ М 00 — с бе ЫЛс БШЫТАЛТЕЕ р”дспэ.пв“кдд РАСПАКОВКА «=> ү) INVESTGURU WOMAN INVEST ре 7Е/ N Y - S",
+      "confidence": 0.592,
+      "source_frames": [
+        "frame_000035_68.00.jpg",
+        "frame_000036_70.00.jpg"
+      ]
+    }
+  ]
+}

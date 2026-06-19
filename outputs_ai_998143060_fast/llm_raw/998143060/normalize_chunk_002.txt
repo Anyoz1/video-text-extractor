@@ -1,0 +1,27 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Correction engine for ASR/OCR text from fraud-prevention videos.
+    *   **Input:** JSON containing a task description, video_id, chunk_id, start, end, and a timeline array with audio segments containing raw text.
+    *   **Output:** Valid JSON only. No thinking, reasoning, markdown, or explanations.
+    *   **Constraints:**
+        *   Do not translate.
+        *   Preserve Russian and Kazakh.
+        *   Do not invent facts.
+        *   Preserve phone numbers, URLs, Telegram usernames, amounts, bank names, promo codes.
+        *   If unsure, keep the raw text.
+        *   Output JSON keys: `chunk_id`, `start`, `end`, `normalized_timeline`, `warnings`.
+        *   Each `normalized_timeline` item must contain: `type`, `start`, `end`, `raw_text`, `normalized_text`.
+    *   **Input Data:**
+        *   `chunk_id`: 2
+        *   `start`: 39.68
+        *   `end`: 49.68
+        *   `timeline`: Two audio segments.
+            1.  `text`: "Не оставляйте, пожалуйста, банковские реквизиты и свои персональные данные, на непонятных неизвестных фамфсилках, потому что это приведет кубыдков."
+            2.  `text`: "Будьте с нами подписывайтесь, дальше будет много интересного."
+
+2.  **Evaluate the Input Text for Corrections:**
+    *   Segment 1: "Не оставляйте, пожалуйста, банковские реквизиты и свои персональные данные, на непонятных неизвестных фамфсилках, потому что это приведет кубыдков."
+        *   "фамфсилках" -> This looks like a speech-to-text error. Likely "ссылках" (links). "фамф" is not a word. "ссылках" fits the context of "bank details on unknown links".
+        *   "кубыдков" -> This looks like a speech-to-text error. Likely "убытку" (loss/damage) or "убытки" (plural). "кубыдков" sounds like "убытков" (losses) or "убытку". Given the context of fraud prevention ("don't leave data... this will lead to..."), "убытку" (loss) or "убытки" (losses) makes sense. "кубыдков" is likely "убытков" (genitive plural of убыток) or "убытку" (accusative singular). Let's look at the phonetics. "кубыдков" -> "убытков". "ку" vs "уб". "быд" vs "быт". "ов" vs "ов". It's a common ASR error for "убытков" (losses). Or perhaps "убытку". Let's check common fraud phrases. "приведет к убыткам" (leads to losses). "приведет кубыдков" is definitely wrong. "убытков" (genitive plural) fits "приведет к убыткам" or "приведет убытков". Wait, "приведет" (leads) usually takes accusative. "приведет к убыткам". But the text says "приведет кубыдков". Maybe "убытку" (accusative singular). "приведет убытку" is grammatically slightly off (usually "приведет к убытку"). However, colloquial speech might drop "к". "убытков" (genitive plural) is often used in "приведет к убыткам". Let's assume "убытков" is the intended word based on phonetic similarity (кубыдков vs убытков). Actually, "кубыдков" is very close to "убытков" if the 'у' is misheard as 'к' (unlikely) or if it's a dialect. Wait, "кубыдков" -> "убытков". 'к' vs 'у'. 'б' vs 'б'. 'ы' vs 'ы'. 'д' vs 'т'. 'о' vs 'о'. 'в' vs 'в'. 'к' vs 'с'. It's quite garbled.
+        *   Alternative: "убытку". "кубыдков" -> "убытку". 'к' vs '

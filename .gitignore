@@ -1,0 +1,20 @@
+.venv/
+outputs/**
+!outputs/
+!outputs/**/
+!outputs/**/.gitkeep
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.env
+
+# Large video and generated media files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav

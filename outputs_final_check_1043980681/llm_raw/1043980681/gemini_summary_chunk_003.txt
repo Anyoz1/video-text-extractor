@@ -1,0 +1,5 @@
+{
+  "chunk_id": 3,
+  "start": 17.5,
+  "end": 30.0,
+  "short_summary": "The video describes a phishing scam. A user is instructed to click a link to update their address for package delivery. The link leads to

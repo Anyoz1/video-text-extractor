@@ -1,0 +1,39 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Input: A JSON object containing video summaries (chunks) with evidence (OCR, audio, text).
+    *   Task: Create a final evidence-based fraud-prevention report.
+    *   Output Format: Valid JSON only. No markdown, no thinking, no explanations.
+    *   Fields required: `status`, `short_summary`, `detailed_summary`, `languages_detected`, `possible_scam_type`, `key_claims`, `entities`, `risk_signals`, `evidence_timeline`, `chunk_count`, `warnings`.
+    *   Constraints: Use only supplied evidence. If evidence is weak, say insufficient evidence. Do not invent a scam type.
+
+2.  **Analyze the Input Data:**
+    *   `video_id`: "998143060"
+    *   `chunk_count`: 3
+    *   `summaries`:
+        *   Chunk 1 (0.0 - 13.56):
+            *   Short Summary: Mentions "распаковка" (unboxing), "сериал флого пацанной кровь на свальти" (likely "Слово пацана" - Word of the Man), "машинники" (likely "машины" or slang for scammers/tech), "банки рун" (banks of Russia), "400 сайтов", "МОШЕННИК" (SCAMMER).
+            *   Key Claims: None explicitly in the JSON structure, but text mentions "Мошенники начали красть данные".
+            *   Entities: None specific (phones, urls, etc. empty in JSON).
+            *   Risk Signals: "поддельные сайты или домены", "платная подписка", "ввод ФИО или телефона".
+            *   Evidence Timeline: OCR text "МОШЕННИК", OCR text about "398 поддельных доменов", "С 1 ноября мошенники создали...".
+        *   Chunk 2 (13.56 - 30.0):
+            *   Short Summary: Mentions "поплотной подписки" (likely "платной подписки"), "купить подписку", "Збивая свои персональные данные" (likely "Собирая" or "Забирая"), "телефон фамилии и имя", "реквизиты банковской карты", "секретный код на обратной стороне карты" (CVV).
+            *   Key Claims: None explicitly.
+            *   Entities: None specific.
+            *   Risk Signals: "ввод реквизитов карты", "CVV или секретный код карты".
+            *   Evidence Timeline: Audio about subscription, OCR about "12 руб", Audio about personal data/card details, OCR about "Видеоhd.online", Audio about CVV.
+        *   Chunk 3 (39.68 - 49.68):
+            *   Short Summary: Warning not to leave bank details on unknown sites ("непонятных неизвестных фамфсилках" - likely "сайтах"), "приведет кубыдков" (likely "убьет" or "убьет" - leads to loss).
+            *   Key Claims: None.
+            *   Entities: None.
+            *   Risk Signals: None.
+            *   Evidence Timeline: Audio warning about bank details.
+
+3.  **Synthesize Findings:**
+    *   **Status:** The evidence strongly suggests a scam. The OCR explicitly says "МОШЕННИК" (SCAMMER). The content describes creating fake sites for streaming, collecting personal data, and payment info.
+    *   **Short Summary:** Scammers created fake streaming sites to steal personal data and payment info.
+    *   **Detailed Summary:** Combine the chunks. Scammers created 398-400 fake domains for a series ("Слово пацана"). They offer paid subscriptions. They collect personal data (name, phone, ID) and card details (including CVV). The video warns against leaving bank details on unknown sites.
+    *   **Languages Detected:** Russian (based on text like "МОШЕННИК", "сериал", "банки", "подписки").
+    *   **Possible Scam Type:** Phishing / Credential Theft / Fake Streaming Site / Data Theft. The text explicitly mentions "поддельные домены" (fake domains) and "красть данные" (stealing data).
+    *   **Key Claims:** Scammers created fake domains for streaming. They collect personal data and

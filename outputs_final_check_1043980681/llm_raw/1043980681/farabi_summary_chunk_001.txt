@@ -1,0 +1,36 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Constraints:**
+        *   Respond in plain text (no JSON).
+        *   Do not translate Russian/Kazakh.
+        *   Do not invent facts.
+        *   Use only supplied ASR/readable OCR evidence.
+    *   **Input Data:**
+        *   Video ID: 1043980681
+        *   Chunk ID: 1
+        *   Time Range: 8.0 - 17.5 seconds
+        *   Audio Segments: Two segments (8.58-13.18, 13.18-17.5) containing Kazakh/Russian text.
+        *   OCR Snippets: Three snippets (8.0-8.0, 10.0-10.0, 12.0-12.0) containing text that looks like a phishing message.
+        *   Extracted Entities (from input): phones, urls, telegram, banks, amounts, promo_codes.
+        *   Risk Signals (from input): Empty.
+
+2.  **Analyze the Input Data:**
+    *   **Audio:**
+        *   Segment 1 (8.58-13.18): "Один из наших подписчиков получил, вот неизвестная стойщика, вот такое ДСМС." (One of our subscribers received, here an unknown holder, here such SMS.)
+        *   Segment 2 (13.18-17.5): "Здесь представляется Коспочта и говорят, что якобы в юадрис пришел некий пакет," (Here PostKazakhstan presents and says that apparently a certain package came in the post office,)
+        *   *Note:* The audio is in Russian/Kazakh mix. The text is garbled but recognizable as a scam script.
+    *   **OCR:**
+        *   Snippet 1 (8.0-8.0): "10PHA ЛИ Ч STOP_PIRAMIDA.KZ A IRAMIDA ЖӘНЕЗ/Л ҚАЗАҚОТАНДА ҚАЛАЙ ЖУМЫС" (Looks like a header or title related to STOP_PIRAMIDA.KZ).
+        *   Snippet 2 (10.0-10.0): "STOP_PIRAMIDA т ЭОМОр w== Фегіңіз. SMS e жо-с тоқтатыңыз, МӘ Ty Сгтезлесін қайтз ннн «жиесе сілтемені Хабы- еее б тіініңНІ 1 ЭР 1 \"l‘l\"“‘ll A o й" (Contains STOP_PIRAMIDA.KZ, instructions to stop SMS, etc.).
+        *   Snippet 3 (12.0-12.0): "<ө cnrivhuozv@outlook.com ЮРИЙ ЛИ Messaqe STOP_PIRAMIDA.KZ Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top (Y деп жауап беріңіз. SMS шығыңыз және тоқтатыңыз, 5М5 белсендіру сілтемені қайта ашыңыз немесе сілтемені Safari- ге көшіріп, оны ашыңыз)"
+        *   *Key Content:* This is a phishing email/message claiming a package arrived at the post office but delivery is paused because there's no address number. It asks to reply "Y", click a link (https://postkz.abbw.top), or open Safari.
+    *   **Entities:**
+        *   URL: https://postkz.abbw.top (Suspicious, looks like a spoof of postkz.kz).
+        *   Email: cnrivhuozv@outlook.com (Sender).
+        *   Name: ЮРИЙ ЛИ (Sender name).
+        *   Domain: STOP_PIRAMIDA.KZ (Mentioned in text).
+        *   Service: "Коспочта" (PostKazakhstan).
+    *   **Risk Signals

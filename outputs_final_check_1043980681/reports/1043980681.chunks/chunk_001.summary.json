@@ -1,0 +1,27 @@
+{
+  "chunk_id": 1,
+  "start": 8.0,
+  "end": 17.5,
+  "status": "partial_llm_text",
+  "llm_output_mode": "reasoning_discarded_fallback",
+  "short_summary": "Один из наших подписчиков получил, вот неизвестная стойщика, вот такое ДСМС. Здесь представляется Коспочта и говорят, что якобы в юадрис пришел некий пакет,\n10PHA ЛИ Ч STOP_PIRAMIDA.KZ A IRAMIDA ЖӘНЕЗ/Л ҚАЗАҚОТАНДА ҚАЛАЙ ЖУМЫС\nSTOP_PIRAMIDA SMS e жо-с тоқтатыңыз, МӘ Ty Сгтезлесін қайтз ннн «жиесе сілтемені Хабы- еее б тіініңНІ 1 ЭР 1 \"l‘l\"“‘ll A o й\n<ө cnrivhuozv@outlook.com ЮРИЙ ЛИ Messaqe STOP_PIRAMIDA.KZ Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан",
+  "detailed_summary": "Один из наших подписчиков получил, вот неизвестная стойщика, вот такое ДСМС. Здесь представляется Коспочта и говорят, что якобы в юадрис пришел некий пакет,\n10PHA ЛИ Ч STOP_PIRAMIDA.KZ A IRAMIDA ЖӘНЕЗ/Л ҚАЗАҚОТАНДА ҚАЛАЙ ЖУМЫС\nSTOP_PIRAMIDA SMS e жо-с тоқтатыңыз, МӘ Ty Сгтезлесін қайтз ннн «жиесе сілтемені Хабы- еее б тіініңНІ 1 ЭР 1 \"l‘l\"“‘ll A o й\n<ө cnrivhuozv@outlook.com ЮРИЙ ЛИ Messaqe STOP_PIRAMIDA.KZ Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top (Y деп жауап беріңіз. SMS шығыңыз және тоқтатыңыз, 5М5 белсендіру сілтемесін қайта ашыңыз немесе сілтемені Safari- ге көшіріп, оны ашыңыз)",
+  "key_claims": [],
+  "entities": {
+    "phones": [],
+    "urls": [
+      "outlook.com",
+      "https://postkz.abbw.top"
+    ],
+    "telegram": [],
+    "banks": [],
+    "amounts": [],
+    "promo_codes": []
+  },
+  "risk_signals": [],
+  "evidence_timeline": [],
+  "warnings": [
+    "Deterministic postprocessing used",
+    "Gemini quota exceeded; deterministic fallback used"
+  ]
+}

@@ -1,0 +1,45 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Constraints:**
+        *   Respond in plain text (no JSON).
+        *   Do not translate Russian/Kazakh.
+        *   Do not invent facts.
+        *   Use only supplied ASR/readable OCR evidence.
+    *   **Input Data:** A JSON object containing video_id, chunk_id, start/end times, audio_segments (empty), readable_ocr_snippets (text), extracted_entities (empty lists), and risk_signals (empty list).
+
+2.  **Analyze the Input Data:**
+    *   `video_id`: "1043980681"
+    *   `chunk_id`: 4
+    *   `start`: 32.0
+    *   `end`: 32.0
+    *   `audio_segments`: [] (Empty)
+    *   `readable_ocr_snippets`:
+        *   Text: "STOP_PIRAMIDA.KZ 4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК TAPYIObI ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки История запросов Адреса доставки Найти посылку 531849320 росз: RF270145546CN Информация о посы Полный маршрут посылки кі S НОО а се а O қ т S ТЕ) hitps//post kz/servic Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность cepauco трек-номера, либо дождитесь прибытия почтового отправления на территорию"
+        *   Start/End: 32.0
+    *   `extracted_entities`: Empty (phones, urls, telegram, banks, amounts, promo_codes).
+    *   `risk_signals`: Empty.
+
+3.  **Process the OCR Text:**
+    *   The text appears to be a screenshot or OCR output from a website or app interface.
+    *   Key phrase: "STOP_PIRAMIDA.KZ" (This looks like a domain name, possibly related to a scam or a warning site, but in the context of OCR evidence, it's a URL/Entity).
+    *   Key phrase: "531849320" (Tracking number).
+    *   Key phrase: "росз: RF270145546CN" (Russian Post tracking code).
+    *   Key phrase: "hitps//post kz/servic" (URL, likely typo for https).
+    *   Key phrase: "Отсутствует информация по данному трек номеру 531849320." (No information found for this tracking number).
+    *   Key phrase: "Проверьте правильность cepauco трек-номера" (Check correctness of tracking number).
+    *   Key phrase: "либо дождитесь прибытия почтового отправления на территорию" (or wait for the package to arrive on the territory).
+    *   Context: The text seems to be a warning message or a status page indicating a tracking number is invalid or package not found.
+    *   "STOP_PIRAMIDA.KZ" suggests a domain often associated with anti-piracy or anti-scam warnings, but could also be a phishing domain. Given the context of "STOP", it might be a warning site. However, the OCR text itself looks like a mix of a menu and a specific error message.
+    *   The text "STOP_PIRAMIDA.KZ" is prominent at the start.
+    *   The URL "hitps//post kz/servic" is malformed (hitps instead of https).
+
+4.  **Draft the Summary:**
+    *   **Claims:** The OCR text indicates a tracking status check for package 531849320. It states no information is found for this tracking number. It advises checking the number.
+    *   **Entities:**
+        *   Domain/URL: STOP_PIRAMIDA.KZ
+        *   Tracking Number: 531849320
+        *   Post Code: RF270145546CN
+        *   URL: hit

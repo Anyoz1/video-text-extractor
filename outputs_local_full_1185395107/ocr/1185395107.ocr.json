@@ -1,0 +1,2443 @@
+{
+  "video_id": "1185395107",
+  "frames": [
+    {
+      "frame": "frame_000001_0.00.jpg",
+      "timestamp": 0.0,
+      "text": "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ. ‚ БУЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ. БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН. В ЭТОМ ВИДЕОРОЛИКЕ ИСПОЛЬЗУЮТСЯ ДАННЫЕ ИВИЗУАЛЬНЫЕ МАТЕРИАЛЫ H3 ОТКРЫТЫХ ИСТОЧНИКОВ ДЛЯ ИНФОРМАЦИОННОГО ОБЗОРА И КРИТИКИ. ДАННЫЙ РОЛИК НЕ HOCHT ЦЕЛИ МОНЕТИЗАЦИИ ИЛИКОММЕРЧЕСКОЙ ВЫГОДЫ. ДАННЫЙ РОЛИК НАПРАВЛЕН НАПОВЫШЕНИЕ ОСВЕДОМЛЕННОСТИ 0 ПРИНИМАЕМЫХ ФИНАНСОВЫХ РЕШЕНИЯХ. THIS МОЕО USES DATA АНО VISUAL MATERIALS FROM OPEN SOURCES FOR INFORMATIDNAL REVIEW AND CRITICISM. THIS VIDEO IS NOT INTENDED FOR MONETIZATION 08 COMMERCIAL GAIN. THIS VIDEQ IS AIMED AT RAISING AWARENESS ABOUT FINANCIAL DECISIONS.",
+      "items": [
+        {
+          "text": "БҰЛ",
+          "confidence": 0.9303
+        },
+        {
+          "text": "БЕЙНЕРОЛИКТЕ",
+          "confidence": 0.8776
+        },
+        {
+          "text": "АҚПАРАТТЫҚ",
+          "confidence": 0.8559
+        },
+        {
+          "text": "ШОЛУ",
+          "confidence": 0.9143
+        },
+        {
+          "text": "МЕН",
+          "confidence": 0.9324
+        },
+        {
+          "text": "СЫН",
+          "confidence": 0.8894
+        },
+        {
+          "text": "ҮШІН",
+          "confidence": 0.8933
+        },
+        {
+          "text": "АШЫК",
+          "confidence": 0.4887
+        },
+        {
+          "text": "КӨЗДЕРДЕН",
+          "confidence": 0.9267
+        },
+        {
+          "text": "АЛЫНҒАН",
+          "confidence": 0.8779
+        },
+        {
+          "text": "ДЕРЕКТЕР",
+          "confidence": 0.9174
+        },
+        {
+          "text": "МЕН",
+          "confidence": 0.9236
+        },
+        {
+          "text": "ВИЗУАЛДЫ",
+          "confidence": 0.9073
+        },
+        {
+          "text": "МАТЕРИАЛДАР",
+          "confidence": 0.9181
+        },
+        {
+          "text": "ПАЙДАЛАНЫЛАДЫ.",
+          "confidence": 0.8591
+        },
+        {
+          "text": "‚",
+          "confidence": 0.4279
+        },
+        {
+          "text": "БУЛ",
+          "confidence": 0.9109
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.9109
+        },
+        {
+          "text": "КОММЕРЦИЯЛЫҚ",
+          "confidence": 0.8554
+        },
+        {
+          "text": "ПАЙДАНЫ",
+          "confidence": 0.9217
+        },
+        {
+          "text": "КӨЗДЕМЕЙДІ.",
+          "confidence": 0.9247
+        },
+        {
+          "text": "БҰЛ",
+          "confidence": 0.9253
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.9114
+        },
+        {
+          "text": "ҚАРЖЫЛЫҚ",
+          "confidence": 0.9283
+        },
+        {
+          "text": "ШЕШІМДЕР",
+          "confidence": 0.8159
+        },
+        {
+          "text": "ТУРАЛЫ",
+          "confidence": 0.9207
+        },
+        {
+          "text": "МАҒЛҰМАТТЫ",
+          "confidence": 0.9238
+        },
+        {
+          "text": "АРТТЫРУҒА",
+          "confidence": 0.927
+        },
+        {
+          "text": "БАҒЫТТАЛҒАН.",
+          "confidence": 0.8936
+        },
+        {
+          "text": "В",
+          "confidence": 0.962
+        },
+        {
+          "text": "ЭТОМ",
+          "confidence": 0.931
+        },
+        {
+          "text": "ВИДЕОРОЛИКЕ",
+          "confidence": 0.8863
+        },
+        {
+          "text": "ИСПОЛЬЗУЮТСЯ",
+          "confidence": 0.911
+        },
+        {
+          "text": "ДАННЫЕ",
+          "confidence": 0.9242
+        },
+        {
+          "text": "ИВИЗУАЛЬНЫЕ",
+          "confidence": 0.7391
+        },
+        {
+          "text": "МАТЕРИАЛЫ",
+          "confidence": 0.9159
+        },
+        {
+          "text": "H3",
+          "confidence": 0.8464
+        },
+        {
+          "text": "ОТКРЫТЫХ",
+          "confidence": 0.8889
+        },
+        {
+          "text": "ИСТОЧНИКОВ",
+          "confidence": 0.8815
+        },
+        {
+          "text": "ДЛЯ",
+          "confidence": 0.8364
+        },
+        {
+          "text": "ИНФОРМАЦИОННОГО",
+          "confidence": 0.8364
+        },
+        {
+          "text": "ОБЗОРА",
+          "confidence": 0.8905
+        },
+        {
+          "text": "И",
+          "confidence": 0.9327
+        },
+        {
+          "text": "КРИТИКИ.",
+          "confidence": 0.8896
+        },
+        {
+          "text": "ДАННЫЙ",
+          "confidence": 0.9075
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.8836
+        },
+        {
+          "text": "НЕ",
+          "confidence": 0.9272
+        },
+        {
+          "text": "HOCHT",
+          "confidence": 0.9021
+        },
+        {
+          "text": "ЦЕЛИ",
+          "confidence": 0.8652
+        },
+        {
+          "text": "МОНЕТИЗАЦИИ",
+          "confidence": 0.8685
+        },
+        {
+          "text": "ИЛИКОММЕРЧЕСКОЙ",
+          "confidence": 0.4456
+        },
+        {
+          "text": "ВЫГОДЫ.",
+          "confidence": 0.8824
+        },
+        {
+          "text": "ДАННЫЙ",
+          "confidence": 0.919
+        },
+        {
+          "text": "РОЛИК",
+          "confidence": 0.919
+        },
+        {
+          "text": "НАПРАВЛЕН",
+          "confidence": 0.9296
+        },
+        {
+          "text": "НАПОВЫШЕНИЕ",
+          "confidence": 0.8918
+        },
+        {
+          "text": "ОСВЕДОМЛЕННОСТИ",
+          "confidence": 0.9235
+        },
+        {
+          "text": "0",
+          "confidence": 0.9112
+        },
+        {
+          "text": "ПРИНИМАЕМЫХ",
+          "confidence": 0.9112
+        },
+        {
+          "text": "ФИНАНСОВЫХ",
+          "confidence": 0.909
+        },
+        {
+          "text": "РЕШЕНИЯХ.",
+          "confidence": 0.6297
+        },
+        {
+          "text": "THIS",
+          "confidence": 0.7626
+        },
+        {
+          "text": "МОЕО",
+          "confidence": 0.7157
+        },
+        {
+          "text": "USES",
+          "confidence": 0.9215
+        },
+        {
+          "text": "DATA",
+          "confidence": 0.9215
+        },
+        {
+          "text": "АНО",
+          "confidence": 0.8182
+        },
+        {
+          "text": "VISUAL",
+          "confidence": 0.8909
+        },
+        {
+          "text": "MATERIALS",
+          "confidence": 0.9047
+        },
+        {
+          "text": "FROM",
+          "confidence": 0.9208
+        },
+        {
+          "text": "OPEN",
+          "confidence": 0.8913
+        },
+        {
+          "text": "SOURCES",
+          "confidence": 0.894
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9281
+        },
+        {
+          "text": "INFORMATIDNAL",
+          "confidence": 0.5632
+        },
+        {
+          "text": "REVIEW",
+          "confidence": 0.9158
+        },
+        {
+          "text": "AND",
+          "confidence": 0.9026
+        },
+        {
+          "text": "CRITICISM.",
+          "confidence": 0.878
+        },
+        {
+          "text": "THIS",
+          "confidence": 0.9179
+        },
+        {
+          "text": "VIDEO",
+          "confidence": 0.3646
+        },
+        {
+          "text": "IS",
+          "confidence": 0.8538
+        },
+        {
+          "text": "NOT",
+          "confidence": 0.9298
+        },
+        {
+          "text": "INTENDED",
+          "confidence": 0.9294
+        },
+        {
+          "text": "FOR",
+          "confidence": 0.9235
+        },
+        {
+          "text": "MONETIZATION",
+          "confidence": 0.9114
+        },
+        {
+          "text": "08",
+          "confidence": 0.933
+        },
+        {
+          "text": "COMMERCIAL",
+          "confidence": 0.8824
+        },
+        {
+          "text": "GAIN.",
+          "confidence": 0.7929
+        },
+        {
+          "text": "THIS",
+          "confidence": 0.8707
+        },
+        {
+          "text": "VIDEQ",
+          "confidence": 0.8555
+        },
+        {
+          "text": "IS",
+          "confidence": 0.9002
+        },
+        {
+          "text": "AIMED",
+          "confidence": 0.9211
+        },
+        {
+          "text": "AT",
+          "confidence": 0.9325
+        },
+        {
+          "text": "RAISING",
+          "confidence": 0.9296
+        },
+        {
+          "text": "AWARENESS",
+          "confidence": 0.8614
+        },
+        {
+          "text": "ABOUT",
+          "confidence": 0.9251
+        },
+        {
+          "text": "FINANCIAL",
+          "confidence": 0.9099
+        },
+        {
+          "text": "DECISIONS.",
+          "confidence": 0.9253
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000002_2.00.jpg",
+      "timestamp": 2.0,
+      "text": "A 3 Z N\\ | l' \\\\ - І І 7 ( ь e ДЕРБЕС ДЕРЕКТЕРДІҢ ЖАППАЙ АРУЫ БҰЛ ТЕК ҚАЗАҚСТАНДА ҒАНА м Д ПРОБЛЕМА ЕМЕС. “ \" ^ я ‚›'ч 4 é‘\\.:",
+      "items": [
+        {
+          "text": "A",
+          "confidence": 0.9678
+        },
+        {
+          "text": "3",
+          "confidence": 0.789
+        },
+        {
+          "text": "Z",
+          "confidence": 0.8866
+        },
+        {
+          "text": "N\\",
+          "confidence": 0.4146
+        },
+        {
+          "text": "|",
+          "confidence": 0.6266
+        },
+        {
+          "text": "l'",
+          "confidence": 0.5737
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.3607
+        },
+        {
+          "text": "-",
+          "confidence": 0.9172
+        },
+        {
+          "text": "І",
+          "confidence": 0.1321
+        },
+        {
+          "text": "І",
+          "confidence": 0.8338
+        },
+        {
+          "text": "7",
+          "confidence": 0.8203
+        },
+        {
+          "text": "(",
+          "confidence": 0.8731
+        },
+        {
+          "text": "ь",
+          "confidence": 0.5036
+        },
+        {
+          "text": "e",
+          "confidence": 0.3964
+        },
+        {
+          "text": "ДЕРБЕС",
+          "confidence": 0.9249
+        },
+        {
+          "text": "ДЕРЕКТЕРДІҢ",
+          "confidence": 0.9209
+        },
+        {
+          "text": "ЖАППАЙ",
+          "confidence": 0.9196
+        },
+        {
+          "text": "АРУЫ",
+          "confidence": 0.4964
+        },
+        {
+          "text": "БҰЛ",
+          "confidence": 0.9087
+        },
+        {
+          "text": "ТЕК",
+          "confidence": 0.9246
+        },
+        {
+          "text": "ҚАЗАҚСТАНДА",
+          "confidence": 0.9252
+        },
+        {
+          "text": "ҒАНА",
+          "confidence": 0.9252
+        },
+        {
+          "text": "м",
+          "confidence": 0.6193
+        },
+        {
+          "text": "Д",
+          "confidence": 0.7293
+        },
+        {
+          "text": "ПРОБЛЕМА",
+          "confidence": 0.5408
+        },
+        {
+          "text": "ЕМЕС.",
+          "confidence": 0.5408
+        },
+        {
+          "text": "“",
+          "confidence": 0.6282
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7621
+        },
+        {
+          "text": "^",
+          "confidence": 0.7143
+        },
+        {
+          "text": "я",
+          "confidence": 0.7473
+        },
+        {
+          "text": "‚›'ч",
+          "confidence": 0.4621
+        },
+        {
+          "text": "4",
+          "confidence": 0.9575
+        },
+        {
+          "text": "é‘\\.:",
+          "confidence": 0.4997
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000003_4.00.jpg",
+      "timestamp": 4.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000002_2.00.jpg"
+    },
+    {
+      "frame": "frame_000004_6.00.jpg",
+      "timestamp": 6.0,
+      "text": "“ 7° ~ | р _\" ` —- —- 41. —° ЖАҚЫНДА CYBERNEWS ПОРТАЛЫ ҮЛКЕН АҒЫП КЕТУДІҢ БОЛҒАНЫН 2 XABAPAADBL L o : А 7 СЧ 4 7 <4",
+      "items": [
+        {
+          "text": "“",
+          "confidence": 0.9471
+        },
+        {
+          "text": "7°",
+          "confidence": 0.5094
+        },
+        {
+          "text": "~",
+          "confidence": 0.7559
+        },
+        {
+          "text": "|",
+          "confidence": 0.6963
+        },
+        {
+          "text": "р",
+          "confidence": 0.3914
+        },
+        {
+          "text": "_\"",
+          "confidence": 0.4807
+        },
+        {
+          "text": "`",
+          "confidence": 0.6376
+        },
+        {
+          "text": "—-",
+          "confidence": 0.5561
+        },
+        {
+          "text": "—-",
+          "confidence": 0.7525
+        },
+        {
+          "text": "41.",
+          "confidence": 0.3568
+        },
+        {
+          "text": "—°",
+          "confidence": 0.5861
+        },
+        {
+          "text": "ЖАҚЫНДА",
+          "confidence": 0.6446
+        },
+        {
+          "text": "CYBERNEWS",
+          "confidence": 0.926
+        },
+        {
+          "text": "ПОРТАЛЫ",
+          "confidence": 0.9207
+        },
+        {
+          "text": "ҮЛКЕН",
+          "confidence": 0.8992
+        },
+        {
+          "text": "АҒЫП",
+          "confidence": 0.8992
+        },
+        {
+          "text": "КЕТУДІҢ",
+          "confidence": 0.9295
+        },
+        {
+          "text": "БОЛҒАНЫН",
+          "confidence": 0.9262
+        },
+        {
+          "text": "2",
+          "confidence": 0.5468
+        },
+        {
+          "text": "XABAPAADBL",
+          "confidence": 0.0
+        },
+        {
+          "text": "L",
+          "confidence": 0.1505
+        },
+        {
+          "text": "o",
+          "confidence": 0.2686
+        },
+        {
+          "text": ":",
+          "confidence": 0.6136
+        },
+        {
+          "text": "А",
+          "confidence": 0.9647
+        },
+        {
+          "text": "7",
+          "confidence": 0.9277
+        },
+        {
+          "text": "СЧ",
+          "confidence": 0.3102
+        },
+        {
+          "text": "4",
+          "confidence": 0.5251
+        },
+        {
+          "text": "7",
+          "confidence": 0.6808
+        },
+        {
+          "text": "<4",
+          "confidence": 0.7439
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000005_8.00.jpg",
+      "timestamp": 8.0,
+      "text": "° а › ~ ®® КЕН ) І Ё‚‚.: ӛме @ '-‘\\-',:;l.: ар%-\" “” out years of Swedish ] - citizens’ private lives 6 _ | (.G ; N =~ ЖАКЫНДА CYBERNEWS ПОРТАЛЫ YNKEH АҒЫП КЕТУДІҢ БОЛҒАНЫН 5 ХАБАРЛАДЫ. - - ; Р . eA Қ ) С Y ol д — . ” р дч т” ‹ 4 | “",
+      "items": [
+        {
+          "text": "°",
+          "confidence": 0.7913
+        },
+        {
+          "text": "а",
+          "confidence": 0.2598
+        },
+        {
+          "text": "›",
+          "confidence": 0.8079
+        },
+        {
+          "text": "~",
+          "confidence": 0.5792
+        },
+        {
+          "text": "®®",
+          "confidence": 0.188
+        },
+        {
+          "text": "КЕН",
+          "confidence": 0.3061
+        },
+        {
+          "text": ")",
+          "confidence": 0.55
+        },
+        {
+          "text": "І",
+          "confidence": 0.932
+        },
+        {
+          "text": "Ё‚‚.:",
+          "confidence": 0.4566
+        },
+        {
+          "text": "ӛме",
+          "confidence": 0.6167
+        },
+        {
+          "text": "@",
+          "confidence": 0.4759
+        },
+        {
+          "text": "'-‘\\-',:;l.:",
+          "confidence": 0.4183
+        },
+        {
+          "text": "ар%-\"",
+          "confidence": 0.3091
+        },
+        {
+          "text": "“”",
+          "confidence": 0.3748
+        },
+        {
+          "text": "out",
+          "confidence": 0.9194
+        },
+        {
+          "text": "years",
+          "confidence": 0.9284
+        },
+        {
+          "text": "of",
+          "confidence": 0.9071
+        },
+        {
+          "text": "Swedish",
+          "confidence": 0.9189
+        },
+        {
+          "text": "]",
+          "confidence": 0.5583
+        },
+        {
+          "text": "-",
+          "confidence": 0.1303
+        },
+        {
+          "text": "citizens’",
+          "confidence": 0.1779
+        },
+        {
+          "text": "private",
+          "confidence": 0.9174
+        },
+        {
+          "text": "lives",
+          "confidence": 0.92
+        },
+        {
+          "text": "6",
+          "confidence": 0.4168
+        },
+        {
+          "text": "_",
+          "confidence": 0.8674
+        },
+        {
+          "text": "|",
+          "confidence": 0.9565
+        },
+        {
+          "text": "(.G",
+          "confidence": 0.6476
+        },
+        {
+          "text": ";",
+          "confidence": 0.8277
+        },
+        {
+          "text": "N",
+          "confidence": 0.6483
+        },
+        {
+          "text": "=~",
+          "confidence": 0.5656
+        },
+        {
+          "text": "ЖАКЫНДА",
+          "confidence": 0.9175
+        },
+        {
+          "text": "CYBERNEWS",
+          "confidence": 0.9258
+        },
+        {
+          "text": "ПОРТАЛЫ",
+          "confidence": 0.9231
+        },
+        {
+          "text": "YNKEH",
+          "confidence": 0.862
+        },
+        {
+          "text": "АҒЫП",
+          "confidence": 0.7834
+        },
+        {
+          "text": "КЕТУДІҢ",
+          "confidence": 0.9238
+        },
+        {
+          "text": "БОЛҒАНЫН",
+          "confidence": 0.9293
+        },
+        {
+          "text": "5",
+          "confidence": 0.6389
+        },
+        {
+          "text": "ХАБАРЛАДЫ.",
+          "confidence": 0.9173
+        },
+        {
+          "text": "-",
+          "confidence": 0.893
+        },
+        {
+          "text": "-",
+          "confidence": 0.5771
+        },
+        {
+          "text": ";",
+          "confidence": 0.6383
+        },
+        {
+          "text": "Р",
+          "confidence": 0.9007
+        },
+        {
+          "text": ".",
+          "confidence": 0.3457
+        },
+        {
+          "text": "eA",
+          "confidence": 0.0629
+        },
+        {
+          "text": "Қ",
+          "confidence": 0.0706
+        },
+        {
+          "text": ")",
+          "confidence": 0.9038
+        },
+        {
+          "text": "С",
+          "confidence": 0.3805
+        },
+        {
+          "text": "Y",
+          "confidence": 0.255
+        },
+        {
+          "text": "ol",
+          "confidence": 0.4905
+        },
+        {
+          "text": "д",
+          "confidence": 0.462
+        },
+        {
+          "text": "—",
+          "confidence": 0.4547
+        },
+        {
+          "text": ".",
+          "confidence": 0.5291
+        },
+        {
+          "text": "”",
+          "confidence": 0.6151
+        },
+        {
+          "text": "р",
+          "confidence": 0.4286
+        },
+        {
+          "text": "дч",
+          "confidence": 0.4095
+        },
+        {
+          "text": "т”",
+          "confidence": 0.8733
+        },
+        {
+          "text": "‹",
+          "confidence": 0.7882
+        },
+        {
+          "text": "4",
+          "confidence": 0.9607
+        },
+        {
+          "text": "|",
+          "confidence": 0.7978
+        },
+        {
+          "text": "“",
+          "confidence": 0.917
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000006_10.00.jpg",
+      "timestamp": 10.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000005_8.00.jpg"
+    },
+    {
+      "frame": "frame_000007_12.00.jpg",
+      "timestamp": 12.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000005_8.00.jpg"
+    },
+    {
+      "frame": "frame_000008_14.00.jpg",
+      "timestamp": 14.0,
+      "text": "; 1& - IRAMIDA / г",
+      "items": [
+        {
+          "text": ";",
+          "confidence": 0.4836
+        },
+        {
+          "text": "1&",
+          "confidence": 0.5196
+        },
+        {
+          "text": "-",
+          "confidence": 0.969
+        },
+        {
+          "text": "IRAMIDA",
+          "confidence": 0.8056
+        },
+        {
+          "text": "/",
+          "confidence": 0.5839
+        },
+        {
+          "text": "г",
+          "confidence": 0.7839
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000009_16.00.jpg",
+      "timestamp": 16.0,
+      "text": "-~ 4 і &) —< “ 'l: і 3 % -” ОЛАРДЫҢ ІШІНДЕ АТЫ-ЖӨНІ, МЕКЕН-ЖАЙНІ, ЖЕКЕ НӨМІРЛЕРІ, АТЫ-ЖӨНІН ӨЗГЕРТУ ТУРАЛЫ й | & & “ | 2 <4",
+      "items": [
+        {
+          "text": "-~",
+          "confidence": 0.8623
+        },
+        {
+          "text": "4",
+          "confidence": 0.9618
+        },
+        {
+          "text": "і",
+          "confidence": 0.6062
+        },
+        {
+          "text": "&)",
+          "confidence": 0.5548
+        },
+        {
+          "text": "—<",
+          "confidence": 0.6355
+        },
+        {
+          "text": "“",
+          "confidence": 0.8909
+        },
+        {
+          "text": "'l:",
+          "confidence": 0.5641
+        },
+        {
+          "text": "і",
+          "confidence": 0.4137
+        },
+        {
+          "text": "3",
+          "confidence": 0.6732
+        },
+        {
+          "text": "%",
+          "confidence": 0.4701
+        },
+        {
+          "text": "-”",
+          "confidence": 0.8845
+        },
+        {
+          "text": "ОЛАРДЫҢ",
+          "confidence": 0.9191
+        },
+        {
+          "text": "ІШІНДЕ",
+          "confidence": 0.9319
+        },
+        {
+          "text": "АТЫ-ЖӨНІ,",
+          "confidence": 0.9159
+        },
+        {
+          "text": "МЕКЕН-ЖАЙНІ,",
+          "confidence": 0.6995
+        },
+        {
+          "text": "ЖЕКЕ",
+          "confidence": 0.9307
+        },
+        {
+          "text": "НӨМІРЛЕРІ,",
+          "confidence": 0.9277
+        },
+        {
+          "text": "АТЫ-ЖӨНІН",
+          "confidence": 0.882
+        },
+        {
+          "text": "ӨЗГЕРТУ",
+          "confidence": 0.882
+        },
+        {
+          "text": "ТУРАЛЫ",
+          "confidence": 0.9088
+        },
+        {
+          "text": "й",
+          "confidence": 0.697
+        },
+        {
+          "text": "|",
+          "confidence": 0.9225
+        },
+        {
+          "text": "&",
+          "confidence": 0.7856
+        },
+        {
+          "text": "&",
+          "confidence": 0.535
+        },
+        {
+          "text": "“",
+          "confidence": 0.8109
+        },
+        {
+          "text": "|",
+          "confidence": 0.9191
+        },
+        {
+          "text": "2",
+          "confidence": 0.6322
+        },
+        {
+          "text": "<4",
+          "confidence": 0.7712
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000010_18.00.jpg",
+      "timestamp": 18.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000009_16.00.jpg"
+    },
+    {
+      "frame": "frame_000011_20.00.jpg",
+      "timestamp": 20.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000009_16.00.jpg"
+    },
+    {
+      "frame": "frame_000012_22.00.jpg",
+      "timestamp": 22.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000009_16.00.jpg"
+    },
+    {
+      "frame": "frame_000013_24.00.jpg",
+      "timestamp": 24.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000009_16.00.jpg"
+    },
+    {
+      "frame": "frame_000014_26.00.jpg",
+      "timestamp": 26.0,
+      "text": "% › белгед ТІ -ҮЗЖСПТЛІ- “ І МІ) (w\\v\" үе ars \\19-2023) ғ А ‹ 'Y ; \" 5 - “7 5% ҚАРЫЗДАР; БАНКРОТТЫҚ ӨЛІМ ТУРАЛЫ мәшмвттвг ТІПТІ - Көші-қон Йб -- ‘ “” -- қ Ь‘ ^ :“‘ : ж ” қ І » ,",
+      "items": [
+        {
+          "text": "%",
+          "confidence": 0.6306
+        },
+        {
+          "text": "›",
+          "confidence": 0.7264
+        },
+        {
+          "text": "белгед",
+          "confidence": 0.884
+        },
+        {
+          "text": "ТІ",
+          "confidence": 0.0
+        },
+        {
+          "text": "-ҮЗЖСПТЛІ-",
+          "confidence": 0.0
+        },
+        {
+          "text": "“",
+          "confidence": 0.8956
+        },
+        {
+          "text": "І",
+          "confidence": 0.1695
+        },
+        {
+          "text": "МІ)",
+          "confidence": 0.7934
+        },
+        {
+          "text": "(w\\v\"",
+          "confidence": 0.5545
+        },
+        {
+          "text": "үе",
+          "confidence": 0.6645
+        },
+        {
+          "text": "ars",
+          "confidence": 0.7496
+        },
+        {
+          "text": "\\19-2023)",
+          "confidence": 0.6998
+        },
+        {
+          "text": "ғ",
+          "confidence": 0.7738
+        },
+        {
+          "text": "А",
+          "confidence": 0.5955
+        },
+        {
+          "text": "‹",
+          "confidence": 0.5304
+        },
+        {
+          "text": "'Y",
+          "confidence": 0.5436
+        },
+        {
+          "text": ";",
+          "confidence": 0.6473
+        },
+        {
+          "text": "\"",
+          "confidence": 0.5723
+        },
+        {
+          "text": "5",
+          "confidence": 0.5829
+        },
+        {
+          "text": "-",
+          "confidence": 0.1923
+        },
+        {
+          "text": "“7",
+          "confidence": 0.5744
+        },
+        {
+          "text": "5%",
+          "confidence": 0.3204
+        },
+        {
+          "text": "ҚАРЫЗДАР;",
+          "confidence": 0.2982
+        },
+        {
+          "text": "БАНКРОТТЫҚ",
+          "confidence": 0.5055
+        },
+        {
+          "text": "ӨЛІМ",
+          "confidence": 0.5055
+        },
+        {
+          "text": "ТУРАЛЫ",
+          "confidence": 0.9171
+        },
+        {
+          "text": "мәшмвттвг",
+          "confidence": 0.528
+        },
+        {
+          "text": "ТІПТІ",
+          "confidence": 0.8666
+        },
+        {
+          "text": "-",
+          "confidence": 0.3321
+        },
+        {
+          "text": "Көші-қон",
+          "confidence": 0.6074
+        },
+        {
+          "text": "Йб",
+          "confidence": 0.059
+        },
+        {
+          "text": "--",
+          "confidence": 0.059
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6015
+        },
+        {
+          "text": "“”",
+          "confidence": 0.4464
+        },
+        {
+          "text": "--",
+          "confidence": 0.8782
+        },
+        {
+          "text": "қ",
+          "confidence": 0.3441
+        },
+        {
+          "text": "Ь‘",
+          "confidence": 0.2273
+        },
+        {
+          "text": "^",
+          "confidence": 0.8597
+        },
+        {
+          "text": ":“‘",
+          "confidence": 0.471
+        },
+        {
+          "text": ":",
+          "confidence": 0.664
+        },
+        {
+          "text": "ж",
+          "confidence": 0.0
+        },
+        {
+          "text": "”",
+          "confidence": 0.3236
+        },
+        {
+          "text": "қ",
+          "confidence": 0.0
+        },
+        {
+          "text": "І",
+          "confidence": 0.638
+        },
+        {
+          "text": "»",
+          "confidence": 0.8071
+        },
+        {
+          "text": ",",
+          "confidence": 0.6418
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000015_28.00.jpg",
+      "timestamp": 28.0,
+      "text": "N ‘ - ) 4-! —< л і /'/Т “ \"‘ / , 2 ҚАЗІРГІ удътт ШВЕЦИЯ . А АЗАМАТТАРЫН АЛАЯКТАР , “ ( ШАҚЫРАТЫНЫНА СЕНІМДІМІН ' А < о 4",
+      "items": [
+        {
+          "text": "N",
+          "confidence": 0.811
+        },
+        {
+          "text": "‘",
+          "confidence": 0.8255
+        },
+        {
+          "text": "-",
+          "confidence": 0.9182
+        },
+        {
+          "text": ")",
+          "confidence": 0.6964
+        },
+        {
+          "text": "4-!",
+          "confidence": 0.7224
+        },
+        {
+          "text": "—<",
+          "confidence": 0.507
+        },
+        {
+          "text": "л",
+          "confidence": 0.8608
+        },
+        {
+          "text": "і",
+          "confidence": 0.9263
+        },
+        {
+          "text": "/'/Т",
+          "confidence": 0.4448
+        },
+        {
+          "text": "“",
+          "confidence": 0.8138
+        },
+        {
+          "text": "\"‘",
+          "confidence": 0.4713
+        },
+        {
+          "text": "/",
+          "confidence": 0.9345
+        },
+        {
+          "text": ",",
+          "confidence": 0.6515
+        },
+        {
+          "text": "2",
+          "confidence": 0.9008
+        },
+        {
+          "text": "ҚАЗІРГІ",
+          "confidence": 0.9008
+        },
+        {
+          "text": "удътт",
+          "confidence": 0.6708
+        },
+        {
+          "text": "ШВЕЦИЯ",
+          "confidence": 0.9154
+        },
+        {
+          "text": ".",
+          "confidence": 0.5328
+        },
+        {
+          "text": "А",
+          "confidence": 0.5641
+        },
+        {
+          "text": "АЗАМАТТАРЫН",
+          "confidence": 0.8831
+        },
+        {
+          "text": "АЛАЯКТАР",
+          "confidence": 0.7196
+        },
+        {
+          "text": ",",
+          "confidence": 0.3831
+        },
+        {
+          "text": "“",
+          "confidence": 0.518
+        },
+        {
+          "text": "(",
+          "confidence": 0.7033
+        },
+        {
+          "text": "ШАҚЫРАТЫНЫНА",
+          "confidence": 0.8035
+        },
+        {
+          "text": "СЕНІМДІМІН",
+          "confidence": 0.9275
+        },
+        {
+          "text": "'",
+          "confidence": 0.8239
+        },
+        {
+          "text": "А",
+          "confidence": 0.4915
+        },
+        {
+          "text": "<",
+          "confidence": 0.9045
+        },
+        {
+          "text": "о",
+          "confidence": 0.4503
+        },
+        {
+          "text": "4",
+          "confidence": 0.5322
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000016_30.00.jpg",
+      "timestamp": 30.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000015_28.00.jpg"
+    },
+    {
+      "frame": "frame_000017_32.00.jpg",
+      "timestamp": 32.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000015_28.00.jpg"
+    },
+    {
+      "frame": "frame_000018_34.00.jpg",
+      "timestamp": 34.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000015_28.00.jpg"
+    },
+    {
+      "frame": "frame_000019_36.00.jpg",
+      "timestamp": 36.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000015_28.00.jpg"
+    },
+    {
+      "frame": "frame_000020_38.00.jpg",
+      "timestamp": 38.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000015_28.00.jpg"
+    },
+    {
+      "frame": "frame_000021_40.00.jpg",
+      "timestamp": 40.0,
+      "text": "q PIRAMIDA | \\ ҚҰРМЕТТІ ДОСТАР, CI3TE), › ҚОҢЫРАУЛАР ТҮСКЕН ЖАҒДАЙДА ТАҒЫ БІР РЕТ ЕСКЕ САЛАМЫЗ, \\ ая _ , ‘ ‘ - ь",
+      "items": [
+        {
+          "text": "q",
+          "confidence": 0.5934
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.0
+        },
+        {
+          "text": "|",
+          "confidence": 0.6366
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9048
+        },
+        {
+          "text": "ҚҰРМЕТТІ",
+          "confidence": 0.9317
+        },
+        {
+          "text": "ДОСТАР,",
+          "confidence": 0.7634
+        },
+        {
+          "text": "CI3TE),",
+          "confidence": 0.7293
+        },
+        {
+          "text": "›",
+          "confidence": 0.8715
+        },
+        {
+          "text": "ҚОҢЫРАУЛАР",
+          "confidence": 0.477
+        },
+        {
+          "text": "ТҮСКЕН",
+          "confidence": 0.9219
+        },
+        {
+          "text": "ЖАҒДАЙДА",
+          "confidence": 0.929
+        },
+        {
+          "text": "ТАҒЫ",
+          "confidence": 0.93
+        },
+        {
+          "text": "БІР",
+          "confidence": 0.9295
+        },
+        {
+          "text": "РЕТ",
+          "confidence": 0.9269
+        },
+        {
+          "text": "ЕСКЕ",
+          "confidence": 0.9269
+        },
+        {
+          "text": "САЛАМЫЗ,",
+          "confidence": 0.9295
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9039
+        },
+        {
+          "text": "ая",
+          "confidence": 0.4167
+        },
+        {
+          "text": "_",
+          "confidence": 0.4687
+        },
+        {
+          "text": ",",
+          "confidence": 0.89
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6556
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6246
+        },
+        {
+          "text": "-",
+          "confidence": 0.8674
+        },
+        {
+          "text": "ь",
+          "confidence": 0.4694
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000022_42.00.jpg",
+      "timestamp": 42.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000021_40.00.jpg"
+    },
+    {
+      "frame": "frame_000023_44.00.jpg",
+      "timestamp": 44.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000021_40.00.jpg"
+    },
+    {
+      "frame": "frame_000024_46.00.jpg",
+      "timestamp": 46.0,
+      "text": "A : A\\ | « ШЕ - PIRA | ) \\ ° 7_‘ 14 “ : Ё ’‹'5:\\ N \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ KOPFAY “. ОРҒАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ КЫВМЕТТЕРДЕН , 747 2 %4",
+      "items": [
+        {
+          "text": "A",
+          "confidence": 0.9547
+        },
+        {
+          "text": ":",
+          "confidence": 0.8469
+        },
+        {
+          "text": "A\\",
+          "confidence": 0.0279
+        },
+        {
+          "text": "|",
+          "confidence": 0.4774
+        },
+        {
+          "text": "«",
+          "confidence": 0.9296
+        },
+        {
+          "text": "ШЕ",
+          "confidence": 0.8773
+        },
+        {
+          "text": "-",
+          "confidence": 0.523
+        },
+        {
+          "text": "PIRA",
+          "confidence": 0.9278
+        },
+        {
+          "text": "|",
+          "confidence": 0.7493
+        },
+        {
+          "text": ")",
+          "confidence": 0.9622
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9306
+        },
+        {
+          "text": "°",
+          "confidence": 0.6508
+        },
+        {
+          "text": "7_‘",
+          "confidence": 0.3116
+        },
+        {
+          "text": "14",
+          "confidence": 0.7374
+        },
+        {
+          "text": "“",
+          "confidence": 0.8286
+        },
+        {
+          "text": ":",
+          "confidence": 0.8536
+        },
+        {
+          "text": "Ё",
+          "confidence": 0.6674
+        },
+        {
+          "text": "’‹'5:\\",
+          "confidence": 0.3282
+        },
+        {
+          "text": "N",
+          "confidence": 0.5143
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9074
+        },
+        {
+          "text": "ҚАЗПОШТАДАН,",
+          "confidence": 0.9271
+        },
+        {
+          "text": "ҚҰҚЫҚ",
+          "confidence": 0.9305
+        },
+        {
+          "text": "KOPFAY",
+          "confidence": 0.9226
+        },
+        {
+          "text": "“.",
+          "confidence": 0.6732
+        },
+        {
+          "text": "ОРҒАНДАРЫНАН",
+          "confidence": 0.8834
+        },
+        {
+          "text": "НЕМЕСЕ",
+          "confidence": 0.9106
+        },
+        {
+          "text": "КОММУНАЛДЫҚ",
+          "confidence": 0.9313
+        },
+        {
+          "text": "КЫВМЕТТЕРДЕН",
+          "confidence": 0.7599
+        },
+        {
+          "text": ",",
+          "confidence": 0.9048
+        },
+        {
+          "text": "747",
+          "confidence": 0.7113
+        },
+        {
+          "text": "2",
+          "confidence": 0.1602
+        },
+        {
+          "text": "%4",
+          "confidence": 0.1602
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000025_48.00.jpg",
+      "timestamp": 48.0,
+      "text": "/ $ 51р By -- - ” ‘,' SV \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ ҚОРҒАУ , ОРГАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ ҚЫЗМЕТТЕРДЕН . ОЕ і <> ‚ р - , ғ « - ) ғ . s , ” |",
+      "items": [
+        {
+          "text": "/",
+          "confidence": 0.7654
+        },
+        {
+          "text": "$",
+          "confidence": 0.9535
+        },
+        {
+          "text": "51р",
+          "confidence": 0.3519
+        },
+        {
+          "text": "By",
+          "confidence": 0.1585
+        },
+        {
+          "text": "--",
+          "confidence": 0.5293
+        },
+        {
+          "text": "-",
+          "confidence": 0.9553
+        },
+        {
+          "text": "”",
+          "confidence": 0.7912
+        },
+        {
+          "text": "‘,'",
+          "confidence": 0.4835
+        },
+        {
+          "text": "SV",
+          "confidence": 0.2838
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9313
+        },
+        {
+          "text": "ҚАЗПОШТАДАН,",
+          "confidence": 0.8393
+        },
+        {
+          "text": "ҚҰҚЫҚ",
+          "confidence": 0.8393
+        },
+        {
+          "text": "ҚОРҒАУ",
+          "confidence": 0.9318
+        },
+        {
+          "text": ",",
+          "confidence": 0.8615
+        },
+        {
+          "text": "ОРГАНДАРЫНАН",
+          "confidence": 0.9183
+        },
+        {
+          "text": "НЕМЕСЕ",
+          "confidence": 0.9309
+        },
+        {
+          "text": "КОММУНАЛДЫҚ",
+          "confidence": 0.928
+        },
+        {
+          "text": "ҚЫЗМЕТТЕРДЕН",
+          "confidence": 0.9179
+        },
+        {
+          "text": ".",
+          "confidence": 0.8439
+        },
+        {
+          "text": "ОЕ",
+          "confidence": 0.0063
+        },
+        {
+          "text": "і",
+          "confidence": 0.8378
+        },
+        {
+          "text": "<>",
+          "confidence": 0.8308
+        },
+        {
+          "text": "‚",
+          "confidence": 0.4675
+        },
+        {
+          "text": "р",
+          "confidence": 0.7763
+        },
+        {
+          "text": "-",
+          "confidence": 0.506
+        },
+        {
+          "text": ",",
+          "confidence": 0.8029
+        },
+        {
+          "text": "ғ",
+          "confidence": 0.9225
+        },
+        {
+          "text": "«",
+          "confidence": 0.5574
+        },
+        {
+          "text": "-",
+          "confidence": 0.6973
+        },
+        {
+          "text": ")",
+          "confidence": 0.7865
+        },
+        {
+          "text": "ғ",
+          "confidence": 0.3628
+        },
+        {
+          "text": ".",
+          "confidence": 0.6252
+        },
+        {
+          "text": "s",
+          "confidence": 0.0717
+        },
+        {
+          "text": ",",
+          "confidence": 0.3861
+        },
+        {
+          "text": "”",
+          "confidence": 0.2663
+        },
+        {
+          "text": "|",
+          "confidence": 0.8924
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000026_50.00.jpg",
+      "timestamp": 50.0,
+      "text": "24 ‘ РЕ ® ` Ж Е .(':) . e \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ KOPFAY ‚ ОРГАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ ҚЫЗМЕТТЕРДЕН , Ы ' _A с \" —~ A І1 г@ц Қ т , 4 4 454",
+      "items": [
+        {
+          "text": "24",
+          "confidence": 0.9193
+        },
+        {
+          "text": "‘",
+          "confidence": 0.8151
+        },
+        {
+          "text": "РЕ",
+          "confidence": 0.3325
+        },
+        {
+          "text": "®",
+          "confidence": 0.8788
+        },
+        {
+          "text": "`",
+          "confidence": 0.8214
+        },
+        {
+          "text": "Ж",
+          "confidence": 0.7029
+        },
+        {
+          "text": "Е",
+          "confidence": 0.6653
+        },
+        {
+          "text": ".(':)",
+          "confidence": 0.4684
+        },
+        {
+          "text": ".",
+          "confidence": 0.8942
+        },
+        {
+          "text": "e",
+          "confidence": 0.4128
+        },
+        {
+          "text": "\\",
+          "confidence": 0.9137
+        },
+        {
+          "text": "ҚАЗПОШТАДАН,",
+          "confidence": 0.606
+        },
+        {
+          "text": "ҚҰҚЫҚ",
+          "confidence": 0.9245
+        },
+        {
+          "text": "KOPFAY",
+          "confidence": 0.9087
+        },
+        {
+          "text": "‚",
+          "confidence": 0.7346
+        },
+        {
+          "text": "ОРГАНДАРЫНАН",
+          "confidence": 0.9201
+        },
+        {
+          "text": "НЕМЕСЕ",
+          "confidence": 0.9156
+        },
+        {
+          "text": "КОММУНАЛДЫҚ",
+          "confidence": 0.9266
+        },
+        {
+          "text": "ҚЫЗМЕТТЕРДЕН",
+          "confidence": 0.9038
+        },
+        {
+          "text": ",",
+          "confidence": 0.8828
+        },
+        {
+          "text": "Ы",
+          "confidence": 0.3092
+        },
+        {
+          "text": "'",
+          "confidence": 0.6149
+        },
+        {
+          "text": "_A",
+          "confidence": 0.5984
+        },
+        {
+          "text": "с",
+          "confidence": 0.3346
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7092
+        },
+        {
+          "text": "—~",
+          "confidence": 0.0689
+        },
+        {
+          "text": "A",
+          "confidence": 0.4373
+        },
+        {
+          "text": "І1",
+          "confidence": 0.3854
+        },
+        {
+          "text": "г@ц",
+          "confidence": 0.4181
+        },
+        {
+          "text": "Қ",
+          "confidence": 0.3278
+        },
+        {
+          "text": "т",
+          "confidence": 0.4088
+        },
+        {
+          "text": ",",
+          "confidence": 0.501
+        },
+        {
+          "text": "4",
+          "confidence": 0.6346
+        },
+        {
+          "text": "4",
+          "confidence": 0.9132
+        },
+        {
+          "text": "454",
+          "confidence": 0.0
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000027_52.00.jpg",
+      "timestamp": 52.0,
+      "text": "A 2 (4 Е е X | ООа й . - ) ; )\\ — \\ ЭНЕРГОСБЫТ ЖӘНЕТ. Б., МҰҚИЯТ ^ › БОЛУДЫ ЖӘНЕ АҚПАРАТТБГЕКІ РЕТ [ ТЕКСЕРУДІ СҰРАЙМЫЗ \\ Е- p А % з",
+      "items": [
+        {
+          "text": "A",
+          "confidence": 0.9635
+        },
+        {
+          "text": "2",
+          "confidence": 0.6883
+        },
+        {
+          "text": "(4",
+          "confidence": 0.2766
+        },
+        {
+          "text": "Е",
+          "confidence": 0.2074
+        },
+        {
+          "text": "е",
+          "confidence": 0.6121
+        },
+        {
+          "text": "X",
+          "confidence": 0.7494
+        },
+        {
+          "text": "|",
+          "confidence": 0.4934
+        },
+        {
+          "text": "ООа",
+          "confidence": 0.1341
+        },
+        {
+          "text": "й",
+          "confidence": 0.1415
+        },
+        {
+          "text": ".",
+          "confidence": 0.7807
+        },
+        {
+          "text": "-",
+          "confidence": 0.659
+        },
+        {
+          "text": ")",
+          "confidence": 0.5594
+        },
+        {
+          "text": ";",
+          "confidence": 0.9343
+        },
+        {
+          "text": ")\\",
+          "confidence": 0.647
+        },
+        {
+          "text": "—",
+          "confidence": 0.2172
+        },
+        {
+          "text": "\\",
+          "confidence": 0.903
+        },
+        {
+          "text": "ЭНЕРГОСБЫТ",
+          "confidence": 0.8956
+        },
+        {
+          "text": "ЖӘНЕТ.",
+          "confidence": 0.6581
+        },
+        {
+          "text": "Б.,",
+          "confidence": 0.6581
+        },
+        {
+          "text": "МҰҚИЯТ",
+          "confidence": 0.9181
+        },
+        {
+          "text": "^",
+          "confidence": 0.0782
+        },
+        {
+          "text": "›",
+          "confidence": 0.4135
+        },
+        {
+          "text": "БОЛУДЫ",
+          "confidence": 0.6119
+        },
+        {
+          "text": "ЖӘНЕ",
+          "confidence": 0.8892
+        },
+        {
+          "text": "АҚПАРАТТБГЕКІ",
+          "confidence": 0.895
+        },
+        {
+          "text": "РЕТ",
+          "confidence": 0.9324
+        },
+        {
+          "text": "[",
+          "confidence": 0.5654
+        },
+        {
+          "text": "ТЕКСЕРУДІ",
+          "confidence": 0.5881
+        },
+        {
+          "text": "СҰРАЙМЫЗ",
+          "confidence": 0.9145
+        },
+        {
+          "text": "\\",
+          "confidence": 0.8456
+        },
+        {
+          "text": "Е-",
+          "confidence": 0.5018
+        },
+        {
+          "text": "p",
+          "confidence": 0.8079
+        },
+        {
+          "text": "А",
+          "confidence": 0.647
+        },
+        {
+          "text": "%",
+          "confidence": 0.6478
+        },
+        {
+          "text": "з",
+          "confidence": 0.6689
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000028_54.00.jpg",
+      "timestamp": 54.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000027_52.00.jpg"
+    },
+    {
+      "frame": "frame_000029_56.00.jpg",
+      "timestamp": 56.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000027_52.00.jpg"
+    },
+    {
+      "frame": "frame_000030_58.00.jpg",
+      "timestamp": 58.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000027_52.00.jpg"
+    },
+    {
+      "frame": "frame_000031_60.00.jpg",
+      "timestamp": 60.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000027_52.00.jpg"
+    },
+    {
+      "frame": "frame_000032_62.00.jpg",
+      "timestamp": 62.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000027_52.00.jpg"
+    },
+    {
+      "frame": "frame_000033_64.00.jpg",
+      "timestamp": 64.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000027_52.00.jpg"
+    },
+    {
+      "frame": "frame_000034_66.00.jpg",
+      "timestamp": 66.0,
+      "text": "",
+      "items": [],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000035_68.00.jpg",
+      "timestamp": 68.0,
+      "text": "До я",
+      "items": [
+        {
+          "text": "До",
+          "confidence": 0.0
+        },
+        {
+          "text": "я",
+          "confidence": 0.1303
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000036_70.00.jpg",
+      "timestamp": 70.0,
+      "text": "STOP PIRAMIDA",
+      "items": [
+        {
+          "text": "STOP",
+          "confidence": 0.8741
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.9004
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000037_72.00.jpg",
+      "timestamp": 72.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000036_70.00.jpg"
+    }
+  ],
+  "full_text": "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ. ‚ БУЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ. БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН. В ЭТОМ ВИДЕОРОЛИКЕ ИСПОЛЬЗУЮТСЯ ДАННЫЕ ИВИЗУАЛЬНЫЕ МАТЕРИАЛЫ H3 ОТКРЫТЫХ ИСТОЧНИКОВ ДЛЯ ИНФОРМАЦИОННОГО ОБЗОРА И КРИТИКИ. ДАННЫЙ РОЛИК НЕ HOCHT ЦЕЛИ МОНЕТИЗАЦИИ ИЛИКОММЕРЧЕСКОЙ ВЫГОДЫ. ДАННЫЙ РОЛИК НАПРАВЛЕН НАПОВЫШЕНИЕ ОСВЕДОМЛЕННОСТИ 0 ПРИНИМАЕМЫХ ФИНАНСОВЫХ РЕШЕНИЯХ. THIS МОЕО USES DATA АНО VISUAL MATERIALS FROM OPEN SOURCES FOR INFORMATIDNAL REVIEW AND CRITICISM. THIS VIDEO IS NOT INTENDED FOR MONETIZATION 08 COMMERCIAL GAIN. THIS VIDEQ IS AIMED AT RAISING AWARENESS ABOUT FINANCIAL DECISIONS.\nA 3 Z N\\ | l' \\\\ - І І 7 ( ь e ДЕРБЕС ДЕРЕКТЕРДІҢ ЖАППАЙ АРУЫ БҰЛ ТЕК ҚАЗАҚСТАНДА ҒАНА м Д ПРОБЛЕМА ЕМЕС. “ \" ^ я ‚›'ч 4 é‘\\.:\n“ 7° ~ | р _\" ` —- —- 41. —° ЖАҚЫНДА CYBERNEWS ПОРТАЛЫ ҮЛКЕН АҒЫП КЕТУДІҢ БОЛҒАНЫН 2 XABAPAADBL L o : А 7 СЧ 4 7 <4\n° а › ~ ®® КЕН ) І Ё‚‚.: ӛме @ '-‘\\-',:;l.: ар%-\" “” out years of Swedish ] - citizens’ private lives 6 _ | (.G ; N =~ ЖАКЫНДА CYBERNEWS ПОРТАЛЫ YNKEH АҒЫП КЕТУДІҢ БОЛҒАНЫН 5 ХАБАРЛАДЫ. - - ; Р . eA Қ ) С Y ol д — . ” р дч т” ‹ 4 | “\n; 1& - IRAMIDA / г\n-~ 4 і &) —< “ 'l: і 3 % -” ОЛАРДЫҢ ІШІНДЕ АТЫ-ЖӨНІ, МЕКЕН-ЖАЙНІ, ЖЕКЕ НӨМІРЛЕРІ, АТЫ-ЖӨНІН ӨЗГЕРТУ ТУРАЛЫ й | & & “ | 2 <4\n% › белгед ТІ -ҮЗЖСПТЛІ- “ І МІ) (w\\v\" үе ars \\19-2023) ғ А ‹ 'Y ; \" 5 - “7 5% ҚАРЫЗДАР; БАНКРОТТЫҚ ӨЛІМ ТУРАЛЫ мәшмвттвг ТІПТІ - Көші-қон Йб -- ‘ “” -- қ Ь‘ ^ :“‘ : ж ” қ І » ,\nN ‘ - ) 4-! —< л і /'/Т “ \"‘ / , 2 ҚАЗІРГІ удътт ШВЕЦИЯ . А АЗАМАТТАРЫН АЛАЯКТАР , “ ( ШАҚЫРАТЫНЫНА СЕНІМДІМІН ' А < о 4\nq PIRAMIDA | \\ ҚҰРМЕТТІ ДОСТАР, CI3TE), › ҚОҢЫРАУЛАР ТҮСКЕН ЖАҒДАЙДА ТАҒЫ БІР РЕТ ЕСКЕ САЛАМЫЗ, \\ ая _ , ‘ ‘ - ь\nA : A\\ | « ШЕ - PIRA | ) \\ ° 7_‘ 14 “ : Ё ’‹'5:\\ N \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ KOPFAY “. ОРҒАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ КЫВМЕТТЕРДЕН , 747 2 %4\n/ $ 51р By -- - ” ‘,' SV \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ ҚОРҒАУ , ОРГАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ ҚЫЗМЕТТЕРДЕН . ОЕ і <> ‚ р - , ғ « - ) ғ . s , ” |\n24 ‘ РЕ ® ` Ж Е .(':) . e \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ KOPFAY ‚ ОРГАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ ҚЫЗМЕТТЕРДЕН , Ы ' _A с \" —~ A І1 г@ц Қ т , 4 4 454\nA 2 (4 Е е X | ООа й . - ) ; )\\ — \\ ЭНЕРГОСБЫТ ЖӘНЕТ. Б., МҰҚИЯТ ^ › БОЛУДЫ ЖӘНЕ АҚПАРАТТБГЕКІ РЕТ [ ТЕКСЕРУДІ СҰРАЙМЫЗ \\ Е- p А % з\nДо я\nSTOP PIRAMIDA",
+  "text_segments": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ. ‚ БУЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ. БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН. В ЭТОМ ВИДЕОРОЛИКЕ ИСПОЛЬЗУЮТСЯ ДАННЫЕ ИВИЗУАЛЬНЫЕ МАТЕРИАЛЫ H3 ОТКРЫТЫХ ИСТОЧНИКОВ ДЛЯ ИНФОРМАЦИОННОГО ОБЗОРА И КРИТИКИ. ДАННЫЙ РОЛИК НЕ HOCHT ЦЕЛИ МОНЕТИЗАЦИИ ИЛИКОММЕРЧЕСКОЙ ВЫГОДЫ. ДАННЫЙ РОЛИК НАПРАВЛЕН НАПОВЫШЕНИЕ ОСВЕДОМЛЕННОСТИ 0 ПРИНИМАЕМЫХ ФИНАНСОВЫХ РЕШЕНИЯХ. THIS МОЕО USES DATA АНО VISUAL MATERIALS FROM OPEN SOURCES FOR INFORMATIDNAL REVIEW AND CRITICISM. THIS VIDEO IS NOT INTENDED FOR MONETIZATION 08 COMMERCIAL GAIN. THIS VIDEQ IS AIMED AT RAISING AWARENESS ABOUT FINANCIAL DECISIONS.",
+      "confidence": 0.8699,
+      "source_frames": [
+        "frame_000001_0.00.jpg"
+      ]
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "A 3 Z N\\ | l' \\\\ - І І 7 ( ь e ДЕРБЕС ДЕРЕКТЕРДІҢ ЖАППАЙ АРУЫ БҰЛ ТЕК ҚАЗАҚСТАНДА ҒАНА м Д ПРОБЛЕМА ЕМЕС. “ \" ^ я ‚›'ч 4 é‘\\.:",
+      "confidence": 0.7043,
+      "source_frames": [
+        "frame_000002_2.00.jpg",
+        "frame_000003_4.00.jpg"
+      ]
+    },
+    {
+      "start": 6.0,
+      "end": 6.0,
+      "text": "“ 7° ~ | р _\" ` —- —- 41. —° ЖАҚЫНДА CYBERNEWS ПОРТАЛЫ ҮЛКЕН АҒЫП КЕТУДІҢ БОЛҒАНЫН 2 XABAPAADBL L o : А 7 СЧ 4 7 <4",
+      "confidence": 0.6396,
+      "source_frames": [
+        "frame_000004_6.00.jpg"
+      ]
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "° а › ~ ®® КЕН ) І Ё‚‚.: ӛме @ '-‘\\-',:;l.: ар%-\" “” out years of Swedish ] - citizens’ private lives 6 _ | (.G ; N =~ ЖАКЫНДА CYBERNEWS ПОРТАЛЫ YNKEH АҒЫП КЕТУДІҢ БОЛҒАНЫН 5 ХАБАРЛАДЫ. - - ; Р . eA Қ ) С Y ol д — . ” р дч т” ‹ 4 | “",
+      "confidence": 0.6385,
+      "source_frames": [
+        "frame_000005_8.00.jpg",
+        "frame_000006_10.00.jpg",
+        "frame_000007_12.00.jpg"
+      ]
+    },
+    {
+      "start": 14.0,
+      "end": 14.0,
+      "text": "; 1& - IRAMIDA / г",
+      "confidence": 0.6909,
+      "source_frames": [
+        "frame_000008_14.00.jpg"
+      ]
+    },
+    {
+      "start": 16.0,
+      "end": 24.0,
+      "text": "-~ 4 і &) —< “ 'l: і 3 % -” ОЛАРДЫҢ ІШІНДЕ АТЫ-ЖӨНІ, МЕКЕН-ЖАЙНІ, ЖЕКЕ НӨМІРЛЕРІ, АТЫ-ЖӨНІН ӨЗГЕРТУ ТУРАЛЫ й | & & “ | 2 <4",
+      "confidence": 0.771,
+      "source_frames": [
+        "frame_000009_16.00.jpg",
+        "frame_000010_18.00.jpg",
+        "frame_000011_20.00.jpg",
+        "frame_000012_22.00.jpg",
+        "frame_000013_24.00.jpg"
+      ]
+    },
+    {
+      "start": 26.0,
+      "end": 26.0,
+      "text": "% › белгед ТІ -ҮЗЖСПТЛІ- “ І МІ) (w\\v\" үе ars \\19-2023) ғ А ‹ 'Y ; \" 5 - “7 5% ҚАРЫЗДАР; БАНКРОТТЫҚ ӨЛІМ ТУРАЛЫ мәшмвттвг ТІПТІ - Көші-қон Йб -- ‘ “” -- қ Ь‘ ^ :“‘ : ж ” қ І » ,",
+      "confidence": 0.5148,
+      "source_frames": [
+        "frame_000014_26.00.jpg"
+      ]
+    },
+    {
+      "start": 28.0,
+      "end": 38.0,
+      "text": "N ‘ - ) 4-! —< л і /'/Т “ \"‘ / , 2 ҚАЗІРГІ удътт ШВЕЦИЯ . А АЗАМАТТАРЫН АЛАЯКТАР , “ ( ШАҚЫРАТЫНЫНА СЕНІМДІМІН ' А < о 4",
+      "confidence": 0.7164,
+      "source_frames": [
+        "frame_000015_28.00.jpg",
+        "frame_000016_30.00.jpg",
+        "frame_000017_32.00.jpg",
+        "frame_000018_34.00.jpg",
+        "frame_000019_36.00.jpg",
+        "frame_000020_38.00.jpg"
+      ]
+    },
+    {
+      "start": 40.0,
+      "end": 44.0,
+      "text": "q PIRAMIDA | \\ ҚҰРМЕТТІ ДОСТАР, CI3TE), › ҚОҢЫРАУЛАР ТҮСКЕН ЖАҒДАЙДА ТАҒЫ БІР РЕТ ЕСКЕ САЛАМЫЗ, \\ ая _ , ‘ ‘ - ь",
+      "confidence": 0.7374,
+      "source_frames": [
+        "frame_000021_40.00.jpg",
+        "frame_000022_42.00.jpg",
+        "frame_000023_44.00.jpg"
+      ]
+    },
+    {
+      "start": 46.0,
+      "end": 46.0,
+      "text": "A : A\\ | « ШЕ - PIRA | ) \\ ° 7_‘ 14 “ : Ё ’‹'5:\\ N \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ KOPFAY “. ОРҒАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ КЫВМЕТТЕРДЕН , 747 2 %4",
+      "confidence": 0.715,
+      "source_frames": [
+        "frame_000024_46.00.jpg"
+      ]
+    },
+    {
+      "start": 48.0,
+      "end": 48.0,
+      "text": "/ $ 51р By -- - ” ‘,' SV \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ ҚОРҒАУ , ОРГАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ ҚЫЗМЕТТЕРДЕН . ОЕ і <> ‚ р - , ғ « - ) ғ . s , ” |",
+      "confidence": 0.667,
+      "source_frames": [
+        "frame_000025_48.00.jpg"
+      ]
+    },
+    {
+      "start": 50.0,
+      "end": 50.0,
+      "text": "24 ‘ РЕ ® ` Ж Е .(':) . e \\ ҚАЗПОШТАДАН, ҚҰҚЫҚ KOPFAY ‚ ОРГАНДАРЫНАН НЕМЕСЕ КОММУНАЛДЫҚ ҚЫЗМЕТТЕРДЕН , Ы ' _A с \" —~ A І1 г@ц Қ т , 4 4 454",
+      "confidence": 0.6345,
+      "source_frames": [
+        "frame_000026_50.00.jpg"
+      ]
+    },
+    {
+      "start": 52.0,
+      "end": 64.0,
+      "text": "A 2 (4 Е е X | ООа й . - ) ; )\\ — \\ ЭНЕРГОСБЫТ ЖӘНЕТ. Б., МҰҚИЯТ ^ › БОЛУДЫ ЖӘНЕ АҚПАРАТТБГЕКІ РЕТ [ ТЕКСЕРУДІ СҰРАЙМЫЗ \\ Е- p А % з",
+      "confidence": 0.6315,
+      "source_frames": [
+        "frame_000027_52.00.jpg",
+        "frame_000028_54.00.jpg",
+        "frame_000029_56.00.jpg",
+        "frame_000030_58.00.jpg",
+        "frame_000031_60.00.jpg",
+        "frame_000032_62.00.jpg",
+        "frame_000033_64.00.jpg"
+      ]
+    },
+    {
+      "start": 68.0,
+      "end": 68.0,
+      "text": "До я",
+      "confidence": 0.0651,
+      "source_frames": [
+        "frame_000035_68.00.jpg"
+      ]
+    },
+    {
+      "start": 70.0,
+      "end": 72.0,
+      "text": "STOP PIRAMIDA",
+      "confidence": 0.8872,
+      "source_frames": [
+        "frame_000036_70.00.jpg",
+        "frame_000037_72.00.jpg"
+      ]
+    }
+  ]
+}

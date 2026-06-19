@@ -1,0 +1,39 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Summarize one normalized ASR/OCR timeline chunk for fraud prevention.
+    *   Output Format: Valid JSON only. No thinking, markdown, or explanations.
+    *   Constraints: Use only supplied evidence. Do not invent facts or scam types. Preserve important Russian and Kazakh phrases.
+    *   Output Keys: `chunk_id`, `start`, `end`, `short_summary`, `key_claims`, `entities`, `risk_signals`, `evidence_timeline`, `warnings`.
+    *   Input Data: A JSON object containing a task description and a `chunk` object with `video_id`, `chunk_id`, `start`, `end`, and a `timeline` array with two audio entries.
+
+2.  **Analyze the Input Data:**
+    *   `chunk_id`: 2
+    *   `start`: 39.68
+    *   `end`: 49.68
+    *   `timeline`:
+        *   Entry 1: `type`: "audio", `start`: 39.68, `end`: 46.68, `text`: "Не оставляйте, пожалуйста, банковские реквизиты и свои персональные данные, на непонятных неизвестных фамфсилках, потому что это приведет кубыдков."
+        *   Entry 2: `type`: "audio", `start`: 46.68, `end`: 49.68, `text`: "Будьте с нами подписывайтесь, дальше будет много интересного."
+
+3.  **Evaluate Content for Fraud Prevention Context:**
+    *   The first sentence is a warning/advice: "Do not leave bank details and personal data on unknown fake sites, because this will lead to [loss/theft]."
+    *   The phrase "кубыдков" seems like a typo or slang for "убийства" (murder) or "убытки" (losses) or potentially a specific scam term, but looking closely at the text "кубыдков", it might be a transcription error for "убытков" (losses) or "убийства" (murder) or simply nonsense in this context. However, the instruction says "Do not invent facts". I must preserve the text as is. Wait, "кубыдков" is likely a transcription error for "убытков" (losses) or "убийства" (murder) or "убега" (escape). Actually, in Russian scam contexts, "кубыдков" isn't standard. It might be "убытков" (losses) with a typo. Or it could be "убийства" (murder). Given the instruction "Preserve important Russian and Kazakh phrases", I should keep the text accurate to the input.
+    *   The second sentence is a call to action: "Subscribe to us, there will be a lot of interesting stuff." This is typical of a scammer trying to build trust or move the conversation to a private channel (Telegram, etc.) after giving advice.
+    *   This looks like a "pretexting" or "social engineering" attempt where the scammer gives advice to lower defenses, then asks for engagement.
+    *   However, the instruction says "Do not invent facts or scam types". I need to summarize based *only* on the text.
+    *   The text is in Russian.
+    *   Key phrase: "Не оставляйте, пожалуйста, банковские реквизиты и свои персональные данные, на непонятных неизвестных фамфсилках" (Do not leave bank details and personal data on unknown fake sites).
+    *   Key phrase: "кубыдков" (Keep as is, likely a transcription error for losses/theft).
+    *   Key phrase: "Будьте с нами подписывайтесь" (Subscribe to us).
+
+4.  **Drafting JSON Fields:**
+    *   `chunk_id`: 2
+    *   `start`: 39.68
+    *   `end`: 49.68
+    *   `short_summary`: The speaker warns against sharing bank details on unknown sites and asks viewers to subscribe for more content.
+    *   `key_claims`:
+        *   Do not share bank details on unknown fake sites.
+        *   Sharing data leads to negative consequences ("кубыдков").
+        *   Subscribe to the channel for more interesting content.
+    *   `entities`:
+        *   "банковские реквизиты" (

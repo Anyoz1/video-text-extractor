@@ -1,0 +1,28 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+    *   **Input:** JSON data containing `video_id`, `chunk_id`, `start`, `end`, `audio_segments` (ASR), `readable_ocr_snippets` (OCR), `extracted_entities`, `risk_signals`.
+
+2.  **Analyze the Input Data:**
+    *   **Time Range:** 42.0s to 60.14s.
+    *   **ASR (Audio):**
+        *   Segment 1 (50.14-53.14): "в том числе секретный трех знайшный код на обороте карты." (In Russian) -> "в том числе секретный трехзначный код на обороте карты." (Correction: "знайшный" -> "значный").
+        *   Segment 2 (53.14-60.14): "И этого делать не в коем случае нельзя, потому что фишинка это и есть способ похищения данных ваших банковских карты." (In Russian) -> Looks mostly correct, maybe "фишинка" is colloquial for "фишинг". "карты" should be "карт" (genitive plural) but colloquial speech often drops endings. I'll keep it close to ASR but fix obvious typos like "знайшный".
+    *   **OCR (Visual Text):**
+        *   Snippet 1 (42.0-42.0): "Жеткізілім Мекен-Жайы Толық Мекен-Жайы (Міндетті Емес) ЮРИЙ ЛИ STOP_PIRAMIDA.KZ Kana Штат/ Аудан Аймақ Пошта Индексі 8 kzpostal.abxi.top частный доступ М Готово П M uy KEHT T WW 3 X ПЛДАРДЫ ВТІРІК ТОЛТЫРДЫҚ. е«жячсмитьБЮю а— далз АРФ Вр"
+            *   Language: Mixed Kazakh/Russian/English.
+            *   Content: Form fields, suspicious URL `kzpostal.abxi.top`, "STOP_PIRAMIDA.KZ", "частный доступ" (private access), "М Готово" (Done), "ПЛДАРДЫ ВТІРІК ТОЛТЫРДЫҚ" (Fill in the fields - OCR garbage).
+            *   Entities: URL `kzpostal.abxi.top`, `STOP_PIRAMIDA.KZ`.
+        *   Snippet 2 (44.0-44.0): "Пошта Индексі Электрондық Пошта Телефон Нөмірі Дереу Жаңартыңыз е Ев Ес) Бастапқы бет Сэлем-саукаттар Банк Телемдер Профиль 8 kzpostal.abxi.top частный доступ Готово ПНатИМ ЕГЕ 1 Ё І в і 2 i ll"
+            *   Content: Form fields, URL `kzpostal.abxi.top` again.
+        *   Snippet 3 (46.0-52.0): "POSTKZ Қызметтерменсервистер Меніңжіберілімдерім Истор Онлайн төлем Жеткізу үшін бізге кейбір қызмет ақысын төлеу керек. Төлемнен кейін сіздің пакетіңіз қайта шығарылады паушалдық сома: 25 Т Карта Ұстаушы Карточка Нөмірі ОНДА БАНК КАРТАСЫНЫҢ БАРЛЫҚ Бе o ДЕРЕКТЕРІН,"
+            *   Content: Payment info, "POSTKZ", "25 Т" (25 Tenge? or 25 Toman? likely Tenge given "Т"), "Карта Ұстаушы Карточка Нөмірі" (Card Holder Card Number), "ОНДА БАНК

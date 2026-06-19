@@ -1,0 +1,45 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Input:** JSON data containing video metadata, audio segments, OCR snippets, extracted entities, and risk signals (initially empty).
+    *   **Constraints:** Respond in plain text, no JSON. Do not translate Russian/Kazakh. Do not invent facts. Use only supplied ASR/readable OCR evidence.
+
+2.  **Analyze the Input Data:**
+    *   `video_id`: "1043980681"
+    *   `chunk_id`: 5
+    *   `start`: 34.0, `end`: 50.14
+    *   `audio_segments`:
+        *   `start`: 38.34, `end`: 50.14
+        *   `text`: "Далее мы рандомно заполняем предоставленным нам поля, и в итоге нам выходит вот такой окно, где необходимо дополнительно заполнить все данные банковской карты," (Translation: "Next we randomly fill in the fields provided to us, and in the end we get such a window where it is necessary to additionally fill in all the data of the bank card,")
+    *   `readable_ocr_snippets`:
+        *   `start`: 34.0, `end`: 36.0
+        *   `text`: "..J услуги и қомпағии же/ СУЛ,4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК ТАРИФЫ. ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки История запросов Адреса доставки Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана Информация о посы TR SRS e AR еее e аа Ы ИО і TOMIDI WY Ь к 0051.К2/5егуіс Полный маршрут пәсолки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность сервисо трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана n в"
+    *   `extracted_entities`: Empty (phones, urls, telegram, banks, amounts, promo_codes).
+    *   `risk_signals`: Empty.
+
+3.  **Identify Claims, Entities, Risks, and Evidence:**
+    *   **Claim:** The user is filling in fields provided to them and is shown a window requiring bank card data.
+    *   **Entity:** Tracking number "531849320".
+    *   **Entity:** Bank card data (mentioned in audio).
+    *   **Entity:** Service names (My Bank, My Parcel, etc. - from OCR).
+    *   **Risk Signal:** Request for bank card data during a process that seems to involve filling random fields. This is a common phishing/scam pattern (asking for card details).
+    *   **Risk Signal:** Tracking number 531849320 shows "No information" and suggests checking the number or waiting for delivery to Kazakhstan. This might indicate a fake tracking page or a scam related to package delivery.
+    *   **Evidence:** Audio text at 38.34-50.14 mentions filling fields and needing bank card data. OCR text at 34.0-36.0 shows a tracking page for "531849320" with "No information".
+
+4.  **Draft the Output (adhering to constraints):**
+    *   Plain text.
+    *   No JSON.
+    *   No translation of Russian/Kazakh.
+    *   Use timestamped evidence.
+
+    *   *Drafting Claims:*
+        *   User claims to be filling fields provided to them.
+        *   User claims a window appears requiring bank card data.
+        *   Tracking number 531849320 is displayed with no information.
+
+    *   *Drafting Entities:*
+        *   Tracking Number: 531849320
+        *   Bank Card Data (mentioned)
+        *   Services: Мой

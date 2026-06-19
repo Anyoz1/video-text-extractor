@@ -1,0 +1,44 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Summarize one normalized ASR/OCR timeline chunk for fraud prevention.
+    *   Output Format: Valid JSON only. No thinking, markdown, or explanations.
+    *   Constraints: Use only supplied evidence. Do not invent facts or scam types. Preserve important Russian and Kazakh phrases.
+    *   Output Keys: `chunk_id`, `start`, `end`, `short_summary`, `key_claims`, `entities`, `risk_signals`, `evidence_timeline`, `warnings`.
+    *   Input Data: A JSON object containing a `task` description and a `chunk` object with `video_id`, `chunk_id`, `start`, `end`, and a `timeline` array containing audio and OCR events.
+
+2.  **Analyze the Input Data:**
+    *   `chunk_id`: 1
+    *   `start`: 13.56
+    *   `end`: 30.0
+    *   `timeline` items:
+        1.  Audio (13.56-21.44): "в том числе этот поплотной подписки. Находим в сайт. Нам предлагают купить подписку на лучшие видео." (Includes: subscription offer, website, buying subscription for best videos).
+        2.  OCR (20.0-20.0): "Смотрите лучшее видео по подписке Эксклюзивный контент На любом устройстве 11 Без рекламы 1 1 Безлимитный доступ i1l Попробовать за 12 руб." (Includes: Subscribe to watch best video, Exclusive content, No ads, Unlimited access, Try for 12 rub).
+        3.  Audio (21.44-27.68): "Збивая свои персональные данные, включая телефон фамилии и имя учиться, и реквизиты банковской карты." (Includes: Collecting personal data, phone, surname, name, bank card details). *Note: "Збивая" seems like a typo for "Собирая" (Collecting) or similar context, but I must preserve evidence. "учиться" might be a typo for "учёт" or similar, but I should reflect the text.*
+        4.  OCR (24.0-26.0): "ЮРИИ ЛИ STOP_PIRAMIDA KZ РАҮЗЕІ.ЕСТІФ Номер карты VISA Покупка B videohd.online oool (ө) Отправить квитанцию на Е-тай Е-тай 3" (Includes: STOP_PIRAMIDA KZ, Visa card number, Purchase B videohd.online, Send receipt to E-mail).
+        5.  Audio (27.68-39.68): "Но платьё, что почему-то не проходит. Мы отсюда делаем вывод, что машинники-то этим образом получили наши персональные данные, включая платежные реквизиты и секретный код на обратной стороне карты." (Includes: Doesn't pass, conclusion that scammers got personal data, payment details, secret code on back of card).
+        6.  OCR (30.0-30.0): "STOP_PIRAMIDA.KZ"
+
+3.  **Drafting the JSON Content:**
+
+    *   `chunk_id`: 1
+    *   `start`: 13.56
+    *   `end`: 30.0
+    *   `short_summary`: User encounters a subscription offer on a website, leading to data collection attempts including personal info and card details, identified as a scam via STOP_PIRAMIDA KZ.
+    *   `key_claims`:
+        *   Website offers subscription for best videos.
+        *   Request for personal data (phone, surname, name).
+        *   Request for bank card details.
+        *   Scammers obtained personal data and secret code on card back.
+        *   Domain identified as STOP_PIRAMIDA KZ.
+    *   `entities`:
+        *   Website: videohd.online
+        *   Domain: STOP_PIRAMIDA KZ, STOP_PIRAMIDA.KZ
+        *   Card Type: VISA
+        *   Currency: руб (rub)
+        *   Price: 12 руб
+    *   `risk_signals`:
+        *   Subscription scam offer.
+        *   Collection of personal data (phone, name, surname).
+        *   Collection of payment details (bank card).
+        *   Mention of "STOP_PIRAMIDA" (Pyramid scheme/Scam).

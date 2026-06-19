@@ -1,0 +1,23 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Constraints:** Respond in plain text, no JSON, do not translate Russian/Kazakh, do not invent facts. Use only supplied ASR/readable OCR evidence.
+    *   **Input:** JSON data containing video metadata, audio segments, OCR snippets, extracted entities, and risk signals (initially empty).
+    *   **Language:** The input contains Kazakh/Russian text. The instruction says "Do not translate Russian/Kazakh". I must keep the text in its original language (Kazakh/Russian) as per the evidence provided.
+
+2.  **Analyze the Input Data:**
+    *   **Video ID:** 1043980681
+    *   **Chunk ID:** 3
+    *   **Time Range:** 17.5s - 30.0s
+    *   **Audio Segments:**
+        1.  17.5-23.02: "но для его получения необходимо уточнить номер дома и для этого нужно пройти вот по этой ссылке." (Russian) -> "but to get it you need to specify the house number and for this you need to go through this link."
+        2.  23.02-29.14: "Мы проходим по этой ссылке и якобы Коспочта, нам сообщает трек номер." (Russian) -> "We go through this link and supposedly Kospost (Kazakhstan Post), it tells us the tracking number."
+        3.  29.14-38.34: "Мы будем этот трек номер на оригинал сайта Коспочта и данный сайта говорит, что такое трек номер не существует, данный виден и неправильно." (Russian) -> "We check this tracking number on the original Kospost site and this site says such tracking number does not exist, this is visible and incorrect."
+    *   **OCR Snippets:**
+        1.  22.0-22.0: "STOP_PIRAMIDA.KZ"
+        2.  24.0-24.0: "о АААа ОСЫТЕГЛТЕМЕЖРКЫЛЫ ЕТЕМІ? ЖӘНЕ БЙ ФҮШИНГ" (Kazakh, looks like garbled text or specific UI text, possibly "ОСТАВЛЕНИЕ" or similar but garbled).
+        3.  26.0-26.0: "POST.KZ Қызметтерменсервистер Меніңжіберілімдерім Истор Жеткізу жағдайы Сіздің пакет нөміріңіз: 531849320 Жеткізу туралы хабарлама Жеткізу мекен-жайы анық емес болғандықтан, сіздің пакетіңіз жеткізілмейді Сіздің пакетіңіз біздің жұмыс орталығына оралды Сіздің мекен-жайыңызды жаңартыңыз, біз қайтадан 08.04.2024 жеткіземіз 1 ПОШТА БӘГЕ НӨМІР БРД/" (Kazakh/Russian mix). Key info: "POST.KZ", "Сіздің пакет нөміріңіз: 531849320" (Your package number: 531849320), "Жеткізу мекен-жайы анық емес болғандықтан, сіздің пакетіңіз жеткізілмейді" (Since delivery address is unclear, your package will not be delivered), "Сіздің пакетіңіз біздің жұмыс орталығына оралды" (Your package has returned to our work center), "Сіздің мекен-жайыңызды жаңартыңыз, біз қайтадан 08.04.2024 жеткіземіз" (Update your address, we will deliver again on 08.04.2024).
+        4.  30.0-30.0: "STOP_PIRAMIDA"
+    *  

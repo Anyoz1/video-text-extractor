@@ -1,0 +1,44 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Input:** JSON data containing video metadata, audio segments, OCR snippets, and pre-extracted entities/risk signals (which are currently empty).
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not need JSON.
+        *   Extract useful claims, entities, risk signals, and timestamped evidence.
+        *   Use *only* supplied ASR/readable OCR evidence.
+        *   Do not translate Russian/Kazakh.
+        *   Do not invent facts.
+
+2.  **Analyze the Input Data:**
+    *   `video_id`: "1043980681"
+    *   `chunk_id`: 0
+    *   `start`: 0.0, `end`: 6.0
+    *   `audio_segments`:
+        *   `start`: 2.1, `end`: 8.58
+        *   `text`: "Торогие друзья, сегодня для вас мы распакуем что такое фишинг и как он работает в Казахстане." (Note: "Торогие" seems like a typo for "Дорогие" or "Торопимся", but I must not invent facts. It says "Торогие друзья").
+    *   `readable_ocr_snippets`:
+        *   Snippet 1: Disclaimer text in Kazakh, Russian, English. Mentions "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ." (Data from open sources for informational review and criticism). "БҰЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ." (Not for commercial gain). "БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН." (Aimed at raising awareness about financial decisions).
+        *   Snippet 2: "С Е 572 e (0ОТАР, БІЗ БҮГІН ФИШИНГ ТАҚЫРЫБЫН" (OCR noise, likely "С Е 572 e (0 ОТАР, БІЗ БҮГІН ФИШИНГ ТАҚЫРЫБЫН").
+        *   Snippet 3: "/т ШЛЕР БІТБҮГІ Ф/ШИНГДЯҚЫРЫЕЫН АШАМЫЗ." (OCR noise, likely continuation of topic).
+    *   `extracted_entities`: Empty lists.
+    *   `risk_signals`: Empty list.
+
+3.  **Evaluate for Fraud/Security Relevance:**
+    *   The content is an educational video about phishing ("фишинг") in Kazakhstan.
+    *   It explicitly states it is *not* for commercial gain and is for informational awareness.
+    *   It does not contain specific phishing links, phone numbers, bank names, or amounts in the provided text.
+    *   The OCR text is garbled but confirms the topic is phishing.
+    *   There are no direct fraud claims, no specific entities (banks, phones, URLs) to extract based on the provided text.
+    *   The risk signal is low/none based on this specific snippet, as it's an educational disclaimer/intro.
+
+4.  **Drafting the Output:**
+    *   **Claims:** The video discusses phishing and how it works in Kazakhstan. It states it uses open source data for informational review.
+    *   **Entities:** None found in the provided text (phones, urls, telegram, banks, amounts, promo_codes are empty in input).
+    *   **Risks:** Low risk. The content is educational/disclaimer. No active phishing attempt detected in this snippet.
+    *   **Timestamped Evidence:** Use the `start` and `end` times from audio and OCR.
+
+5.  **Refining Constraints:**
+    *   "Do not translate Russian/Kazakh".

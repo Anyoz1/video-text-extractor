@@ -1,0 +1,22 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+    *   **Input:** JSON-like data containing `video_id`, `chunk_id`, `start`, `end`, `audio_segments` (Kazakh), `readable_ocr_snippets` (Mixed Kazakh/Russian/English), `extracted_entities` (empty), `risk_signals` (empty).
+
+2.  **Analyze the Input Data:**
+    *   **Audio Segment:**
+        *   Start: 2.1, End: 8.58
+        *   Text: "Торогие друзья, сегодня для вас мы распакуем что такое фишинг и как он работает в Казахстане."
+        *   Observation: "Торогие" is likely a transcription error for "Дорогие" (Dear). "распакуем" (unpack) is a common metaphor for explaining something. The rest seems okay.
+    *   **OCR Snippet 1 (Start 0.0, End 0.0):**
+        *   Text: "БҰЛ БЕЙНЕРОЛИКТЕ АҚПАРАТТЫҚ ШОЛУ МЕН СЫН ҮШІН АШЫК КӨЗДЕРДЕН АЛЫНҒАН ДЕРЕКТЕР МЕН ВИЗУАЛДЫ МАТЕРИАЛДАР ПАЙДАЛАНЫЛАДЫ. БҰЛ РОЛИК КОММЕРЦИЯЛЫҚ ПАЙДАНЫ КӨЗДЕМЕЙДІ. БҰЛ РОЛИК ҚАРЖЫЛЫҚ ШЕШІМДЕР ТУРАЛЫ МАҒЛҰМАТТЫ АРТТЫРУҒА БАҒЫТТАЛҒАН. B 3Т0М ВИДЕОРОЛИКЕ ИСПОЛЬЗУЮТСЯ ДАННЫЕ ИВИЗУАЛЬНЫЕ МАТЕРИАЛЫ ИЗ ОТКРЫТЫХ ИСТОЧНИКОВ ДЛЯ ИНФОРМАЦИОННОГО ОБЗОРА И КРИТИКИ. ДАННЫЙ РОЛИК НЕ НОСИТ ЦЕЛИ МОНЕТИЗАЦИИ ИЛИ КОММЕРЧЕСКОЙ ВЫГОДЫ. ДАННЫЙ РОЛИК НАПРАВЛЕН НА ПОВЫШЕНИЕ ОСВЕДОМЛЕННОСТИ О ПРИНИМАЕМЫХ ФИНАНСОВЫХ РЕШЕНИЯХ. THIS VIDED USES ОАТА АМО VISUAL MATERIALS FROM ОРЕМ SOURCES FOR INFORMATIONAL REVIEW AND CRITICISM. THIS VIDEO IS NOT INTENDED FOR MONETIZATION ОВ COMMERCIAL GAIN, THIS VIDED IS AIMED AT RAISING AWARENESS ABOUT FINANCIAL DECISIONS."
+        *   Observation: This is a disclaimer text, likely from a video description or title card. It's a mix of Kazakh, Russian, and English. There are OCR errors ("БҰЛ БЕЙНЕРОЛИКТЕ" -> "БҰЛ БЕЙНЕРОЛИКТЕ" or "БҰЛ ВИДЕОРОЛИКТЕ"? "БЕЙНЕ" might be "ВИДЕО" or "БЕЙНЕ" is a typo for "БЕЙНЕ" (Frame)? Actually, looking at context: "БҰЛ БЕЙНЕРОЛИКТЕ" -> "БҰЛ ВИДЕОРОЛИКТЕ" (In this video). "АҚПАРАТТЫҚ ШОЛУ" -> "АҚПАРАТТЫҚ ШОЛУ" (Informational review? "ШОЛУ" is likely "ШОЛУ" or "ШОЛУ"? Maybe "АҚПАРАТТЫҚ ШОЛУ" -> "АҚПАРАТТЫҚ ШОЛУ"? Wait, "АҚПАРАТТЫҚ ШОЛУ" -> "АҚПАРАТТЫҚ ШОЛУ" is weird. "АҚПАРАТТЫҚ ШОЛУ" -> "АҚПАРАТТЫҚ ШОЛУ"? Let's look closer. "АҚПАРАТТЫҚ ШОЛУ"

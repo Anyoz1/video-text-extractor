@@ -1,0 +1,32 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Input:** JSON data containing video metadata, audio segments, OCR snippets, and extracted entities/risk signals (which are currently empty in the input).
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not need JSON.
+        *   Extract useful claims, entities, risk signals, and timestamped evidence.
+        *   Use *only* supplied ASR/readable OCR evidence.
+        *   Do not translate Russian/Kazakh.
+        *   Do not invent facts.
+
+2.  **Analyze the Input Data:**
+    *   `video_id`: "1043980681"
+    *   `chunk_id`: 6
+    *   `start`: 42.0, `end`: 60.14
+    *   `audio_segments`:
+        *   Segment 1 (50.14 - 53.14): "в том числе секретный трех знайшный код на обороте карты." (including secret three-digit code on the back of the card.)
+        *   Segment 2 (53.14 - 60.14): "И этого делать не в коем случае нельзя, потому что фишинка это и есть способ похищения данных ваших банковских карты." (And you must not do this under any circumstances, because phishing is a way to steal data of your bank cards.)
+    *   `readable_ocr_snippets`:
+        *   Snippet 1 (42.0 - 42.0): Contains "Жеткізілім Мекен-Жайы Толық Мекен-Жайы (Міндетті Емес) ЮРИЙ ЛИ STOP_PIRAMIDA.KZ Kana Штат/ Аудан Аймақ Пошта Индексі 8 kzpostal.abxi.top частный доступ М Готово П M uy KEHT T WW 3 X ПЛДАРДЫ ВТІРІК ТОЛТЫРДЫҚ. е«жячсмитьБЮю а— далз АРФ Вр".
+            *   Key elements: "STOP_PIRAMIDA.KZ", "kzpostal.abxi.top", "частный доступ" (private access), "М Готово" (Done), "ПЛДАРДЫ ВТІРІК ТОЛТЫРДЫҚ" (Fill in the fields).
+        *   Snippet 2 (44.0 - 44.0): "Пошта Индексі Электрондық Пошта Телефон Нөмірі Дереу Жаңартыңыз е Ев Ес) Бастапқы бет Сэлем-саукаттар Банк Телемдер Профиль 8 kzpostal.abxi.top частный доступ Готово ПНатИМ ЕГЕ 1 Ё І в і 2 i ll".
+            *   Key elements: "kzpostal.abxi.top", "частный доступ", "Готово", "Банк Телемдер Профиль" (Bank Telegram Profile).
+        *   Snippet 3 (46.0 - 52.0): "POSTKZ Қызметтерменсервистер Меніңжіберілімдерім Истор Онлайн төлем Жеткізу үшін бізге кейбір қызмет ақысын төлеу керек. Төлемнен кейін сіздің пакетіңіз қайта шығарылады паушалдық сома: 25 Т Карта Ұстаушы Карточка Нөмірі ОНДА БАНК КАРТАСЫНЫҢ БАРЛЫҚ Бе o ДЕРЕКТЕРІН,".
+            *   Key elements: "POSTKZ", "Онлайн төлем" (Online payment), "паушалдық сома: 25 Т" (shipping fee: 25 T), "Карта Ұстаушы Карточка Нөмірі" (Card Holder Card Number), "ОНДА БАНК КАРТАСЫНЫҢ БАРЛЫҚ Бе o ДЕРЕКТЕРІН" (THEN ALL DATA OF THE BANK CARD).
+    *   `extracted_entities`: Empty.
+    *   `risk_signals`: Empty.
+
+3.  **Identify Claims, Entities

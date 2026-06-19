@@ -1,0 +1,37 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+    *   **Input:** JSON data containing ASR audio segments, OCR snippets, and extracted entities.
+
+2.  **Analyze the Input Data:**
+    *   **Video ID:** 1043980681
+    *   **Chunk ID:** 1
+    *   **Time Range:** 8.0s - 17.5s
+    *   **Audio Segments:**
+        1.  8.58 - 13.18: "Один из наших подписчиков получил, вот неизвестная стойщика, вот такое ДСМС."
+        2.  13.18 - 17.5: "Здесь представляется Коспочта и говорят, что якобы в юадрис пришел некий пакет,"
+    *   **OCR Snippets:**
+        1.  8.0 - 8.0: "10PHA ЛИ Ч STOP_PIRAMIDA.KZ A IRAMIDA ЖӘНЕЗ/Л ҚАЗАҚОТАНДА ҚАЛАЙ ЖУМЫС" (Looks like a banner or overlay text, possibly spam/scam related).
+        2.  10.0 - 10.0: "STOP_PIRAMIDA қ ХМАН ШГ ИИ а ҮЕ «З Хөткмілу ү/ э ханңарныңы? т ЭОМОр w== Фегіңіз. SMS e жо-с тоқтатыңыз, МӘ Ty Сгтезлесін қайтз ннн «жиесе сілтемені Хабы- еее б тіініңНІ 1 ЭР 1 \"l‘l\"“‘ll A o й" (Very garbled, likely spam warning text).
+        3.  12.0 - 12.0: "<ө cnrivhuozv@outlook.com ЮРИЙ ЛИ Messaqe STOP_PIRAMIDA.KZ Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды. Жаңартыңыз: https://postkz.abbw.top (Y деп жауап беріңіз. SMS шығыңыз және тоқтатыңыз, 5М5 белсендіру сілтемесін қайта ашыңыз немесе сілтемені Safari- ге көшіріп, оны ашыңыз)" (This looks like the actual message content being discussed or shown).
+    *   **Extracted Entities:**
+        *   Phones: []
+        *   URLs: ["outlook.com", "https://postkz.abbw.top"]
+        *   Telegram: []
+        *   Banks: []
+        *   Amounts: []
+        *   Promo Codes: []
+        *   Risk Signals: []
+
+3.  **Evaluate Audio vs. OCR:**
+    *   **Audio:** "Один из наших подписчиков получил, вот неизвестная стойщика, вот такое ДСМС. Здесь представляется Коспочта и говорят, что якобы в юадрис пришел некий пакет,"
+        *   *Correction:* "Один из наших подписчиков получил, вот неизвестная стойка, вот такое ДСМС." (Стойщика -> стойка? Or maybe "стойка" is a typo for "посылка"? Context suggests "посылка" (package) or "пакет". "Стойщика" sounds like "стойка" (stand) or "посылка" (shipment). Given the context of "пакет" later, "посылка" is likely. However, "ДСМС" is a common scam acronym (SMS). "Коспочта" is likely "Коспочта" (Kospost) or "Почта"

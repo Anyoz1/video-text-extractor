@@ -1,0 +1,43 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Input:** JSON data containing `video_id`, `chunk_id`, `start`, `end`, `audio_segments` (empty), `readable_ocr_snippets` (two OCR snippets), `extracted_entities`, `risk_signals`.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+
+2.  **Analyze the Input Data:**
+    *   **Time:** 14.0s - 16.0s (2 seconds).
+    *   **Audio:** Empty (`audio_segments: []`). This means there is no audio transcript to correct, only OCR text to analyze.
+    *   **OCR Snippet 1 (14.0s):**
+        *   `cnrivhuozv@outlook.com` (Looks like an email, likely `cnriuvhuozv@outlook.com` based on snippet 2).
+        *   `ЮРИЙ ЛИ $ТОР_РИВАМИОА К` (Looks like "ЮРИЙ ЛИ" + "STOP_PIRAMIDAKZ" or similar spam text).
+        *   `Сегодня 13:3` (Today 13:3).
+        *   `Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды.` (Kazakh text: Kazakhstan Post: Your package arrived at the warehouse and since there is no house number in the package, delivery was temporarily suspended.)
+        *   `Жаңартыңыз: https://postkz.abbw.top` (Update: https://postkz.abbw.top).
+        *   `e abbW.tOp` (Looks like part of the URL).
+        *   `Updated 2 hours ago`.
+        *   `Domain Information Domair abbw.top Registrar JIANGSU BANGNING SCIENCE TECHNOLOGY CO. САЙ Expires Ог 2024-06-30 ЙЕ ӨЗДЕРІН КАЗПОШТАМЫЗ ДЕП Registrant Contact State guizhou`.
+        *   `State guizhou`.
+    *   **OCR Snippet 2 (16.0s):**
+        *   `<ө ey cnriuvhuozv@outlook.com` (Email again, slightly different chars).
+        *   `ЮРИЙ ЛИ STOP_PIRAMIDAKZ` (Clearer "STOP_PIRAMIDAKZ").
+        *   `Сегодня Қазақстан поштасы: Сіздің пакетіңіз қоймаға келді және пакетте үй нөмірі жоқ болғандықтан жеткізу уақытша тоқтатылды.` (Same Kazakh text).
+        *   `Жаңартыңыз: https://postkz.abbw.top abbW.tOp` (URL again).
+        *   `Updated 2 hours ago`.
+        *   `Dom e, 7*’77 й В OHbIH АТЫНА ПАКЕТ КЕЛДІ ДЕЙДІ,/` (Garbled text, likely OCR errors).
+        *   `Registrar JIANGSU BANGNING SCIENCE TECHNOLOGY CO. LTD`.
+        *   `Registered Ог 2023-06-30 Expires Ог 2024-06-30`.
+        *   `БАИТ а ғ Вр ЗАРЕГИСТРИРОВАН В ГУИЧЖОУ, КИТАЙ`.
+        *   `State guizhou`.
+        *   `Name Servers alexia.ns.cloudfle rory.ns.cloudflare.com`.
+        *   `Registrant Contact Srganizatior ше State guizhou`.
+
+3.  **Identify Key Information & Entities:**
+    *   **Email:** `cnriuvhuozv@outlook.com` (Consistent across snippets, though

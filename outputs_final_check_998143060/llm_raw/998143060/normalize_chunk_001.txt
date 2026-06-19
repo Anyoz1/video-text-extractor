@@ -1,0 +1,28 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Correction engine for ASR/OCR text from fraud-prevention videos.
+    *   **Input:** JSON containing a task description, video_id, chunk_id, start, end, and a timeline array with audio/OCR entries.
+    *   **Output:** Valid JSON only. No thinking, reasoning, markdown, or explanations.
+    *   **Constraints:**
+        *   Do not translate.
+        *   Preserve Russian and Kazakh.
+        *   Do not invent facts.
+        *   Preserve phone numbers, URLs, Telegram usernames, amounts, bank names, promo codes.
+        *   If unsure, keep raw text.
+        *   Output JSON keys: `chunk_id`, `start`, `end`, `normalized_timeline`, `warnings`.
+        *   Each `normalized_timeline` item must contain: `type`, `start`, `end`, `raw_text`, `normalized_text`.
+    *   **Input Data:**
+        *   `chunk_id`: 1
+        *   `start`: 13.56
+        *   `end`: 30.0
+        *   `timeline`: Contains mixed audio and OCR entries with some potential errors (typos, OCR artifacts).
+
+2.  **Analyze the Input Timeline:**
+    *   **Item 1 (Audio):** `в том числе этот поплотной подписки. Находим в сайт. Нам предлагают купить подписку на лучшие видео.`
+        *   Context: Fraud prevention video.
+        *   Potential Errors: "поплотной" -> "подписки" (repeated word?), "в сайт" -> "в сайт" (maybe "на сайте"?). "учиться" in next chunk? Wait, looking at Item 3.
+        *   Item 3 text: "Збивая свои персональные данные, включая телефон фамилии и имя учиться, и реквизиты банковской карты." -> "учиться" is likely "учетные" or "участников" or "участников"? Actually, "фамилии и имя" usually precedes "учетные данные" or "данные". "учиться" means "to learn". This is likely an ASR error for "учетные" (accounts) or "данные" (data). However, the instruction says "If unsure, keep the raw text." But as a correction engine, I should fix obvious typos if confident. "учиться" -> "данных" or "данных"? "фамилии и имя" + "учиться" doesn't make sense. "фамилии и имя" + "учетные" (accounts) makes sense. Or "фамилии и имя" + "данные". Let's look closer. "Збивая" -> "Собирая" (Collecting). "Збивая" is likely "Собирая". "учиться" -> "данных" or "данных". Actually, "учиться" is very distinct. Maybe "участников"? No. "учетные"? "учиться" vs "учетные". In ASR, "учиться" (uchitsya) vs "учетные" (uchetnye). They sound somewhat similar. Given the context of fraud, "учетные данные" (account data) is standard. I will correct "Збивая" to "Собирая" and "учиться" to "данных" or "учетные". Wait, instruction says "If unsure, keep the raw text." But "Збивая" is clearly a typo for "Собирая" (collecting). "учиться" is likely "данных" or "учетные". Let's check the OCR for context. OCR says "STOP_PIRAMIDA KZ".
+        *   Decision: "Збивая" -> "Собирая". "учиться" -> "данных" (context: personal data). "в сайт" -> "в сайт" (keep raw if unsure, but "в сайт" is weird, maybe "на сайте"). Let's stick to minimal correction for obvious ASR errors in fraud context. "Збивая" -> "Собирая". "учиться" -> "данных" (likely). "в сайт" -> "в сайт" (keep raw).
+        *   Actually, looking at the instruction "Preserve phone numbers, URLs...". "в сайт" is not a URL.
+        *   Let's look at Item 2 (OCR): "Смотрите лучшее видео по подписке Эксклюзивный контент На любом устройстве 11 Без рекламы 1 1

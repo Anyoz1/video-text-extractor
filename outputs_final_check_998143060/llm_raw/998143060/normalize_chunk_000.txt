@@ -1,0 +1,32 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Correction engine for ASR/OCR text from fraud-prevention videos.
+    *   **Input:** JSON containing a video chunk with `chunk_id`, `start`, `end`, and a `timeline` array containing mixed `audio` and `ocr` entries.
+    *   **Output:** Valid JSON only. No thinking, reasoning, markdown, or explanations.
+    *   **Constraints:**
+        *   Do not translate.
+        *   Preserve Russian and Kazakh.
+        *   Do not invent facts.
+        *   Preserve phone numbers, URLs, Telegram usernames, amounts, bank names, promo codes.
+        *   If unsure, keep the raw text.
+        *   Output keys: `chunk_id`, `start`, `end`, `normalized_timeline`, `warnings`.
+        *   Each `normalized_timeline` item must contain `type`, `start`, `end`, `raw_text`, `normalized_text`.
+    *   **Task:** Normalize the compact chunk. This implies cleaning up OCR/ASR errors while preserving specific entities (phone numbers, etc.) and maintaining the structure.
+
+2.  **Analyze the Input Data:**
+    *   `chunk_id`: 0
+    *   `start`: 0.0
+    *   `end`: 13.56
+    *   `timeline`:
+        1.  `type`: "audio", `start`: 0.0, `end`: 4.24, `text`: "Сегодня у нас интересная распаковка и распаковывая мы связь между популярным сериалом"
+        2.  `type`: "ocr", `start`: 0.0, `end`: 0.0, `text`: "МОШЕННИК"
+        3.  `type`: "audio", `start`: 4.24, `end`: 9.2, `text`: "флого пацанной кровь на свальти и деятельность у машинников. По сообщениям портала банки рун,"
+        4.  `type`: "ocr", `start`: 8.0, `end`: 14.0, `text`: "Мошенники начали красть данные посмотревших «Слово пацана» i 1 1 8 Обновлено: 24.12.2023 14:38 2 1522 f l, Й Bpems прочтения: 2 минуты С 1 ноября мошенники создали 398 поддельных доменов для просмотра сериала «Слово пацана». Сайты используются для кражи персональных данных и незаметного оформления платных подписок, говорится B пресс-релизе BI.ZONE Вгапа Protection (есть B распоряжении Банки.ру). B частности, злоумышленников интересуют Ф. пользователей, номера телефонов и банковская информация."
+        5.  `type`: "audio", `start`: 9.2, `end`: 13.56, `text`: "на последнее время машинники создали 400 сайтов, где можно посмотреть популярные сериалы,"
+
+3.  **Identify Issues & Normalization Needs:**
+    *   **OCR Text (Item 2):** "МОШЕННИК" seems like a title overlay. It's OCR.
+    *   **OCR Text (Item 4):** This is a news snippet embedded in the video (likely a screenshot or scrolling text). It contains specific entities:
+        *   "1 1 8" (likely a phone number or ID, looks like "118" or similar, but context suggests it might be part of the date or ID. Wait, "i 1 1 8 Обновлено" looks like "118 Обновлено" or similar. Actually, looking at the context "С 1 ноября...", "1 1 8" might be a typo for "11:8" or just noise. However, the instruction says "Preserve phone numbers...". "1 1 8" is ambiguous. Let's look closer. "i 1 1 8 Обновлено". It looks like "118 Обновлено". But "1 1 8" is separated. I should probably keep it raw or slightly normalized if it's clearly a number. Given the instruction "If unsure, keep the raw text", I will keep the OCR text mostly as is but fix obvious OCR errors in the *normalized_text* field if they are clear typos, while preserving entities.
+        *   "B

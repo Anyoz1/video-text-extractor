@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "video-text-extractor"
+version = "0.1.0"
+description = "Extract speech and on-screen text from video files"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "easyocr>=1.7.2,<2",
+    "faster-whisper>=1.1.1,<2",
+    "httpx>=0.27,<1",
+    "pillow>=10,<13",
+    "python-dotenv>=1.0,<2",
+    "tqdm>=4.67.1,<5",
+]
+
+[project.scripts]
+video-text-extractor = "video_text_extractor.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/video_text_extractor"]

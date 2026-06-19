@@ -1,0 +1,8369 @@
+{
+  "video_id": "998143060",
+  "frames": [
+    {
+      "frame": "frame_000001_0.00.jpg",
+      "timestamp": 0.0,
+      "text": "STOP | 'а PIRAMIDA . ‚ МОШЕННИКОВ",
+      "items": [
+        {
+          "text": "STOP",
+          "confidence": 0.7003
+        },
+        {
+          "text": "|",
+          "confidence": 0.9305
+        },
+        {
+          "text": "'а",
+          "confidence": 0.5162
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.915
+        },
+        {
+          "text": ".",
+          "confidence": 0.9442
+        },
+        {
+          "text": "‚",
+          "confidence": 0.8538
+        },
+        {
+          "text": "МОШЕННИКОВ",
+          "confidence": 0.8483
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000002_2.00.jpg",
+      "timestamp": 2.0,
+      "text": "НЮРИЙ ЛИ % “. 11111 ‘ | ' | іі\\ | | “",
+      "items": [
+        {
+          "text": "НЮРИЙ",
+          "confidence": 0.5242
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.8678
+        },
+        {
+          "text": "%",
+          "confidence": 0.333
+        },
+        {
+          "text": "“.",
+          "confidence": 0.73
+        },
+        {
+          "text": "11111",
+          "confidence": 0.2937
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7036
+        },
+        {
+          "text": "|",
+          "confidence": 0.9272
+        },
+        {
+          "text": "'",
+          "confidence": 0.64
+        },
+        {
+          "text": "|",
+          "confidence": 0.7628
+        },
+        {
+          "text": "іі\\",
+          "confidence": 0.4346
+        },
+        {
+          "text": "|",
+          "confidence": 0.8266
+        },
+        {
+          "text": "|",
+          "confidence": 0.9183
+        },
+        {
+          "text": "“",
+          "confidence": 0.7667
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000003_4.00.jpg",
+      "timestamp": 4.0,
+      "text": "І і | в о : “‘ | Зцүч 1;: | i ! | ; Ф | ) o | ‘ | I | | | Ш І ? | | | & І j ( > 1 оВ : Т . ) ) g \" і І | | : < : Sy i “ % ы І | | ТІ . ) | o | ! 1 ’ к I} | ` ‹ @ І 3 ] ) 1 - ; Ш - 1 J - Т 2 » _ - f `›. — — 3 - ч й | 5 і\" < 2 3 р ` 4 4 - | 1 д* ? \" ь /—\\д „4 —О' Т А“””. „У : 9 ” » ой и ы . --- > \" ‚ \" ? , | ата ¢ | “‘ ГУ . Е ” __\\___:…г _—:— — - ф 1 ) \" ; 1 1 11 13‹3 І _^ | ' „ „ 4 | \\` - -” і ,‘:I:, я PO e аст й - — оа T e e T e i '\\ﬁ\"f ) “ч e e S, В ' ол В оЕа \"\\?ч;“__ it bl а 5 0 8 | 1 | = ” | 1",
+      "items": [
+        {
+          "text": "І",
+          "confidence": 0.8689
+        },
+        {
+          "text": "і",
+          "confidence": 0.788
+        },
+        {
+          "text": "|",
+          "confidence": 0.7807
+        },
+        {
+          "text": "в",
+          "confidence": 0.517
+        },
+        {
+          "text": "о",
+          "confidence": 0.3538
+        },
+        {
+          "text": ":",
+          "confidence": 0.516
+        },
+        {
+          "text": "“‘",
+          "confidence": 0.3473
+        },
+        {
+          "text": "|",
+          "confidence": 0.8111
+        },
+        {
+          "text": "Зцүч",
+          "confidence": 0.197
+        },
+        {
+          "text": "1;:",
+          "confidence": 0.4643
+        },
+        {
+          "text": "|",
+          "confidence": 0.693
+        },
+        {
+          "text": "i",
+          "confidence": 0.8994
+        },
+        {
+          "text": "!",
+          "confidence": 0.9271
+        },
+        {
+          "text": "|",
+          "confidence": 0.6182
+        },
+        {
+          "text": ";",
+          "confidence": 0.7917
+        },
+        {
+          "text": "Ф",
+          "confidence": 0.4904
+        },
+        {
+          "text": "|",
+          "confidence": 0.5538
+        },
+        {
+          "text": ")",
+          "confidence": 0.3136
+        },
+        {
+          "text": "o",
+          "confidence": 0.2464
+        },
+        {
+          "text": "|",
+          "confidence": 0.9215
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4697
+        },
+        {
+          "text": "|",
+          "confidence": 0.8155
+        },
+        {
+          "text": "I",
+          "confidence": 0.7944
+        },
+        {
+          "text": "|",
+          "confidence": 0.8769
+        },
+        {
+          "text": "|",
+          "confidence": 0.8726
+        },
+        {
+          "text": "|",
+          "confidence": 0.959
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.5676
+        },
+        {
+          "text": "І",
+          "confidence": 0.8878
+        },
+        {
+          "text": "?",
+          "confidence": 0.5767
+        },
+        {
+          "text": "|",
+          "confidence": 0.7718
+        },
+        {
+          "text": "|",
+          "confidence": 0.5866
+        },
+        {
+          "text": "|",
+          "confidence": 0.8536
+        },
+        {
+          "text": "&",
+          "confidence": 0.4627
+        },
+        {
+          "text": "І",
+          "confidence": 0.5153
+        },
+        {
+          "text": "j",
+          "confidence": 0.3268
+        },
+        {
+          "text": "(",
+          "confidence": 0.9256
+        },
+        {
+          "text": ">",
+          "confidence": 0.7631
+        },
+        {
+          "text": "1",
+          "confidence": 0.8441
+        },
+        {
+          "text": "оВ",
+          "confidence": 0.1432
+        },
+        {
+          "text": ":",
+          "confidence": 0.5955
+        },
+        {
+          "text": "Т",
+          "confidence": 0.9441
+        },
+        {
+          "text": ".",
+          "confidence": 0.3106
+        },
+        {
+          "text": ")",
+          "confidence": 0.717
+        },
+        {
+          "text": ")",
+          "confidence": 0.7113
+        },
+        {
+          "text": "g",
+          "confidence": 0.5748
+        },
+        {
+          "text": "\"",
+          "confidence": 0.3107
+        },
+        {
+          "text": "і",
+          "confidence": 0.8527
+        },
+        {
+          "text": "І",
+          "confidence": 0.8927
+        },
+        {
+          "text": "|",
+          "confidence": 0.9123
+        },
+        {
+          "text": "|",
+          "confidence": 0.6643
+        },
+        {
+          "text": ":",
+          "confidence": 0.8285
+        },
+        {
+          "text": "<",
+          "confidence": 0.6861
+        },
+        {
+          "text": ":",
+          "confidence": 0.86
+        },
+        {
+          "text": "Sy",
+          "confidence": 0.2742
+        },
+        {
+          "text": "i",
+          "confidence": 0.6664
+        },
+        {
+          "text": "“",
+          "confidence": 0.7273
+        },
+        {
+          "text": "%",
+          "confidence": 0.615
+        },
+        {
+          "text": "ы",
+          "confidence": 0.5544
+        },
+        {
+          "text": "І",
+          "confidence": 0.5285
+        },
+        {
+          "text": "|",
+          "confidence": 0.8468
+        },
+        {
+          "text": "|",
+          "confidence": 0.8425
+        },
+        {
+          "text": "ТІ",
+          "confidence": 0.4799
+        },
+        {
+          "text": ".",
+          "confidence": 0.6376
+        },
+        {
+          "text": ")",
+          "confidence": 0.6893
+        },
+        {
+          "text": "|",
+          "confidence": 0.7757
+        },
+        {
+          "text": "o",
+          "confidence": 0.4323
+        },
+        {
+          "text": "|",
+          "confidence": 0.4916
+        },
+        {
+          "text": "!",
+          "confidence": 0.8085
+        },
+        {
+          "text": "1",
+          "confidence": 0.4201
+        },
+        {
+          "text": "’",
+          "confidence": 0.8043
+        },
+        {
+          "text": "к",
+          "confidence": 0.6438
+        },
+        {
+          "text": "I}",
+          "confidence": 0.574
+        },
+        {
+          "text": "|",
+          "confidence": 0.8748
+        },
+        {
+          "text": "`",
+          "confidence": 0.6947
+        },
+        {
+          "text": "‹",
+          "confidence": 0.9574
+        },
+        {
+          "text": "@",
+          "confidence": 0.4945
+        },
+        {
+          "text": "І",
+          "confidence": 0.36
+        },
+        {
+          "text": "3",
+          "confidence": 0.4572
+        },
+        {
+          "text": "]",
+          "confidence": 0.7426
+        },
+        {
+          "text": ")",
+          "confidence": 0.852
+        },
+        {
+          "text": "1",
+          "confidence": 0.753
+        },
+        {
+          "text": "-",
+          "confidence": 0.6383
+        },
+        {
+          "text": ";",
+          "confidence": 0.6533
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.376
+        },
+        {
+          "text": "-",
+          "confidence": 0.7384
+        },
+        {
+          "text": "1",
+          "confidence": 0.6212
+        },
+        {
+          "text": "J",
+          "confidence": 0.6206
+        },
+        {
+          "text": "-",
+          "confidence": 0.7044
+        },
+        {
+          "text": "Т",
+          "confidence": 0.3377
+        },
+        {
+          "text": "2",
+          "confidence": 0.5449
+        },
+        {
+          "text": "»",
+          "confidence": 0.1919
+        },
+        {
+          "text": "_",
+          "confidence": 0.8617
+        },
+        {
+          "text": "-",
+          "confidence": 0.8846
+        },
+        {
+          "text": "f",
+          "confidence": 0.6728
+        },
+        {
+          "text": "`›.",
+          "confidence": 0.4307
+        },
+        {
+          "text": "—",
+          "confidence": 0.264
+        },
+        {
+          "text": "—",
+          "confidence": 0.5217
+        },
+        {
+          "text": "3",
+          "confidence": 0.7619
+        },
+        {
+          "text": "-",
+          "confidence": 0.604
+        },
+        {
+          "text": "ч",
+          "confidence": 0.9196
+        },
+        {
+          "text": "й",
+          "confidence": 0.9174
+        },
+        {
+          "text": "|",
+          "confidence": 0.9569
+        },
+        {
+          "text": "5",
+          "confidence": 0.5975
+        },
+        {
+          "text": "і\"",
+          "confidence": 0.32
+        },
+        {
+          "text": "<",
+          "confidence": 0.6063
+        },
+        {
+          "text": "2",
+          "confidence": 0.9274
+        },
+        {
+          "text": "3",
+          "confidence": 0.8626
+        },
+        {
+          "text": "р",
+          "confidence": 0.8595
+        },
+        {
+          "text": "`",
+          "confidence": 0.959
+        },
+        {
+          "text": "4",
+          "confidence": 0.9322
+        },
+        {
+          "text": "4",
+          "confidence": 0.795
+        },
+        {
+          "text": "-",
+          "confidence": 0.941
+        },
+        {
+          "text": "|",
+          "confidence": 0.5617
+        },
+        {
+          "text": "1",
+          "confidence": 0.8218
+        },
+        {
+          "text": "д*",
+          "confidence": 0.5393
+        },
+        {
+          "text": "?",
+          "confidence": 0.6316
+        },
+        {
+          "text": "\"",
+          "confidence": 0.3672
+        },
+        {
+          "text": "ь",
+          "confidence": 0.845
+        },
+        {
+          "text": "/—\\д",
+          "confidence": 0.4836
+        },
+        {
+          "text": "„4",
+          "confidence": 0.0
+        },
+        {
+          "text": "—О'",
+          "confidence": 0.5534
+        },
+        {
+          "text": "Т",
+          "confidence": 0.5031
+        },
+        {
+          "text": "А“””.",
+          "confidence": 0.4198
+        },
+        {
+          "text": "„У",
+          "confidence": 0.3606
+        },
+        {
+          "text": ":",
+          "confidence": 0.4739
+        },
+        {
+          "text": "9",
+          "confidence": 0.6096
+        },
+        {
+          "text": "”",
+          "confidence": 0.8736
+        },
+        {
+          "text": "»",
+          "confidence": 0.9058
+        },
+        {
+          "text": "ой",
+          "confidence": 0.0437
+        },
+        {
+          "text": "и",
+          "confidence": 0.2232
+        },
+        {
+          "text": "ы",
+          "confidence": 0.6185
+        },
+        {
+          "text": ".",
+          "confidence": 0.8077
+        },
+        {
+          "text": "---",
+          "confidence": 0.6309
+        },
+        {
+          "text": ">",
+          "confidence": 0.7012
+        },
+        {
+          "text": "\"",
+          "confidence": 0.5975
+        },
+        {
+          "text": "‚",
+          "confidence": 0.5514
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7569
+        },
+        {
+          "text": "?",
+          "confidence": 0.684
+        },
+        {
+          "text": ",",
+          "confidence": 0.6995
+        },
+        {
+          "text": "|",
+          "confidence": 0.6961
+        },
+        {
+          "text": "ата",
+          "confidence": 0.1636
+        },
+        {
+          "text": "¢",
+          "confidence": 0.7578
+        },
+        {
+          "text": "|",
+          "confidence": 0.8324
+        },
+        {
+          "text": "“‘",
+          "confidence": 0.3669
+        },
+        {
+          "text": "ГУ",
+          "confidence": 0.6145
+        },
+        {
+          "text": ".",
+          "confidence": 0.8034
+        },
+        {
+          "text": "Е",
+          "confidence": 0.1463
+        },
+        {
+          "text": "”",
+          "confidence": 0.7431
+        },
+        {
+          "text": "__\\___:…г",
+          "confidence": 0.4629
+        },
+        {
+          "text": "_—:—",
+          "confidence": 0.5867
+        },
+        {
+          "text": "—",
+          "confidence": 0.6262
+        },
+        {
+          "text": "-",
+          "confidence": 0.8819
+        },
+        {
+          "text": "ф",
+          "confidence": 0.5197
+        },
+        {
+          "text": "1",
+          "confidence": 0.4782
+        },
+        {
+          "text": ")",
+          "confidence": 0.8103
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7696
+        },
+        {
+          "text": ";",
+          "confidence": 0.8352
+        },
+        {
+          "text": "1",
+          "confidence": 0.6959
+        },
+        {
+          "text": "1",
+          "confidence": 0.8282
+        },
+        {
+          "text": "11",
+          "confidence": 0.6932
+        },
+        {
+          "text": "13‹3",
+          "confidence": 0.4139
+        },
+        {
+          "text": "І",
+          "confidence": 0.8126
+        },
+        {
+          "text": "_^",
+          "confidence": 0.4085
+        },
+        {
+          "text": "|",
+          "confidence": 0.9053
+        },
+        {
+          "text": "'",
+          "confidence": 0.8076
+        },
+        {
+          "text": "„",
+          "confidence": 0.5192
+        },
+        {
+          "text": "„",
+          "confidence": 0.7338
+        },
+        {
+          "text": "4",
+          "confidence": 0.7247
+        },
+        {
+          "text": "|",
+          "confidence": 0.9493
+        },
+        {
+          "text": "\\`",
+          "confidence": 0.5347
+        },
+        {
+          "text": "-",
+          "confidence": 0.8182
+        },
+        {
+          "text": "-”",
+          "confidence": 0.7413
+        },
+        {
+          "text": "і",
+          "confidence": 0.5517
+        },
+        {
+          "text": ",‘:I:,",
+          "confidence": 0.397
+        },
+        {
+          "text": "я",
+          "confidence": 0.3932
+        },
+        {
+          "text": "PO",
+          "confidence": 0.0
+        },
+        {
+          "text": "e",
+          "confidence": 0.0
+        },
+        {
+          "text": "аст",
+          "confidence": 0.0
+        },
+        {
+          "text": "й",
+          "confidence": 0.4181
+        },
+        {
+          "text": "-",
+          "confidence": 0.3749
+        },
+        {
+          "text": "—",
+          "confidence": 0.5727
+        },
+        {
+          "text": "оа",
+          "confidence": 0.5292
+        },
+        {
+          "text": "T",
+          "confidence": 0.4536
+        },
+        {
+          "text": "e",
+          "confidence": 0.3121
+        },
+        {
+          "text": "e",
+          "confidence": 0.2838
+        },
+        {
+          "text": "T",
+          "confidence": 0.4027
+        },
+        {
+          "text": "e",
+          "confidence": 0.1195
+        },
+        {
+          "text": "i",
+          "confidence": 0.8455
+        },
+        {
+          "text": "'\\ﬁ\"f",
+          "confidence": 0.4545
+        },
+        {
+          "text": ")",
+          "confidence": 0.7101
+        },
+        {
+          "text": "“ч",
+          "confidence": 0.4561
+        },
+        {
+          "text": "e",
+          "confidence": 0.0508
+        },
+        {
+          "text": "e",
+          "confidence": 0.2791
+        },
+        {
+          "text": "S,",
+          "confidence": 0.2516
+        },
+        {
+          "text": "В",
+          "confidence": 0.0223
+        },
+        {
+          "text": "'",
+          "confidence": 0.754
+        },
+        {
+          "text": "ол",
+          "confidence": 0.0
+        },
+        {
+          "text": "В",
+          "confidence": 0.4553
+        },
+        {
+          "text": "оЕа",
+          "confidence": 0.193
+        },
+        {
+          "text": "\"\\?ч;“__",
+          "confidence": 0.5116
+        },
+        {
+          "text": "it",
+          "confidence": 0.1465
+        },
+        {
+          "text": "bl",
+          "confidence": 0.4412
+        },
+        {
+          "text": "а",
+          "confidence": 0.1336
+        },
+        {
+          "text": "5",
+          "confidence": 0.5173
+        },
+        {
+          "text": "0",
+          "confidence": 0.065
+        },
+        {
+          "text": "8",
+          "confidence": 0.5958
+        },
+        {
+          "text": "|",
+          "confidence": 0.9604
+        },
+        {
+          "text": "1",
+          "confidence": 0.7328
+        },
+        {
+          "text": "|",
+          "confidence": 0.8732
+        },
+        {
+          "text": "=",
+          "confidence": 0.9692
+        },
+        {
+          "text": "”",
+          "confidence": 0.7435
+        },
+        {
+          "text": "|",
+          "confidence": 0.9151
+        },
+        {
+          "text": "1",
+          "confidence": 0.5061
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000004_6.00.jpg",
+      "timestamp": 6.0,
+      "text": "Ө ЕШЕЕИИГ!!!!!/ 8 $ТОР_РИВАМЮОА.К7 PIRAMIDA . !! / | ! | \"‘ N » : т 11 І - ж 1 2 1 1 . 1 | _ ГІТ ‚ ІІ І І J “‘ | | |",
+      "items": [
+        {
+          "text": "Ө",
+          "confidence": 0.0
+        },
+        {
+          "text": "ЕШЕЕИИГ!!!!!/",
+          "confidence": 0.0
+        },
+        {
+          "text": "8",
+          "confidence": 0.2419
+        },
+        {
+          "text": "$ТОР_РИВАМЮОА.К7",
+          "confidence": 0.3593
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.9107
+        },
+        {
+          "text": ".",
+          "confidence": 0.5355
+        },
+        {
+          "text": "!!",
+          "confidence": 0.6977
+        },
+        {
+          "text": "/",
+          "confidence": 0.9679
+        },
+        {
+          "text": "|",
+          "confidence": 0.6315
+        },
+        {
+          "text": "!",
+          "confidence": 0.6079
+        },
+        {
+          "text": "|",
+          "confidence": 0.6405
+        },
+        {
+          "text": "\"‘",
+          "confidence": 0.4492
+        },
+        {
+          "text": "N",
+          "confidence": 0.3787
+        },
+        {
+          "text": "»",
+          "confidence": 0.417
+        },
+        {
+          "text": ":",
+          "confidence": 0.5981
+        },
+        {
+          "text": "т",
+          "confidence": 0.6446
+        },
+        {
+          "text": "11",
+          "confidence": 0.9239
+        },
+        {
+          "text": "І",
+          "confidence": 0.6521
+        },
+        {
+          "text": "-",
+          "confidence": 0.8135
+        },
+        {
+          "text": "ж",
+          "confidence": 0.7208
+        },
+        {
+          "text": "1",
+          "confidence": 0.9692
+        },
+        {
+          "text": "2",
+          "confidence": 0.5848
+        },
+        {
+          "text": "1",
+          "confidence": 0.7238
+        },
+        {
+          "text": "1",
+          "confidence": 0.8593
+        },
+        {
+          "text": ".",
+          "confidence": 0.7602
+        },
+        {
+          "text": "1",
+          "confidence": 0.663
+        },
+        {
+          "text": "|",
+          "confidence": 0.6684
+        },
+        {
+          "text": "_",
+          "confidence": 0.9454
+        },
+        {
+          "text": "ГІТ",
+          "confidence": 0.6931
+        },
+        {
+          "text": "‚",
+          "confidence": 0.4302
+        },
+        {
+          "text": "ІІ",
+          "confidence": 0.0
+        },
+        {
+          "text": "І",
+          "confidence": 0.4863
+        },
+        {
+          "text": "І",
+          "confidence": 0.7381
+        },
+        {
+          "text": "J",
+          "confidence": 0.63
+        },
+        {
+          "text": "“‘",
+          "confidence": 0.2239
+        },
+        {
+          "text": "|",
+          "confidence": 0.9622
+        },
+        {
+          "text": "|",
+          "confidence": 0.8835
+        },
+        {
+          "text": "|",
+          "confidence": 0.6138
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000005_8.00.jpg",
+      "timestamp": 8.0,
+      "text": "— “ ® , 1 ЕТ _ | 1 = 2БапКіге 5 7 | і Опасные сериалы. Мошенники начали красть данные посмотревших «Слово пацана» | . @ Дата публикации: 24.12.2023 13:42 | ! | ‘ | | | \\ \" | i 1 1 8 | Обновлено: 24.12.2023 14:38 2 1522 | | ‘f l, Й | Bpems прочтения: 2 минуты ` С 1 ноября мошенники создали 398 поддельных доменов для просмотра сериала «Слово пацана». Сайты используются для кражи персональных данных и незаметного оформления платных подписок, говорится B / пресс-релизе BI.ZONE Вгапа Protection (есть B распоряжении Банки.ру). B частности, злоумышленников интересуют Ф. И. О. пользователей, номера телефонов и банковская информация.",
+      "items": [
+        {
+          "text": "—",
+          "confidence": 0.3002
+        },
+        {
+          "text": "“",
+          "confidence": 0.2257
+        },
+        {
+          "text": "®",
+          "confidence": 0.3366
+        },
+        {
+          "text": ",",
+          "confidence": 0.6372
+        },
+        {
+          "text": "1",
+          "confidence": 0.8284
+        },
+        {
+          "text": "ЕТ",
+          "confidence": 0.4254
+        },
+        {
+          "text": "_",
+          "confidence": 0.6687
+        },
+        {
+          "text": "|",
+          "confidence": 0.9225
+        },
+        {
+          "text": "1",
+          "confidence": 0.6927
+        },
+        {
+          "text": "=",
+          "confidence": 0.9628
+        },
+        {
+          "text": "2БапКіге",
+          "confidence": 0.1658
+        },
+        {
+          "text": "5",
+          "confidence": 0.8315
+        },
+        {
+          "text": "7",
+          "confidence": 0.5666
+        },
+        {
+          "text": "|",
+          "confidence": 0.7463
+        },
+        {
+          "text": "і",
+          "confidence": 0.6
+        },
+        {
+          "text": "Опасные",
+          "confidence": 0.9241
+        },
+        {
+          "text": "сериалы.",
+          "confidence": 0.893
+        },
+        {
+          "text": "Мошенники",
+          "confidence": 0.9147
+        },
+        {
+          "text": "начали",
+          "confidence": 0.9032
+        },
+        {
+          "text": "красть",
+          "confidence": 0.9143
+        },
+        {
+          "text": "данные",
+          "confidence": 0.9139
+        },
+        {
+          "text": "посмотревших",
+          "confidence": 0.9186
+        },
+        {
+          "text": "«Слово",
+          "confidence": 0.9268
+        },
+        {
+          "text": "пацана»",
+          "confidence": 0.908
+        },
+        {
+          "text": "|",
+          "confidence": 0.9063
+        },
+        {
+          "text": ".",
+          "confidence": 0.686
+        },
+        {
+          "text": "@",
+          "confidence": 0.8135
+        },
+        {
+          "text": "Дата",
+          "confidence": 0.9189
+        },
+        {
+          "text": "публикации:",
+          "confidence": 0.916
+        },
+        {
+          "text": "24.12.2023",
+          "confidence": 0.9159
+        },
+        {
+          "text": "13:42",
+          "confidence": 0.9267
+        },
+        {
+          "text": "|",
+          "confidence": 0.5958
+        },
+        {
+          "text": "!",
+          "confidence": 0.8685
+        },
+        {
+          "text": "|",
+          "confidence": 0.8748
+        },
+        {
+          "text": "‘",
+          "confidence": 0.397
+        },
+        {
+          "text": "|",
+          "confidence": 0.7411
+        },
+        {
+          "text": "|",
+          "confidence": 0.7733
+        },
+        {
+          "text": "|",
+          "confidence": 0.8848
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6155
+        },
+        {
+          "text": "\"",
+          "confidence": 0.4003
+        },
+        {
+          "text": "|",
+          "confidence": 0.8932
+        },
+        {
+          "text": "i",
+          "confidence": 0.2494
+        },
+        {
+          "text": "1",
+          "confidence": 0.6267
+        },
+        {
+          "text": "1",
+          "confidence": 0.2022
+        },
+        {
+          "text": "8",
+          "confidence": 0.4405
+        },
+        {
+          "text": "|",
+          "confidence": 0.7254
+        },
+        {
+          "text": "Обновлено:",
+          "confidence": 0.9206
+        },
+        {
+          "text": "24.12.2023",
+          "confidence": 0.9175
+        },
+        {
+          "text": "14:38",
+          "confidence": 0.8952
+        },
+        {
+          "text": "2",
+          "confidence": 0.1818
+        },
+        {
+          "text": "1522",
+          "confidence": 0.1818
+        },
+        {
+          "text": "|",
+          "confidence": 0.8766
+        },
+        {
+          "text": "|",
+          "confidence": 0.8479
+        },
+        {
+          "text": "‘f",
+          "confidence": 0.545
+        },
+        {
+          "text": "l,",
+          "confidence": 0.5376
+        },
+        {
+          "text": "Й",
+          "confidence": 0.6784
+        },
+        {
+          "text": "|",
+          "confidence": 0.3802
+        },
+        {
+          "text": "Bpems",
+          "confidence": 0.6092
+        },
+        {
+          "text": "прочтения:",
+          "confidence": 0.9168
+        },
+        {
+          "text": "2",
+          "confidence": 0.9312
+        },
+        {
+          "text": "минуты",
+          "confidence": 0.9226
+        },
+        {
+          "text": "`",
+          "confidence": 0.8625
+        },
+        {
+          "text": "С",
+          "confidence": 0.8303
+        },
+        {
+          "text": "1",
+          "confidence": 0.886
+        },
+        {
+          "text": "ноября",
+          "confidence": 0.9179
+        },
+        {
+          "text": "мошенники",
+          "confidence": 0.9223
+        },
+        {
+          "text": "создали",
+          "confidence": 0.9306
+        },
+        {
+          "text": "398",
+          "confidence": 0.9682
+        },
+        {
+          "text": "поддельных",
+          "confidence": 0.9075
+        },
+        {
+          "text": "доменов",
+          "confidence": 0.9141
+        },
+        {
+          "text": "для",
+          "confidence": 0.9105
+        },
+        {
+          "text": "просмотра",
+          "confidence": 0.9053
+        },
+        {
+          "text": "сериала",
+          "confidence": 0.9108
+        },
+        {
+          "text": "«Слово",
+          "confidence": 0.9142
+        },
+        {
+          "text": "пацана».",
+          "confidence": 0.9186
+        },
+        {
+          "text": "Сайты",
+          "confidence": 0.9139
+        },
+        {
+          "text": "используются",
+          "confidence": 0.8897
+        },
+        {
+          "text": "для",
+          "confidence": 0.908
+        },
+        {
+          "text": "кражи",
+          "confidence": 0.9159
+        },
+        {
+          "text": "персональных",
+          "confidence": 0.9213
+        },
+        {
+          "text": "данных",
+          "confidence": 0.9249
+        },
+        {
+          "text": "и",
+          "confidence": 0.9301
+        },
+        {
+          "text": "незаметного",
+          "confidence": 0.9115
+        },
+        {
+          "text": "оформления",
+          "confidence": 0.9252
+        },
+        {
+          "text": "платных",
+          "confidence": 0.9245
+        },
+        {
+          "text": "подписок,",
+          "confidence": 0.8562
+        },
+        {
+          "text": "говорится",
+          "confidence": 0.9119
+        },
+        {
+          "text": "B",
+          "confidence": 0.9689
+        },
+        {
+          "text": "/",
+          "confidence": 0.8353
+        },
+        {
+          "text": "пресс-релизе",
+          "confidence": 0.9168
+        },
+        {
+          "text": "BI.ZONE",
+          "confidence": 0.7402
+        },
+        {
+          "text": "Вгапа",
+          "confidence": 0.9288
+        },
+        {
+          "text": "Protection",
+          "confidence": 0.9057
+        },
+        {
+          "text": "(есть",
+          "confidence": 0.929
+        },
+        {
+          "text": "B",
+          "confidence": 0.9666
+        },
+        {
+          "text": "распоряжении",
+          "confidence": 0.926
+        },
+        {
+          "text": "Банки.ру).",
+          "confidence": 0.9123
+        },
+        {
+          "text": "B",
+          "confidence": 0.9303
+        },
+        {
+          "text": "частности,",
+          "confidence": 0.913
+        },
+        {
+          "text": "злоумышленников",
+          "confidence": 0.9188
+        },
+        {
+          "text": "интересуют",
+          "confidence": 0.9187
+        },
+        {
+          "text": "Ф.",
+          "confidence": 0.912
+        },
+        {
+          "text": "И.",
+          "confidence": 0.8862
+        },
+        {
+          "text": "О.",
+          "confidence": 0.9516
+        },
+        {
+          "text": "пользователей,",
+          "confidence": 0.8982
+        },
+        {
+          "text": "номера",
+          "confidence": 0.9213
+        },
+        {
+          "text": "телефонов",
+          "confidence": 0.904
+        },
+        {
+          "text": "и",
+          "confidence": 0.9587
+        },
+        {
+          "text": "банковская",
+          "confidence": 0.9281
+        },
+        {
+          "text": "информация.",
+          "confidence": 0.9136
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000006_10.00.jpg",
+      "timestamp": 10.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000005_8.00.jpg"
+    },
+    {
+      "frame": "frame_000007_12.00.jpg",
+      "timestamp": 12.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000005_8.00.jpg"
+    },
+    {
+      "frame": "frame_000008_14.00.jpg",
+      "timestamp": 14.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000005_8.00.jpg"
+    },
+    {
+      "frame": "frame_000009_16.00.jpg",
+      "timestamp": 16.0,
+      "text": "\"\" ЮРИЙ Л/ (ф кЕ | »І ( 3 В .. } w‘ % 1 3 . ster R PIRAMIDA ГИІТТИ -",
+      "items": [
+        {
+          "text": "\"\"",
+          "confidence": 0.68
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8893
+        },
+        {
+          "text": "Л/",
+          "confidence": 0.8439
+        },
+        {
+          "text": "(ф",
+          "confidence": 0.3533
+        },
+        {
+          "text": "кЕ",
+          "confidence": 0.5538
+        },
+        {
+          "text": "|",
+          "confidence": 0.7331
+        },
+        {
+          "text": "»І",
+          "confidence": 0.3265
+        },
+        {
+          "text": "(",
+          "confidence": 0.4245
+        },
+        {
+          "text": "3",
+          "confidence": 0.836
+        },
+        {
+          "text": "В",
+          "confidence": 0.49
+        },
+        {
+          "text": "..",
+          "confidence": 0.3551
+        },
+        {
+          "text": "}",
+          "confidence": 0.4335
+        },
+        {
+          "text": "w‘",
+          "confidence": 0.3622
+        },
+        {
+          "text": "%",
+          "confidence": 0.5539
+        },
+        {
+          "text": "1",
+          "confidence": 0.9663
+        },
+        {
+          "text": "3",
+          "confidence": 0.4607
+        },
+        {
+          "text": ".",
+          "confidence": 0.9021
+        },
+        {
+          "text": "ster",
+          "confidence": 0.2463
+        },
+        {
+          "text": "R",
+          "confidence": 0.2266
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.92
+        },
+        {
+          "text": "ГИІТТИ",
+          "confidence": 0.0643
+        },
+        {
+          "text": "-",
+          "confidence": 0.9297
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000010_18.00.jpg",
+      "timestamp": 18.0,
+      "text": "ІШШШШІШ Ш - // ЮРИЙ Л/ .ъ ” ! | | \"\\ ! | J | | PIRAMIDA ) ' ‘_ | 1‘ Д | ' Іп | 1 ( ТЕ і | Г Т ! : |",
+      "items": [
+        {
+          "text": "ІШШШШІШ",
+          "confidence": 0.052
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.5433
+        },
+        {
+          "text": "-",
+          "confidence": 0.5433
+        },
+        {
+          "text": "//",
+          "confidence": 0.0
+        },
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8687
+        },
+        {
+          "text": "Л/",
+          "confidence": 0.7177
+        },
+        {
+          "text": ".ъ",
+          "confidence": 0.4349
+        },
+        {
+          "text": "”",
+          "confidence": 0.5938
+        },
+        {
+          "text": "!",
+          "confidence": 0.912
+        },
+        {
+          "text": "|",
+          "confidence": 0.914
+        },
+        {
+          "text": "|",
+          "confidence": 0.9229
+        },
+        {
+          "text": "\"\\",
+          "confidence": 0.3561
+        },
+        {
+          "text": "!",
+          "confidence": 0.6921
+        },
+        {
+          "text": "|",
+          "confidence": 0.3278
+        },
+        {
+          "text": "J",
+          "confidence": 0.377
+        },
+        {
+          "text": "|",
+          "confidence": 0.9485
+        },
+        {
+          "text": "|",
+          "confidence": 0.655
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.907
+        },
+        {
+          "text": ")",
+          "confidence": 0.3225
+        },
+        {
+          "text": "'",
+          "confidence": 0.6594
+        },
+        {
+          "text": "‘_",
+          "confidence": 0.468
+        },
+        {
+          "text": "|",
+          "confidence": 0.725
+        },
+        {
+          "text": "1‘",
+          "confidence": 0.3087
+        },
+        {
+          "text": "Д",
+          "confidence": 0.6562
+        },
+        {
+          "text": "|",
+          "confidence": 0.9352
+        },
+        {
+          "text": "'",
+          "confidence": 0.6203
+        },
+        {
+          "text": "Іп",
+          "confidence": 0.8511
+        },
+        {
+          "text": "|",
+          "confidence": 0.9625
+        },
+        {
+          "text": "1",
+          "confidence": 0.5857
+        },
+        {
+          "text": "(",
+          "confidence": 0.4856
+        },
+        {
+          "text": "ТЕ",
+          "confidence": 0.2687
+        },
+        {
+          "text": "і",
+          "confidence": 0.5481
+        },
+        {
+          "text": "|",
+          "confidence": 0.5748
+        },
+        {
+          "text": "Г",
+          "confidence": 0.5572
+        },
+        {
+          "text": "Т",
+          "confidence": 0.8647
+        },
+        {
+          "text": "!",
+          "confidence": 0.8096
+        },
+        {
+          "text": ":",
+          "confidence": 0.5944
+        },
+        {
+          "text": "|",
+          "confidence": 0.8408
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000011_20.00.jpg",
+      "timestamp": 20.0,
+      "text": "ҰұҰ?! ! Смотрите лучшее видео по подписке | Эксклюзивный контент На любом устройстве 11 Без рекламы 1 1 | Безлимитный доступ i1l Попробовать за 12 руб. 1! | ЕІЕЛІ і | | | —-Ё%\\ _ g /\\l | 111} J | AKIIBK! .",
+      "items": [
+        {
+          "text": "ҰұҰ?!",
+          "confidence": 0.6397
+        },
+        {
+          "text": "!",
+          "confidence": 0.3778
+        },
+        {
+          "text": "Смотрите",
+          "confidence": 0.9266
+        },
+        {
+          "text": "лучшее",
+          "confidence": 0.9211
+        },
+        {
+          "text": "видео",
+          "confidence": 0.9125
+        },
+        {
+          "text": "по",
+          "confidence": 0.925
+        },
+        {
+          "text": "подписке",
+          "confidence": 0.9119
+        },
+        {
+          "text": "|",
+          "confidence": 0.9219
+        },
+        {
+          "text": "Эксклюзивный",
+          "confidence": 0.9139
+        },
+        {
+          "text": "контент",
+          "confidence": 0.9163
+        },
+        {
+          "text": "На",
+          "confidence": 0.93
+        },
+        {
+          "text": "любом",
+          "confidence": 0.9269
+        },
+        {
+          "text": "устройстве",
+          "confidence": 0.915
+        },
+        {
+          "text": "11",
+          "confidence": 0.9295
+        },
+        {
+          "text": "Без",
+          "confidence": 0.9284
+        },
+        {
+          "text": "рекламы",
+          "confidence": 0.9265
+        },
+        {
+          "text": "1",
+          "confidence": 0.9292
+        },
+        {
+          "text": "1",
+          "confidence": 0.7877
+        },
+        {
+          "text": "|",
+          "confidence": 0.9438
+        },
+        {
+          "text": "Безлимитный",
+          "confidence": 0.9193
+        },
+        {
+          "text": "доступ",
+          "confidence": 0.9115
+        },
+        {
+          "text": "i1l",
+          "confidence": 0.4865
+        },
+        {
+          "text": "Попробовать",
+          "confidence": 0.8999
+        },
+        {
+          "text": "за",
+          "confidence": 0.9292
+        },
+        {
+          "text": "12",
+          "confidence": 0.9315
+        },
+        {
+          "text": "руб.",
+          "confidence": 0.9188
+        },
+        {
+          "text": "1!",
+          "confidence": 0.7667
+        },
+        {
+          "text": "|",
+          "confidence": 0.4916
+        },
+        {
+          "text": "ЕІЕЛІ",
+          "confidence": 0.7239
+        },
+        {
+          "text": "і",
+          "confidence": 0.5122
+        },
+        {
+          "text": "|",
+          "confidence": 0.6325
+        },
+        {
+          "text": "|",
+          "confidence": 0.7773
+        },
+        {
+          "text": "|",
+          "confidence": 0.9274
+        },
+        {
+          "text": "—-Ё%\\",
+          "confidence": 0.4608
+        },
+        {
+          "text": "_",
+          "confidence": 0.9324
+        },
+        {
+          "text": "g",
+          "confidence": 0.3162
+        },
+        {
+          "text": "/\\l",
+          "confidence": 0.3965
+        },
+        {
+          "text": "|",
+          "confidence": 0.8884
+        },
+        {
+          "text": "111}",
+          "confidence": 0.7631
+        },
+        {
+          "text": "J",
+          "confidence": 0.1472
+        },
+        {
+          "text": "|",
+          "confidence": 0.1472
+        },
+        {
+          "text": "AKIIBK!",
+          "confidence": 0.0
+        },
+        {
+          "text": ".",
+          "confidence": 0.7568
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000012_22.00.jpg",
+      "timestamp": 22.0,
+      "text": "| “_ L М i ' Ь & . B В ‘ ! 2 | L ! Й ы Г. % 1 | ! ! 1 ! й ° B \" % i і Г ® ]„н}\" | н…і'\\ \" | І i “‘7 П ‘„‘Г \\ , | | %Ч вВ \" Е | ,! A - IDA KZ | | \\‘,,qt‘ „…к‚ Е ) І | | Ш Ш . ” | | рг ш ь “. Т | 1 ‘1 х; h Т ! Ш | \\ ‘ і \\# Н | ‘ 1 І | ы | ‘ “i, І | [ | 1 ч 1 L i‘ 7 1 “ ‘ ‘\\‘ i ! 1 | ! ¢ ) | - 1 ) g .‘ : | , в R B | 1 \" А | І \"*“ ‘1 ‘ қ 5 i `‚ [ | Н | 4 ! | i \\ ' 1 | | | ) 7 Е | ] | у 2 l ! | т i1 | ) ! i ' % - і » І i‘ і | ‘7|| 1 J | | | ‘| _ ' тт 1 - . @ Ш І І юЕа | , , ? ч „4 в 8 1 Е B 2 3 1 - ( | B8 H ‘ 1 г | І i ; i ‘ В \\ ' і г ЕЗН 0 | | ' 11 ‘Д 7 і | | П ‘ ‘ | | | ') @ l | 1 | | | ‘ [‘ il / ‘ l | N І Щ 1 11 т ж 17 | Ё' 111 | І ! 1‘\\ ) 3 | › @ 1 | 1 [l ) | | ! 2 @ т ] % і , | 2 B 1 | ҮШ 1 ] . “ В ) | =l | 11 ] ; Ш @ | ' ` | J \" \" ' ь 4 Е 1 ’ | Т ` q 1 Е \" М ) . Р ?! ; 2 ‘ lém х ¥ : ‘ | | ’I | | “ f ТЕ | | Г. | | \\ ! ‘ | ) ; \\ Ш i ' | | | ‘ — ИІ 11 ( і . 1 Bl ол 11 ! - \"‘ т | | \\ H І \\ Ц ‘ 1ш 1 ь Е х“ \" Е 17 ы ” I‘ ‘ | Н | : Й 1' | ? Ш ; l І | 11111 | - ! м Il Jz‘ Е ‘\\ ‘ :І JH ‘ | р … Е Ч 1 ғ й ! ‘2° 1 1 [ | | 1 ! . І ІМЕ І 1 ) ж Е | J | 1 | І пп 3 ’ ‘ ‘ | \\‘ | : Ч | | \\ 48 - | ! п y І % | g | І 1 ЕЫ ™ /; к | 1 | „” i ,:W ЭЗ.. -’ R - & | i | J | ‘ < ‘ _і@\"\\_‚.%‚ % , — | ‘ | | < - т. ; ; \\Ё ” 3 5 7 ‘I‘ r\\ﬂ | o - т …“\"\"'* А - -- - , | | ) \\\\ «! 4 ж Ғ у ш ‘,*„!…:‚М Ё'Ё\\УГ:Г` ‚И‘›я_ “ Li“ ;.;' / .…)Ёа | Ч",
+      "items": [
+        {
+          "text": "|",
+          "confidence": 0.9369
+        },
+        {
+          "text": "“_",
+          "confidence": 0.4793
+        },
+        {
+          "text": "L",
+          "confidence": 0.2278
+        },
+        {
+          "text": "М",
+          "confidence": 0.0803
+        },
+        {
+          "text": "i",
+          "confidence": 0.5576
+        },
+        {
+          "text": "'",
+          "confidence": 0.3862
+        },
+        {
+          "text": "Ь",
+          "confidence": 0.244
+        },
+        {
+          "text": "&",
+          "confidence": 0.1915
+        },
+        {
+          "text": ".",
+          "confidence": 0.4763
+        },
+        {
+          "text": "B",
+          "confidence": 0.2901
+        },
+        {
+          "text": "В",
+          "confidence": 0.8469
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2111
+        },
+        {
+          "text": "!",
+          "confidence": 0.8002
+        },
+        {
+          "text": "2",
+          "confidence": 0.2967
+        },
+        {
+          "text": "|",
+          "confidence": 0.8572
+        },
+        {
+          "text": "L",
+          "confidence": 0.3636
+        },
+        {
+          "text": "!",
+          "confidence": 0.9306
+        },
+        {
+          "text": "Й",
+          "confidence": 0.4904
+        },
+        {
+          "text": "ы",
+          "confidence": 0.4573
+        },
+        {
+          "text": "Г.",
+          "confidence": 0.2176
+        },
+        {
+          "text": "%",
+          "confidence": 0.7158
+        },
+        {
+          "text": "1",
+          "confidence": 0.9559
+        },
+        {
+          "text": "|",
+          "confidence": 0.6701
+        },
+        {
+          "text": "!",
+          "confidence": 0.5793
+        },
+        {
+          "text": "!",
+          "confidence": 0.4269
+        },
+        {
+          "text": "1",
+          "confidence": 0.7018
+        },
+        {
+          "text": "!",
+          "confidence": 0.8239
+        },
+        {
+          "text": "й",
+          "confidence": 0.4848
+        },
+        {
+          "text": "°",
+          "confidence": 0.5116
+        },
+        {
+          "text": "B",
+          "confidence": 0.8798
+        },
+        {
+          "text": "\"",
+          "confidence": 0.323
+        },
+        {
+          "text": "%",
+          "confidence": 0.6824
+        },
+        {
+          "text": "i",
+          "confidence": 0.629
+        },
+        {
+          "text": "і",
+          "confidence": 0.5418
+        },
+        {
+          "text": "Г",
+          "confidence": 0.6646
+        },
+        {
+          "text": "®",
+          "confidence": 0.8626
+        },
+        {
+          "text": "]„н}\"",
+          "confidence": 0.2986
+        },
+        {
+          "text": "|",
+          "confidence": 0.3946
+        },
+        {
+          "text": "н…і'\\",
+          "confidence": 0.4253
+        },
+        {
+          "text": "\"",
+          "confidence": 0.4725
+        },
+        {
+          "text": "|",
+          "confidence": 0.7959
+        },
+        {
+          "text": "І",
+          "confidence": 0.5994
+        },
+        {
+          "text": "i",
+          "confidence": 0.6788
+        },
+        {
+          "text": "“‘7",
+          "confidence": 0.1697
+        },
+        {
+          "text": "П",
+          "confidence": 0.753
+        },
+        {
+          "text": "‘„‘Г",
+          "confidence": 0.4893
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5766
+        },
+        {
+          "text": ",",
+          "confidence": 0.6979
+        },
+        {
+          "text": "|",
+          "confidence": 0.8025
+        },
+        {
+          "text": "|",
+          "confidence": 0.7226
+        },
+        {
+          "text": "%Ч",
+          "confidence": 0.3207
+        },
+        {
+          "text": "вВ",
+          "confidence": 0.5506
+        },
+        {
+          "text": "\"",
+          "confidence": 0.8878
+        },
+        {
+          "text": "Е",
+          "confidence": 0.7561
+        },
+        {
+          "text": "|",
+          "confidence": 0.746
+        },
+        {
+          "text": ",!",
+          "confidence": 0.4248
+        },
+        {
+          "text": "A",
+          "confidence": 0.376
+        },
+        {
+          "text": "-",
+          "confidence": 0.3015
+        },
+        {
+          "text": "IDA",
+          "confidence": 0.8336
+        },
+        {
+          "text": "KZ",
+          "confidence": 0.9063
+        },
+        {
+          "text": "|",
+          "confidence": 0.808
+        },
+        {
+          "text": "|",
+          "confidence": 0.8411
+        },
+        {
+          "text": "\\‘,,qt‘",
+          "confidence": 0.2772
+        },
+        {
+          "text": "„…к‚",
+          "confidence": 0.4235
+        },
+        {
+          "text": "Е",
+          "confidence": 0.3263
+        },
+        {
+          "text": ")",
+          "confidence": 0.6545
+        },
+        {
+          "text": "І",
+          "confidence": 0.6519
+        },
+        {
+          "text": "|",
+          "confidence": 0.9204
+        },
+        {
+          "text": "|",
+          "confidence": 0.9174
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.6055
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.8565
+        },
+        {
+          "text": ".",
+          "confidence": 0.5141
+        },
+        {
+          "text": "”",
+          "confidence": 0.332
+        },
+        {
+          "text": "|",
+          "confidence": 0.6332
+        },
+        {
+          "text": "|",
+          "confidence": 0.7909
+        },
+        {
+          "text": "рг",
+          "confidence": 0.5422
+        },
+        {
+          "text": "ш",
+          "confidence": 0.9076
+        },
+        {
+          "text": "ь",
+          "confidence": 0.6818
+        },
+        {
+          "text": "“.",
+          "confidence": 0.6726
+        },
+        {
+          "text": "Т",
+          "confidence": 0.5029
+        },
+        {
+          "text": "|",
+          "confidence": 0.6616
+        },
+        {
+          "text": "1",
+          "confidence": 0.6036
+        },
+        {
+          "text": "‘1",
+          "confidence": 0.32
+        },
+        {
+          "text": "х;",
+          "confidence": 0.3529
+        },
+        {
+          "text": "h",
+          "confidence": 0.6365
+        },
+        {
+          "text": "Т",
+          "confidence": 0.9241
+        },
+        {
+          "text": "!",
+          "confidence": 0.8908
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.3609
+        },
+        {
+          "text": "|",
+          "confidence": 0.778
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6219
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2628
+        },
+        {
+          "text": "і",
+          "confidence": 0.7074
+        },
+        {
+          "text": "\\#",
+          "confidence": 0.3989
+        },
+        {
+          "text": "Н",
+          "confidence": 0.1498
+        },
+        {
+          "text": "|",
+          "confidence": 0.9003
+        },
+        {
+          "text": "‘",
+          "confidence": 0.1878
+        },
+        {
+          "text": "1",
+          "confidence": 0.6245
+        },
+        {
+          "text": "І",
+          "confidence": 0.8169
+        },
+        {
+          "text": "|",
+          "confidence": 0.7241
+        },
+        {
+          "text": "ы",
+          "confidence": 0.304
+        },
+        {
+          "text": "|",
+          "confidence": 0.8527
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4191
+        },
+        {
+          "text": "“i,",
+          "confidence": 0.3041
+        },
+        {
+          "text": "І",
+          "confidence": 0.1288
+        },
+        {
+          "text": "|",
+          "confidence": 0.5959
+        },
+        {
+          "text": "[",
+          "confidence": 0.536
+        },
+        {
+          "text": "|",
+          "confidence": 0.6224
+        },
+        {
+          "text": "1",
+          "confidence": 0.9536
+        },
+        {
+          "text": "ч",
+          "confidence": 0.3438
+        },
+        {
+          "text": "1",
+          "confidence": 0.8284
+        },
+        {
+          "text": "L",
+          "confidence": 0.5121
+        },
+        {
+          "text": "i‘",
+          "confidence": 0.4265
+        },
+        {
+          "text": "7",
+          "confidence": 0.7138
+        },
+        {
+          "text": "1",
+          "confidence": 0.6616
+        },
+        {
+          "text": "“",
+          "confidence": 0.4839
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5126
+        },
+        {
+          "text": "‘\\‘",
+          "confidence": 0.4191
+        },
+        {
+          "text": "i",
+          "confidence": 0.3314
+        },
+        {
+          "text": "!",
+          "confidence": 0.7714
+        },
+        {
+          "text": "1",
+          "confidence": 0.5181
+        },
+        {
+          "text": "|",
+          "confidence": 0.9638
+        },
+        {
+          "text": "!",
+          "confidence": 0.9241
+        },
+        {
+          "text": "¢",
+          "confidence": 0.6129
+        },
+        {
+          "text": ")",
+          "confidence": 0.7474
+        },
+        {
+          "text": "|",
+          "confidence": 0.905
+        },
+        {
+          "text": "-",
+          "confidence": 0.2488
+        },
+        {
+          "text": "1",
+          "confidence": 0.8228
+        },
+        {
+          "text": ")",
+          "confidence": 0.8482
+        },
+        {
+          "text": "g",
+          "confidence": 0.7203
+        },
+        {
+          "text": ".‘",
+          "confidence": 0.3899
+        },
+        {
+          "text": ":",
+          "confidence": 0.5856
+        },
+        {
+          "text": "|",
+          "confidence": 0.6352
+        },
+        {
+          "text": ",",
+          "confidence": 0.6717
+        },
+        {
+          "text": "в",
+          "confidence": 0.0791
+        },
+        {
+          "text": "R",
+          "confidence": 0.7529
+        },
+        {
+          "text": "B",
+          "confidence": 0.7339
+        },
+        {
+          "text": "|",
+          "confidence": 0.6889
+        },
+        {
+          "text": "1",
+          "confidence": 0.8579
+        },
+        {
+          "text": "\"",
+          "confidence": 0.9409
+        },
+        {
+          "text": "А",
+          "confidence": 0.0906
+        },
+        {
+          "text": "|",
+          "confidence": 0.8502
+        },
+        {
+          "text": "І",
+          "confidence": 0.7484
+        },
+        {
+          "text": "\"*“",
+          "confidence": 0.5174
+        },
+        {
+          "text": "‘1",
+          "confidence": 0.4192
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5239
+        },
+        {
+          "text": "қ",
+          "confidence": 0.7742
+        },
+        {
+          "text": "5",
+          "confidence": 0.6506
+        },
+        {
+          "text": "i",
+          "confidence": 0.6803
+        },
+        {
+          "text": "`‚",
+          "confidence": 0.3214
+        },
+        {
+          "text": "[",
+          "confidence": 0.8225
+        },
+        {
+          "text": "|",
+          "confidence": 0.6946
+        },
+        {
+          "text": "Н",
+          "confidence": 0.6841
+        },
+        {
+          "text": "|",
+          "confidence": 0.933
+        },
+        {
+          "text": "4",
+          "confidence": 0.9455
+        },
+        {
+          "text": "!",
+          "confidence": 0.6353
+        },
+        {
+          "text": "|",
+          "confidence": 0.6506
+        },
+        {
+          "text": "i",
+          "confidence": 0.8539
+        },
+        {
+          "text": "\\",
+          "confidence": 0.2581
+        },
+        {
+          "text": "'",
+          "confidence": 0.6274
+        },
+        {
+          "text": "1",
+          "confidence": 0.7965
+        },
+        {
+          "text": "|",
+          "confidence": 0.9456
+        },
+        {
+          "text": "|",
+          "confidence": 0.9657
+        },
+        {
+          "text": "|",
+          "confidence": 0.9641
+        },
+        {
+          "text": ")",
+          "confidence": 0.8806
+        },
+        {
+          "text": "7",
+          "confidence": 0.3907
+        },
+        {
+          "text": "Е",
+          "confidence": 0.4373
+        },
+        {
+          "text": "|",
+          "confidence": 0.7996
+        },
+        {
+          "text": "]",
+          "confidence": 0.8304
+        },
+        {
+          "text": "|",
+          "confidence": 0.7391
+        },
+        {
+          "text": "у",
+          "confidence": 0.88
+        },
+        {
+          "text": "2",
+          "confidence": 0.9627
+        },
+        {
+          "text": "l",
+          "confidence": 0.4697
+        },
+        {
+          "text": "!",
+          "confidence": 0.8997
+        },
+        {
+          "text": "|",
+          "confidence": 0.9084
+        },
+        {
+          "text": "т",
+          "confidence": 0.6206
+        },
+        {
+          "text": "i1",
+          "confidence": 0.6153
+        },
+        {
+          "text": "|",
+          "confidence": 0.8666
+        },
+        {
+          "text": ")",
+          "confidence": 0.6798
+        },
+        {
+          "text": "!",
+          "confidence": 0.8726
+        },
+        {
+          "text": "i",
+          "confidence": 0.7311
+        },
+        {
+          "text": "'",
+          "confidence": 0.7428
+        },
+        {
+          "text": "%",
+          "confidence": 0.5565
+        },
+        {
+          "text": "-",
+          "confidence": 0.8607
+        },
+        {
+          "text": "і",
+          "confidence": 0.8604
+        },
+        {
+          "text": "»",
+          "confidence": 0.7605
+        },
+        {
+          "text": "І",
+          "confidence": 0.8421
+        },
+        {
+          "text": "i‘",
+          "confidence": 0.37
+        },
+        {
+          "text": "і",
+          "confidence": 0.6399
+        },
+        {
+          "text": "|",
+          "confidence": 0.9015
+        },
+        {
+          "text": "‘7||",
+          "confidence": 0.3907
+        },
+        {
+          "text": "1",
+          "confidence": 0.3677
+        },
+        {
+          "text": "J",
+          "confidence": 0.5058
+        },
+        {
+          "text": "|",
+          "confidence": 0.6057
+        },
+        {
+          "text": "|",
+          "confidence": 0.7745
+        },
+        {
+          "text": "|",
+          "confidence": 0.5824
+        },
+        {
+          "text": "‘|",
+          "confidence": 0.569
+        },
+        {
+          "text": "_",
+          "confidence": 0.8589
+        },
+        {
+          "text": "'",
+          "confidence": 0.7438
+        },
+        {
+          "text": "тт",
+          "confidence": 0.1387
+        },
+        {
+          "text": "1",
+          "confidence": 0.6268
+        },
+        {
+          "text": "-",
+          "confidence": 0.6151
+        },
+        {
+          "text": ".",
+          "confidence": 0.4195
+        },
+        {
+          "text": "@",
+          "confidence": 0.8256
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.8327
+        },
+        {
+          "text": "І",
+          "confidence": 0.8051
+        },
+        {
+          "text": "І",
+          "confidence": 0.6271
+        },
+        {
+          "text": "юЕа",
+          "confidence": 0.0414
+        },
+        {
+          "text": "|",
+          "confidence": 0.4935
+        },
+        {
+          "text": ",",
+          "confidence": 0.6768
+        },
+        {
+          "text": ",",
+          "confidence": 0.4178
+        },
+        {
+          "text": "?",
+          "confidence": 0.7052
+        },
+        {
+          "text": "ч",
+          "confidence": 0.6708
+        },
+        {
+          "text": "„4",
+          "confidence": 0.7108
+        },
+        {
+          "text": "в",
+          "confidence": 0.3308
+        },
+        {
+          "text": "8",
+          "confidence": 0.1807
+        },
+        {
+          "text": "1",
+          "confidence": 0.4743
+        },
+        {
+          "text": "Е",
+          "confidence": 0.3787
+        },
+        {
+          "text": "B",
+          "confidence": 0.6914
+        },
+        {
+          "text": "2",
+          "confidence": 0.3309
+        },
+        {
+          "text": "3",
+          "confidence": 0.2748
+        },
+        {
+          "text": "1",
+          "confidence": 0.591
+        },
+        {
+          "text": "-",
+          "confidence": 0.7221
+        },
+        {
+          "text": "(",
+          "confidence": 0.4531
+        },
+        {
+          "text": "|",
+          "confidence": 0.9551
+        },
+        {
+          "text": "B8",
+          "confidence": 0.3136
+        },
+        {
+          "text": "H",
+          "confidence": 0.7011
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4623
+        },
+        {
+          "text": "1",
+          "confidence": 0.962
+        },
+        {
+          "text": "г",
+          "confidence": 0.4542
+        },
+        {
+          "text": "|",
+          "confidence": 0.4316
+        },
+        {
+          "text": "І",
+          "confidence": 0.4176
+        },
+        {
+          "text": "i",
+          "confidence": 0.9057
+        },
+        {
+          "text": ";",
+          "confidence": 0.4963
+        },
+        {
+          "text": "i",
+          "confidence": 0.4317
+        },
+        {
+          "text": "‘",
+          "confidence": 0.6186
+        },
+        {
+          "text": "В",
+          "confidence": 0.6653
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5454
+        },
+        {
+          "text": "'",
+          "confidence": 0.7055
+        },
+        {
+          "text": "і",
+          "confidence": 0.6911
+        },
+        {
+          "text": "г",
+          "confidence": 0.5925
+        },
+        {
+          "text": "ЕЗН",
+          "confidence": 0.5531
+        },
+        {
+          "text": "0",
+          "confidence": 0.1316
+        },
+        {
+          "text": "|",
+          "confidence": 0.908
+        },
+        {
+          "text": "|",
+          "confidence": 0.7136
+        },
+        {
+          "text": "'",
+          "confidence": 0.2378
+        },
+        {
+          "text": "11",
+          "confidence": 0.8648
+        },
+        {
+          "text": "‘Д",
+          "confidence": 0.4232
+        },
+        {
+          "text": "7",
+          "confidence": 0.5908
+        },
+        {
+          "text": "і",
+          "confidence": 0.656
+        },
+        {
+          "text": "|",
+          "confidence": 0.7886
+        },
+        {
+          "text": "|",
+          "confidence": 0.7464
+        },
+        {
+          "text": "П",
+          "confidence": 0.4634
+        },
+        {
+          "text": "‘",
+          "confidence": 0.3985
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2147
+        },
+        {
+          "text": "|",
+          "confidence": 0.8139
+        },
+        {
+          "text": "|",
+          "confidence": 0.7641
+        },
+        {
+          "text": "|",
+          "confidence": 0.919
+        },
+        {
+          "text": "')",
+          "confidence": 0.4447
+        },
+        {
+          "text": "@",
+          "confidence": 0.8584
+        },
+        {
+          "text": "l",
+          "confidence": 0.4652
+        },
+        {
+          "text": "|",
+          "confidence": 0.9527
+        },
+        {
+          "text": "1",
+          "confidence": 0.711
+        },
+        {
+          "text": "|",
+          "confidence": 0.9615
+        },
+        {
+          "text": "|",
+          "confidence": 0.8563
+        },
+        {
+          "text": "|",
+          "confidence": 0.9053
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5534
+        },
+        {
+          "text": "[‘",
+          "confidence": 0.6004
+        },
+        {
+          "text": "il",
+          "confidence": 0.0282
+        },
+        {
+          "text": "/",
+          "confidence": 0.6923
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4076
+        },
+        {
+          "text": "l",
+          "confidence": 0.6392
+        },
+        {
+          "text": "|",
+          "confidence": 0.8281
+        },
+        {
+          "text": "N",
+          "confidence": 0.6448
+        },
+        {
+          "text": "І",
+          "confidence": 0.8686
+        },
+        {
+          "text": "Щ",
+          "confidence": 0.5673
+        },
+        {
+          "text": "1",
+          "confidence": 0.7863
+        },
+        {
+          "text": "11",
+          "confidence": 0.3997
+        },
+        {
+          "text": "т",
+          "confidence": 0.8507
+        },
+        {
+          "text": "ж",
+          "confidence": 0.5489
+        },
+        {
+          "text": "17",
+          "confidence": 0.8757
+        },
+        {
+          "text": "|",
+          "confidence": 0.9246
+        },
+        {
+          "text": "Ё'",
+          "confidence": 0.4474
+        },
+        {
+          "text": "111",
+          "confidence": 0.7812
+        },
+        {
+          "text": "|",
+          "confidence": 0.5916
+        },
+        {
+          "text": "І",
+          "confidence": 0.9092
+        },
+        {
+          "text": "!",
+          "confidence": 0.9257
+        },
+        {
+          "text": "1‘\\",
+          "confidence": 0.5172
+        },
+        {
+          "text": ")",
+          "confidence": 0.4947
+        },
+        {
+          "text": "3",
+          "confidence": 0.7484
+        },
+        {
+          "text": "|",
+          "confidence": 0.7839
+        },
+        {
+          "text": "›",
+          "confidence": 0.2915
+        },
+        {
+          "text": "@",
+          "confidence": 0.6343
+        },
+        {
+          "text": "1",
+          "confidence": 0.8875
+        },
+        {
+          "text": "|",
+          "confidence": 0.9097
+        },
+        {
+          "text": "1",
+          "confidence": 0.91
+        },
+        {
+          "text": "[l",
+          "confidence": 0.3056
+        },
+        {
+          "text": ")",
+          "confidence": 0.9231
+        },
+        {
+          "text": "|",
+          "confidence": 0.722
+        },
+        {
+          "text": "|",
+          "confidence": 0.9378
+        },
+        {
+          "text": "!",
+          "confidence": 0.7874
+        },
+        {
+          "text": "2",
+          "confidence": 0.4331
+        },
+        {
+          "text": "@",
+          "confidence": 0.7035
+        },
+        {
+          "text": "т",
+          "confidence": 0.7972
+        },
+        {
+          "text": "]",
+          "confidence": 0.7112
+        },
+        {
+          "text": "%",
+          "confidence": 0.8494
+        },
+        {
+          "text": "і",
+          "confidence": 0.3103
+        },
+        {
+          "text": ",",
+          "confidence": 0.5374
+        },
+        {
+          "text": "|",
+          "confidence": 0.8552
+        },
+        {
+          "text": "2",
+          "confidence": 0.1614
+        },
+        {
+          "text": "B",
+          "confidence": 0.6721
+        },
+        {
+          "text": "1",
+          "confidence": 0.5849
+        },
+        {
+          "text": "|",
+          "confidence": 0.7046
+        },
+        {
+          "text": "ҮШ",
+          "confidence": 0.1734
+        },
+        {
+          "text": "1",
+          "confidence": 0.9068
+        },
+        {
+          "text": "]",
+          "confidence": 0.8886
+        },
+        {
+          "text": ".",
+          "confidence": 0.2603
+        },
+        {
+          "text": "“",
+          "confidence": 0.4952
+        },
+        {
+          "text": "В",
+          "confidence": 0.5081
+        },
+        {
+          "text": ")",
+          "confidence": 0.8474
+        },
+        {
+          "text": "|",
+          "confidence": 0.8722
+        },
+        {
+          "text": "=l",
+          "confidence": 0.5135
+        },
+        {
+          "text": "|",
+          "confidence": 0.784
+        },
+        {
+          "text": "11",
+          "confidence": 0.6549
+        },
+        {
+          "text": "]",
+          "confidence": 0.8735
+        },
+        {
+          "text": ";",
+          "confidence": 0.7056
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.5874
+        },
+        {
+          "text": "@",
+          "confidence": 0.5521
+        },
+        {
+          "text": "|",
+          "confidence": 0.9542
+        },
+        {
+          "text": "'",
+          "confidence": 0.7947
+        },
+        {
+          "text": "`",
+          "confidence": 0.8748
+        },
+        {
+          "text": "|",
+          "confidence": 0.8182
+        },
+        {
+          "text": "J",
+          "confidence": 0.5588
+        },
+        {
+          "text": "\"",
+          "confidence": 0.4298
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6702
+        },
+        {
+          "text": "'",
+          "confidence": 0.9133
+        },
+        {
+          "text": "ь",
+          "confidence": 0.7233
+        },
+        {
+          "text": "4",
+          "confidence": 0.4785
+        },
+        {
+          "text": "Е",
+          "confidence": 0.7318
+        },
+        {
+          "text": "1",
+          "confidence": 0.764
+        },
+        {
+          "text": "’",
+          "confidence": 0.4887
+        },
+        {
+          "text": "|",
+          "confidence": 0.787
+        },
+        {
+          "text": "Т",
+          "confidence": 0.529
+        },
+        {
+          "text": "`",
+          "confidence": 0.8405
+        },
+        {
+          "text": "q",
+          "confidence": 0.5187
+        },
+        {
+          "text": "1",
+          "confidence": 0.8481
+        },
+        {
+          "text": "Е",
+          "confidence": 0.5133
+        },
+        {
+          "text": "\"",
+          "confidence": 0.8579
+        },
+        {
+          "text": "М",
+          "confidence": 0.5238
+        },
+        {
+          "text": ")",
+          "confidence": 0.7625
+        },
+        {
+          "text": ".",
+          "confidence": 0.7954
+        },
+        {
+          "text": "Р",
+          "confidence": 0.6418
+        },
+        {
+          "text": "?!",
+          "confidence": 0.4621
+        },
+        {
+          "text": ";",
+          "confidence": 0.5043
+        },
+        {
+          "text": "2",
+          "confidence": 0.7104
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4273
+        },
+        {
+          "text": "lém",
+          "confidence": 0.5187
+        },
+        {
+          "text": "х",
+          "confidence": 0.5555
+        },
+        {
+          "text": "¥",
+          "confidence": 0.7582
+        },
+        {
+          "text": ":",
+          "confidence": 0.5186
+        },
+        {
+          "text": "‘",
+          "confidence": 0.51
+        },
+        {
+          "text": "|",
+          "confidence": 0.9115
+        },
+        {
+          "text": "|",
+          "confidence": 0.7464
+        },
+        {
+          "text": "’I",
+          "confidence": 0.5496
+        },
+        {
+          "text": "|",
+          "confidence": 0.93
+        },
+        {
+          "text": "|",
+          "confidence": 0.4739
+        },
+        {
+          "text": "“",
+          "confidence": 0.4191
+        },
+        {
+          "text": "f",
+          "confidence": 0.3825
+        },
+        {
+          "text": "ТЕ",
+          "confidence": 0.4485
+        },
+        {
+          "text": "|",
+          "confidence": 0.9411
+        },
+        {
+          "text": "|",
+          "confidence": 0.7279
+        },
+        {
+          "text": "Г.",
+          "confidence": 0.6603
+        },
+        {
+          "text": "|",
+          "confidence": 0.9043
+        },
+        {
+          "text": "|",
+          "confidence": 0.6805
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6559
+        },
+        {
+          "text": "!",
+          "confidence": 0.6931
+        },
+        {
+          "text": "‘",
+          "confidence": 0.7062
+        },
+        {
+          "text": "|",
+          "confidence": 0.4651
+        },
+        {
+          "text": ")",
+          "confidence": 0.5222
+        },
+        {
+          "text": ";",
+          "confidence": 0.7288
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5341
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.6185
+        },
+        {
+          "text": "i",
+          "confidence": 0.1958
+        },
+        {
+          "text": "'",
+          "confidence": 0.8764
+        },
+        {
+          "text": "|",
+          "confidence": 0.6056
+        },
+        {
+          "text": "|",
+          "confidence": 0.4909
+        },
+        {
+          "text": "|",
+          "confidence": 0.8209
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5179
+        },
+        {
+          "text": "—",
+          "confidence": 0.5553
+        },
+        {
+          "text": "ИІ",
+          "confidence": 0.4744
+        },
+        {
+          "text": "11",
+          "confidence": 0.9558
+        },
+        {
+          "text": "(",
+          "confidence": 0.5567
+        },
+        {
+          "text": "і",
+          "confidence": 0.4318
+        },
+        {
+          "text": ".",
+          "confidence": 0.4228
+        },
+        {
+          "text": "1",
+          "confidence": 0.3663
+        },
+        {
+          "text": "Bl",
+          "confidence": 0.2679
+        },
+        {
+          "text": "ол",
+          "confidence": 0.5672
+        },
+        {
+          "text": "11",
+          "confidence": 0.9376
+        },
+        {
+          "text": "!",
+          "confidence": 0.6598
+        },
+        {
+          "text": "-",
+          "confidence": 0.6989
+        },
+        {
+          "text": "\"‘",
+          "confidence": 0.4203
+        },
+        {
+          "text": "т",
+          "confidence": 0.4521
+        },
+        {
+          "text": "|",
+          "confidence": 0.6247
+        },
+        {
+          "text": "|",
+          "confidence": 0.9137
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5978
+        },
+        {
+          "text": "H",
+          "confidence": 0.6777
+        },
+        {
+          "text": "І",
+          "confidence": 0.9396
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5636
+        },
+        {
+          "text": "Ц",
+          "confidence": 0.4467
+        },
+        {
+          "text": "‘",
+          "confidence": 0.411
+        },
+        {
+          "text": "1ш",
+          "confidence": 0.4927
+        },
+        {
+          "text": "1",
+          "confidence": 0.9697
+        },
+        {
+          "text": "ь",
+          "confidence": 0.8369
+        },
+        {
+          "text": "Е",
+          "confidence": 0.8704
+        },
+        {
+          "text": "х“",
+          "confidence": 0.5466
+        },
+        {
+          "text": "\"",
+          "confidence": 0.6704
+        },
+        {
+          "text": "Е",
+          "confidence": 0.9014
+        },
+        {
+          "text": "17",
+          "confidence": 0.5574
+        },
+        {
+          "text": "ы",
+          "confidence": 0.5473
+        },
+        {
+          "text": "”",
+          "confidence": 0.9146
+        },
+        {
+          "text": "I‘",
+          "confidence": 0.5073
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5242
+        },
+        {
+          "text": "|",
+          "confidence": 0.8133
+        },
+        {
+          "text": "Н",
+          "confidence": 0.5267
+        },
+        {
+          "text": "|",
+          "confidence": 0.7982
+        },
+        {
+          "text": ":",
+          "confidence": 0.4152
+        },
+        {
+          "text": "Й",
+          "confidence": 0.5946
+        },
+        {
+          "text": "1'",
+          "confidence": 0.466
+        },
+        {
+          "text": "|",
+          "confidence": 0.9641
+        },
+        {
+          "text": "?",
+          "confidence": 0.8315
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.7079
+        },
+        {
+          "text": ";",
+          "confidence": 0.4563
+        },
+        {
+          "text": "l",
+          "confidence": 0.6995
+        },
+        {
+          "text": "І",
+          "confidence": 0.4672
+        },
+        {
+          "text": "|",
+          "confidence": 0.9368
+        },
+        {
+          "text": "11111",
+          "confidence": 0.8434
+        },
+        {
+          "text": "|",
+          "confidence": 0.829
+        },
+        {
+          "text": "-",
+          "confidence": 0.7909
+        },
+        {
+          "text": "!",
+          "confidence": 0.8868
+        },
+        {
+          "text": "м",
+          "confidence": 0.356
+        },
+        {
+          "text": "Il",
+          "confidence": 0.7144
+        },
+        {
+          "text": "Jz‘",
+          "confidence": 0.4953
+        },
+        {
+          "text": "Е",
+          "confidence": 0.9115
+        },
+        {
+          "text": "‘\\",
+          "confidence": 0.4425
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5408
+        },
+        {
+          "text": ":І",
+          "confidence": 0.9116
+        },
+        {
+          "text": "JH",
+          "confidence": 0.4494
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5008
+        },
+        {
+          "text": "|",
+          "confidence": 0.6379
+        },
+        {
+          "text": "р",
+          "confidence": 0.2124
+        },
+        {
+          "text": "…",
+          "confidence": 0.6761
+        },
+        {
+          "text": "Е",
+          "confidence": 0.9179
+        },
+        {
+          "text": "Ч",
+          "confidence": 0.6012
+        },
+        {
+          "text": "1",
+          "confidence": 0.4455
+        },
+        {
+          "text": "ғ",
+          "confidence": 0.8708
+        },
+        {
+          "text": "й",
+          "confidence": 0.5985
+        },
+        {
+          "text": "!",
+          "confidence": 0.5157
+        },
+        {
+          "text": "‘2°",
+          "confidence": 0.6445
+        },
+        {
+          "text": "1",
+          "confidence": 0.7945
+        },
+        {
+          "text": "1",
+          "confidence": 0.7441
+        },
+        {
+          "text": "[",
+          "confidence": 0.9044
+        },
+        {
+          "text": "|",
+          "confidence": 0.8893
+        },
+        {
+          "text": "|",
+          "confidence": 0.5903
+        },
+        {
+          "text": "1",
+          "confidence": 0.73
+        },
+        {
+          "text": "!",
+          "confidence": 0.8811
+        },
+        {
+          "text": ".",
+          "confidence": 0.4558
+        },
+        {
+          "text": "І",
+          "confidence": 0.4362
+        },
+        {
+          "text": "ІМЕ",
+          "confidence": 0.8715
+        },
+        {
+          "text": "І",
+          "confidence": 0.2123
+        },
+        {
+          "text": "1",
+          "confidence": 0.8855
+        },
+        {
+          "text": ")",
+          "confidence": 0.8701
+        },
+        {
+          "text": "ж",
+          "confidence": 0.4295
+        },
+        {
+          "text": "Е",
+          "confidence": 0.8221
+        },
+        {
+          "text": "|",
+          "confidence": 0.6584
+        },
+        {
+          "text": "J",
+          "confidence": 0.4154
+        },
+        {
+          "text": "|",
+          "confidence": 0.9143
+        },
+        {
+          "text": "1",
+          "confidence": 0.6828
+        },
+        {
+          "text": "|",
+          "confidence": 0.8416
+        },
+        {
+          "text": "І",
+          "confidence": 0.5078
+        },
+        {
+          "text": "пп",
+          "confidence": 0.7367
+        },
+        {
+          "text": "3",
+          "confidence": 0.8124
+        },
+        {
+          "text": "’",
+          "confidence": 0.5983
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5402
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5522
+        },
+        {
+          "text": "|",
+          "confidence": 0.9478
+        },
+        {
+          "text": "\\‘",
+          "confidence": 0.4679
+        },
+        {
+          "text": "|",
+          "confidence": 0.5166
+        },
+        {
+          "text": ":",
+          "confidence": 0.8863
+        },
+        {
+          "text": "Ч",
+          "confidence": 0.5364
+        },
+        {
+          "text": "|",
+          "confidence": 0.4706
+        },
+        {
+          "text": "|",
+          "confidence": 0.5815
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6039
+        },
+        {
+          "text": "48",
+          "confidence": 0.2108
+        },
+        {
+          "text": "-",
+          "confidence": 0.6356
+        },
+        {
+          "text": "|",
+          "confidence": 0.8529
+        },
+        {
+          "text": "!",
+          "confidence": 0.9259
+        },
+        {
+          "text": "п",
+          "confidence": 0.4436
+        },
+        {
+          "text": "y",
+          "confidence": 0.8513
+        },
+        {
+          "text": "І",
+          "confidence": 0.4822
+        },
+        {
+          "text": "%",
+          "confidence": 0.9637
+        },
+        {
+          "text": "|",
+          "confidence": 0.7107
+        },
+        {
+          "text": "g",
+          "confidence": 0.4671
+        },
+        {
+          "text": "|",
+          "confidence": 0.8918
+        },
+        {
+          "text": "І",
+          "confidence": 0.4188
+        },
+        {
+          "text": "1",
+          "confidence": 0.8502
+        },
+        {
+          "text": "ЕЫ",
+          "confidence": 0.2649
+        },
+        {
+          "text": "™",
+          "confidence": 0.6064
+        },
+        {
+          "text": "/;",
+          "confidence": 0.5694
+        },
+        {
+          "text": "к",
+          "confidence": 0.7522
+        },
+        {
+          "text": "|",
+          "confidence": 0.4763
+        },
+        {
+          "text": "1",
+          "confidence": 0.7465
+        },
+        {
+          "text": "|",
+          "confidence": 0.4639
+        },
+        {
+          "text": "„”",
+          "confidence": 0.5234
+        },
+        {
+          "text": "i",
+          "confidence": 0.406
+        },
+        {
+          "text": ",:W",
+          "confidence": 0.4184
+        },
+        {
+          "text": "ЭЗ..",
+          "confidence": 0.5711
+        },
+        {
+          "text": "-’",
+          "confidence": 0.6632
+        },
+        {
+          "text": "R",
+          "confidence": 0.0
+        },
+        {
+          "text": "-",
+          "confidence": 0.5424
+        },
+        {
+          "text": "&",
+          "confidence": 0.8872
+        },
+        {
+          "text": "|",
+          "confidence": 0.5976
+        },
+        {
+          "text": "i",
+          "confidence": 0.7004
+        },
+        {
+          "text": "|",
+          "confidence": 0.8184
+        },
+        {
+          "text": "J",
+          "confidence": 0.5918
+        },
+        {
+          "text": "|",
+          "confidence": 0.586
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5274
+        },
+        {
+          "text": "<",
+          "confidence": 0.3994
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4753
+        },
+        {
+          "text": "_і@\"\\_‚.%‚",
+          "confidence": 0.4185
+        },
+        {
+          "text": "%",
+          "confidence": 0.5881
+        },
+        {
+          "text": ",",
+          "confidence": 0.7165
+        },
+        {
+          "text": "—",
+          "confidence": 0.7889
+        },
+        {
+          "text": "|",
+          "confidence": 0.9242
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4681
+        },
+        {
+          "text": "|",
+          "confidence": 0.8322
+        },
+        {
+          "text": "|",
+          "confidence": 0.9157
+        },
+        {
+          "text": "<",
+          "confidence": 0.5085
+        },
+        {
+          "text": "-",
+          "confidence": 0.6788
+        },
+        {
+          "text": "т.",
+          "confidence": 0.7496
+        },
+        {
+          "text": ";",
+          "confidence": 0.3466
+        },
+        {
+          "text": ";",
+          "confidence": 0.5969
+        },
+        {
+          "text": "\\Ё",
+          "confidence": 0.4909
+        },
+        {
+          "text": "”",
+          "confidence": 0.2694
+        },
+        {
+          "text": "3",
+          "confidence": 0.8179
+        },
+        {
+          "text": "5",
+          "confidence": 0.5445
+        },
+        {
+          "text": "7",
+          "confidence": 0.2227
+        },
+        {
+          "text": "‘I‘",
+          "confidence": 0.4714
+        },
+        {
+          "text": "r\\ﬂ",
+          "confidence": 0.423
+        },
+        {
+          "text": "|",
+          "confidence": 0.9208
+        },
+        {
+          "text": "o",
+          "confidence": 0.3767
+        },
+        {
+          "text": "-",
+          "confidence": 0.7765
+        },
+        {
+          "text": "т",
+          "confidence": 0.4076
+        },
+        {
+          "text": "…“\"\"'*",
+          "confidence": 0.4961
+        },
+        {
+          "text": "А",
+          "confidence": 0.2936
+        },
+        {
+          "text": "-",
+          "confidence": 0.2218
+        },
+        {
+          "text": "--",
+          "confidence": 0.1667
+        },
+        {
+          "text": "-",
+          "confidence": 0.73
+        },
+        {
+          "text": ",",
+          "confidence": 0.8602
+        },
+        {
+          "text": "|",
+          "confidence": 0.734
+        },
+        {
+          "text": "|",
+          "confidence": 0.7752
+        },
+        {
+          "text": ")",
+          "confidence": 0.8615
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.7619
+        },
+        {
+          "text": "«!",
+          "confidence": 0.544
+        },
+        {
+          "text": "4",
+          "confidence": 0.7766
+        },
+        {
+          "text": "ж",
+          "confidence": 0.1964
+        },
+        {
+          "text": "Ғ",
+          "confidence": 0.6174
+        },
+        {
+          "text": "у",
+          "confidence": 0.2848
+        },
+        {
+          "text": "ш",
+          "confidence": 0.4424
+        },
+        {
+          "text": "‘,*„!…:‚М",
+          "confidence": 0.4734
+        },
+        {
+          "text": "Ё'Ё\\УГ:Г`",
+          "confidence": 0.3908
+        },
+        {
+          "text": "‚И‘›я_",
+          "confidence": 0.386
+        },
+        {
+          "text": "“",
+          "confidence": 0.8403
+        },
+        {
+          "text": "Li“",
+          "confidence": 0.5392
+        },
+        {
+          "text": ";.;'",
+          "confidence": 0.5136
+        },
+        {
+          "text": "/",
+          "confidence": 0.6489
+        },
+        {
+          "text": ".…)Ёа",
+          "confidence": 0.364
+        },
+        {
+          "text": "|",
+          "confidence": 0.9278
+        },
+        {
+          "text": "Ч",
+          "confidence": 0.6756
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000013_24.00.jpg",
+      "timestamp": 24.0,
+      "text": "ЮРИИ ЛИ STOP_PIRAMIDA KZ * РАҮЗЕІ.ЕСТІФ | | Номер карты | VISA Покупка B videohd.online oool (ө) Отправить квитанцию на Е-тай Е-тай | | “3 : | |",
+      "items": [
+        {
+          "text": "ЮРИИ",
+          "confidence": 0.8743
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.93
+        },
+        {
+          "text": "STOP_PIRAMIDA",
+          "confidence": 0.4536
+        },
+        {
+          "text": "KZ",
+          "confidence": 0.4536
+        },
+        {
+          "text": "*",
+          "confidence": 0.5799
+        },
+        {
+          "text": "РАҮЗЕІ.ЕСТІФ",
+          "confidence": 0.6441
+        },
+        {
+          "text": "|",
+          "confidence": 0.501
+        },
+        {
+          "text": "|",
+          "confidence": 0.4538
+        },
+        {
+          "text": "Номер",
+          "confidence": 0.9188
+        },
+        {
+          "text": "карты",
+          "confidence": 0.9295
+        },
+        {
+          "text": "|",
+          "confidence": 0.7311
+        },
+        {
+          "text": "VISA",
+          "confidence": 0.9127
+        },
+        {
+          "text": "Покупка",
+          "confidence": 0.8835
+        },
+        {
+          "text": "B",
+          "confidence": 0.9265
+        },
+        {
+          "text": "videohd.online",
+          "confidence": 0.9201
+        },
+        {
+          "text": "oool",
+          "confidence": 0.7522
+        },
+        {
+          "text": "(ө)",
+          "confidence": 0.9111
+        },
+        {
+          "text": "Отправить",
+          "confidence": 0.9201
+        },
+        {
+          "text": "квитанцию",
+          "confidence": 0.9158
+        },
+        {
+          "text": "на",
+          "confidence": 0.9327
+        },
+        {
+          "text": "Е-тай",
+          "confidence": 0.6322
+        },
+        {
+          "text": "Е-тай",
+          "confidence": 0.7249
+        },
+        {
+          "text": "|",
+          "confidence": 0.9154
+        },
+        {
+          "text": "|",
+          "confidence": 0.9101
+        },
+        {
+          "text": "“3",
+          "confidence": 0.4379
+        },
+        {
+          "text": ":",
+          "confidence": 0.7779
+        },
+        {
+          "text": "|",
+          "confidence": 0.6855
+        },
+        {
+          "text": "|",
+          "confidence": 0.7202
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000014_26.00.jpg",
+      "timestamp": 26.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000013_24.00.jpg"
+    },
+    {
+      "frame": "frame_000015_28.00.jpg",
+      "timestamp": 28.0,
+      "text": "“. ЕТ!!! !!!. PIRAMIDA т І",
+      "items": [
+        {
+          "text": "“.",
+          "confidence": 0.7335
+        },
+        {
+          "text": "ЕТ!!!",
+          "confidence": 0.399
+        },
+        {
+          "text": "!!!.",
+          "confidence": 0.0
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.9075
+        },
+        {
+          "text": "т",
+          "confidence": 0.7983
+        },
+        {
+          "text": "І",
+          "confidence": 0.4763
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000016_30.00.jpg",
+      "timestamp": 30.0,
+      "text": "ЮРИЙ ЛИ STOP_PIRAMIDA.KZ ) І I пА | Ш ‘L 1 e\".““r L‘ ' ];1 WIXL‘J \\W' , К ‘ Ёа_‚\\ ; ; | ( \\Ц' | | | / [ ч ' ' Ь | і \\ ’ І ‘\\ Е | | І | ‘ﬁ‘ % ! т й к | П 21 Т | | i ; 4 - 4 J;- 1 ‘ ¢ N | | | \\ ‘ ; , | ) } \\‘ ! . v ‘i‘ | | ' ч : “ \\ ) | \\ \" 'i\\ | І Р | Ж ‘ E ‘W ; | І 3 › 1 ‘ | | e % ‚ 4 : 1 | | | | | ! э ‘ % “1 : | | ) ! | р 1 w | | | ь i | к 1! ! \\ ! , | | оо -, 4 | . %Ч i | ‘ і і 1 [ J м ) ‘ ‘ Г | | ‘ ‘J \\ i 111 111111 П “--- I ‘\\ \\ ) : . | | ” * | І ‚ ‘ ‹ в і | | Ы | | в ІТІ ' | 1 Терация , ы | | і i й | ) - | | ' | 1 4 | | ‘ | | ' | “ | | | Т Г | : | Г | ххх _ ч В T кеке кенденене каас e = \"’;Qw ; \"' ’-’— 13 | ] ы \\ ‘”\\\"-‘ e : да “ ш 4 екеф ` ‘- Ж. 7 oy e h\"..“ , e .Ч“т х e R BT IS0 G сеск А e (PR ва А Ll MR аа а T 3 В, | | ool а х“”:%ы?т R З ~ І | By . % Ұ Ty * | A St шае ЗЬ оао а A <5. і 1 1 Т | \\_r “”. :1 Ёщ дг | “. “Ү | | ив “ hL ШШе - \\ ъ Е = 5 =",
+      "items": [
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.8533
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.9293
+        },
+        {
+          "text": "STOP_PIRAMIDA.KZ",
+          "confidence": 0.8133
+        },
+        {
+          "text": ")",
+          "confidence": 0.8878
+        },
+        {
+          "text": "І",
+          "confidence": 0.8476
+        },
+        {
+          "text": "I",
+          "confidence": 0.6378
+        },
+        {
+          "text": "пА",
+          "confidence": 0.2728
+        },
+        {
+          "text": "|",
+          "confidence": 0.6934
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.6633
+        },
+        {
+          "text": "‘L",
+          "confidence": 0.2436
+        },
+        {
+          "text": "1",
+          "confidence": 0.8098
+        },
+        {
+          "text": "e\".““r",
+          "confidence": 0.3337
+        },
+        {
+          "text": "L‘",
+          "confidence": 0.325
+        },
+        {
+          "text": "'",
+          "confidence": 0.597
+        },
+        {
+          "text": "];1",
+          "confidence": 0.3692
+        },
+        {
+          "text": "WIXL‘J",
+          "confidence": 0.3675
+        },
+        {
+          "text": "\\W'",
+          "confidence": 0.3313
+        },
+        {
+          "text": ",",
+          "confidence": 0.6974
+        },
+        {
+          "text": "К",
+          "confidence": 0.8064
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4371
+        },
+        {
+          "text": "Ёа_‚\\",
+          "confidence": 0.3746
+        },
+        {
+          "text": ";",
+          "confidence": 0.9653
+        },
+        {
+          "text": ";",
+          "confidence": 0.4683
+        },
+        {
+          "text": "|",
+          "confidence": 0.7995
+        },
+        {
+          "text": "(",
+          "confidence": 0.6623
+        },
+        {
+          "text": "\\Ц'",
+          "confidence": 0.2024
+        },
+        {
+          "text": "|",
+          "confidence": 0.9094
+        },
+        {
+          "text": "|",
+          "confidence": 0.7902
+        },
+        {
+          "text": "|",
+          "confidence": 0.8703
+        },
+        {
+          "text": "/",
+          "confidence": 0.2415
+        },
+        {
+          "text": "[",
+          "confidence": 0.9218
+        },
+        {
+          "text": "ч",
+          "confidence": 0.3904
+        },
+        {
+          "text": "'",
+          "confidence": 0.3424
+        },
+        {
+          "text": "'",
+          "confidence": 0.7085
+        },
+        {
+          "text": "Ь",
+          "confidence": 0.8033
+        },
+        {
+          "text": "|",
+          "confidence": 0.4789
+        },
+        {
+          "text": "і",
+          "confidence": 0.931
+        },
+        {
+          "text": "\\",
+          "confidence": 0.4966
+        },
+        {
+          "text": "’",
+          "confidence": 0.6074
+        },
+        {
+          "text": "І",
+          "confidence": 0.8442
+        },
+        {
+          "text": "‘\\",
+          "confidence": 0.4809
+        },
+        {
+          "text": "Е",
+          "confidence": 0.9296
+        },
+        {
+          "text": "|",
+          "confidence": 0.834
+        },
+        {
+          "text": "|",
+          "confidence": 0.9128
+        },
+        {
+          "text": "І",
+          "confidence": 0.7775
+        },
+        {
+          "text": "|",
+          "confidence": 0.8735
+        },
+        {
+          "text": "‘ﬁ‘",
+          "confidence": 0.4527
+        },
+        {
+          "text": "%",
+          "confidence": 0.9094
+        },
+        {
+          "text": "!",
+          "confidence": 0.3188
+        },
+        {
+          "text": "т",
+          "confidence": 0.2179
+        },
+        {
+          "text": "й",
+          "confidence": 0.7706
+        },
+        {
+          "text": "к",
+          "confidence": 0.7549
+        },
+        {
+          "text": "|",
+          "confidence": 0.7944
+        },
+        {
+          "text": "П",
+          "confidence": 0.7442
+        },
+        {
+          "text": "21",
+          "confidence": 0.5063
+        },
+        {
+          "text": "Т",
+          "confidence": 0.5597
+        },
+        {
+          "text": "|",
+          "confidence": 0.82
+        },
+        {
+          "text": "|",
+          "confidence": 0.8249
+        },
+        {
+          "text": "i",
+          "confidence": 0.5014
+        },
+        {
+          "text": ";",
+          "confidence": 0.9153
+        },
+        {
+          "text": "4",
+          "confidence": 0.7613
+        },
+        {
+          "text": "-",
+          "confidence": 0.627
+        },
+        {
+          "text": "4",
+          "confidence": 0.9284
+        },
+        {
+          "text": "J;-",
+          "confidence": 0.506
+        },
+        {
+          "text": "1",
+          "confidence": 0.9595
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4874
+        },
+        {
+          "text": "¢",
+          "confidence": 0.4154
+        },
+        {
+          "text": "N",
+          "confidence": 0.4322
+        },
+        {
+          "text": "|",
+          "confidence": 0.962
+        },
+        {
+          "text": "|",
+          "confidence": 0.5442
+        },
+        {
+          "text": "|",
+          "confidence": 0.6575
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5367
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4029
+        },
+        {
+          "text": ";",
+          "confidence": 0.8248
+        },
+        {
+          "text": ",",
+          "confidence": 0.726
+        },
+        {
+          "text": "|",
+          "confidence": 0.6376
+        },
+        {
+          "text": ")",
+          "confidence": 0.5419
+        },
+        {
+          "text": "}",
+          "confidence": 0.3769
+        },
+        {
+          "text": "\\‘",
+          "confidence": 0.4255
+        },
+        {
+          "text": "!",
+          "confidence": 0.773
+        },
+        {
+          "text": ".",
+          "confidence": 0.394
+        },
+        {
+          "text": "v",
+          "confidence": 0.4295
+        },
+        {
+          "text": "‘i‘",
+          "confidence": 0.2729
+        },
+        {
+          "text": "|",
+          "confidence": 0.4588
+        },
+        {
+          "text": "|",
+          "confidence": 0.602
+        },
+        {
+          "text": "'",
+          "confidence": 0.7765
+        },
+        {
+          "text": "ч",
+          "confidence": 0.4692
+        },
+        {
+          "text": ":",
+          "confidence": 0.8198
+        },
+        {
+          "text": "“",
+          "confidence": 0.7368
+        },
+        {
+          "text": "\\",
+          "confidence": 0.4539
+        },
+        {
+          "text": ")",
+          "confidence": 0.944
+        },
+        {
+          "text": "|",
+          "confidence": 0.5257
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5772
+        },
+        {
+          "text": "\"",
+          "confidence": 0.3451
+        },
+        {
+          "text": "'i\\",
+          "confidence": 0.412
+        },
+        {
+          "text": "|",
+          "confidence": 0.9666
+        },
+        {
+          "text": "І",
+          "confidence": 0.8203
+        },
+        {
+          "text": "Р",
+          "confidence": 0.2635
+        },
+        {
+          "text": "|",
+          "confidence": 0.5712
+        },
+        {
+          "text": "Ж",
+          "confidence": 0.4902
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4729
+        },
+        {
+          "text": "E",
+          "confidence": 0.0
+        },
+        {
+          "text": "‘W",
+          "confidence": 0.5225
+        },
+        {
+          "text": ";",
+          "confidence": 0.3533
+        },
+        {
+          "text": "|",
+          "confidence": 0.7778
+        },
+        {
+          "text": "І",
+          "confidence": 0.7211
+        },
+        {
+          "text": "3",
+          "confidence": 0.4229
+        },
+        {
+          "text": "›",
+          "confidence": 0.3942
+        },
+        {
+          "text": "1",
+          "confidence": 0.9076
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4851
+        },
+        {
+          "text": "|",
+          "confidence": 0.4667
+        },
+        {
+          "text": "|",
+          "confidence": 0.8667
+        },
+        {
+          "text": "e",
+          "confidence": 0.3847
+        },
+        {
+          "text": "%",
+          "confidence": 0.808
+        },
+        {
+          "text": "‚",
+          "confidence": 0.6259
+        },
+        {
+          "text": "4",
+          "confidence": 0.9207
+        },
+        {
+          "text": ":",
+          "confidence": 0.6682
+        },
+        {
+          "text": "1",
+          "confidence": 0.8036
+        },
+        {
+          "text": "|",
+          "confidence": 0.7487
+        },
+        {
+          "text": "|",
+          "confidence": 0.9536
+        },
+        {
+          "text": "|",
+          "confidence": 0.4979
+        },
+        {
+          "text": "|",
+          "confidence": 0.7773
+        },
+        {
+          "text": "|",
+          "confidence": 0.6627
+        },
+        {
+          "text": "!",
+          "confidence": 0.1532
+        },
+        {
+          "text": "э",
+          "confidence": 0.6521
+        },
+        {
+          "text": "‘",
+          "confidence": 0.1581
+        },
+        {
+          "text": "%",
+          "confidence": 0.8853
+        },
+        {
+          "text": "“1",
+          "confidence": 0.4795
+        },
+        {
+          "text": ":",
+          "confidence": 0.398
+        },
+        {
+          "text": "|",
+          "confidence": 0.8819
+        },
+        {
+          "text": "|",
+          "confidence": 0.443
+        },
+        {
+          "text": ")",
+          "confidence": 0.9477
+        },
+        {
+          "text": "!",
+          "confidence": 0.8831
+        },
+        {
+          "text": "|",
+          "confidence": 0.6707
+        },
+        {
+          "text": "р",
+          "confidence": 0.8
+        },
+        {
+          "text": "1",
+          "confidence": 0.8528
+        },
+        {
+          "text": "w",
+          "confidence": 0.4706
+        },
+        {
+          "text": "|",
+          "confidence": 0.7232
+        },
+        {
+          "text": "|",
+          "confidence": 0.631
+        },
+        {
+          "text": "|",
+          "confidence": 0.9542
+        },
+        {
+          "text": "ь",
+          "confidence": 0.8556
+        },
+        {
+          "text": "i",
+          "confidence": 0.7076
+        },
+        {
+          "text": "|",
+          "confidence": 0.9342
+        },
+        {
+          "text": "к",
+          "confidence": 0.842
+        },
+        {
+          "text": "1!",
+          "confidence": 0.4407
+        },
+        {
+          "text": "!",
+          "confidence": 0.5072
+        },
+        {
+          "text": "\\",
+          "confidence": 0.65
+        },
+        {
+          "text": "!",
+          "confidence": 0.7548
+        },
+        {
+          "text": ",",
+          "confidence": 0.6983
+        },
+        {
+          "text": "|",
+          "confidence": 0.6586
+        },
+        {
+          "text": "|",
+          "confidence": 0.9159
+        },
+        {
+          "text": "оо",
+          "confidence": 0.0566
+        },
+        {
+          "text": "-,",
+          "confidence": 0.1241
+        },
+        {
+          "text": "4",
+          "confidence": 0.9227
+        },
+        {
+          "text": "|",
+          "confidence": 0.7549
+        },
+        {
+          "text": ".",
+          "confidence": 0.7886
+        },
+        {
+          "text": "%Ч",
+          "confidence": 0.389
+        },
+        {
+          "text": "i",
+          "confidence": 0.3139
+        },
+        {
+          "text": "|",
+          "confidence": 0.8312
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2056
+        },
+        {
+          "text": "і",
+          "confidence": 0.955
+        },
+        {
+          "text": "і",
+          "confidence": 0.7937
+        },
+        {
+          "text": "1",
+          "confidence": 0.9638
+        },
+        {
+          "text": "[",
+          "confidence": 0.5761
+        },
+        {
+          "text": "J",
+          "confidence": 0.6893
+        },
+        {
+          "text": "м",
+          "confidence": 0.507
+        },
+        {
+          "text": ")",
+          "confidence": 0.874
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2998
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4723
+        },
+        {
+          "text": "Г",
+          "confidence": 0.6572
+        },
+        {
+          "text": "|",
+          "confidence": 0.9156
+        },
+        {
+          "text": "|",
+          "confidence": 0.9439
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5166
+        },
+        {
+          "text": "‘J",
+          "confidence": 0.4473
+        },
+        {
+          "text": "\\",
+          "confidence": 0.3597
+        },
+        {
+          "text": "i",
+          "confidence": 0.307
+        },
+        {
+          "text": "111",
+          "confidence": 0.3285
+        },
+        {
+          "text": "111111",
+          "confidence": 0.4334
+        },
+        {
+          "text": "П",
+          "confidence": 0.9211
+        },
+        {
+          "text": "“---",
+          "confidence": 0.4063
+        },
+        {
+          "text": "I",
+          "confidence": 0.7436
+        },
+        {
+          "text": "‘\\",
+          "confidence": 0.4644
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6367
+        },
+        {
+          "text": ")",
+          "confidence": 0.5161
+        },
+        {
+          "text": ":",
+          "confidence": 0.5521
+        },
+        {
+          "text": ".",
+          "confidence": 0.3595
+        },
+        {
+          "text": "|",
+          "confidence": 0.9602
+        },
+        {
+          "text": "|",
+          "confidence": 0.5649
+        },
+        {
+          "text": "”",
+          "confidence": 0.3624
+        },
+        {
+          "text": "*",
+          "confidence": 0.4058
+        },
+        {
+          "text": "|",
+          "confidence": 0.9229
+        },
+        {
+          "text": "І",
+          "confidence": 0.376
+        },
+        {
+          "text": "‚",
+          "confidence": 0.4392
+        },
+        {
+          "text": "‘",
+          "confidence": 0.3743
+        },
+        {
+          "text": "‹",
+          "confidence": 0.7283
+        },
+        {
+          "text": "в",
+          "confidence": 0.35
+        },
+        {
+          "text": "і",
+          "confidence": 0.5363
+        },
+        {
+          "text": "|",
+          "confidence": 0.3537
+        },
+        {
+          "text": "|",
+          "confidence": 0.8664
+        },
+        {
+          "text": "Ы",
+          "confidence": 0.679
+        },
+        {
+          "text": "|",
+          "confidence": 0.8723
+        },
+        {
+          "text": "|",
+          "confidence": 0.6839
+        },
+        {
+          "text": "в",
+          "confidence": 0.7959
+        },
+        {
+          "text": "ІТІ",
+          "confidence": 0.5395
+        },
+        {
+          "text": "'",
+          "confidence": 0.8319
+        },
+        {
+          "text": "|",
+          "confidence": 0.9595
+        },
+        {
+          "text": "1",
+          "confidence": 0.873
+        },
+        {
+          "text": "Терация",
+          "confidence": 0.592
+        },
+        {
+          "text": ",",
+          "confidence": 0.6984
+        },
+        {
+          "text": "ы",
+          "confidence": 0.5085
+        },
+        {
+          "text": "|",
+          "confidence": 0.8504
+        },
+        {
+          "text": "|",
+          "confidence": 0.8484
+        },
+        {
+          "text": "і",
+          "confidence": 0.7789
+        },
+        {
+          "text": "i",
+          "confidence": 0.7715
+        },
+        {
+          "text": "й",
+          "confidence": 0.4159
+        },
+        {
+          "text": "|",
+          "confidence": 0.7592
+        },
+        {
+          "text": ")",
+          "confidence": 0.4573
+        },
+        {
+          "text": "-",
+          "confidence": 0.3653
+        },
+        {
+          "text": "|",
+          "confidence": 0.9543
+        },
+        {
+          "text": "|",
+          "confidence": 0.9554
+        },
+        {
+          "text": "'",
+          "confidence": 0.7671
+        },
+        {
+          "text": "|",
+          "confidence": 0.6592
+        },
+        {
+          "text": "1",
+          "confidence": 0.9546
+        },
+        {
+          "text": "4",
+          "confidence": 0.9451
+        },
+        {
+          "text": "|",
+          "confidence": 0.9292
+        },
+        {
+          "text": "|",
+          "confidence": 0.9437
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2167
+        },
+        {
+          "text": "|",
+          "confidence": 0.7382
+        },
+        {
+          "text": "|",
+          "confidence": 0.9127
+        },
+        {
+          "text": "'",
+          "confidence": 0.6322
+        },
+        {
+          "text": "|",
+          "confidence": 0.9175
+        },
+        {
+          "text": "“",
+          "confidence": 0.5938
+        },
+        {
+          "text": "|",
+          "confidence": 0.8584
+        },
+        {
+          "text": "|",
+          "confidence": 0.9125
+        },
+        {
+          "text": "|",
+          "confidence": 0.9023
+        },
+        {
+          "text": "Т",
+          "confidence": 0.5509
+        },
+        {
+          "text": "Г",
+          "confidence": 0.7007
+        },
+        {
+          "text": "|",
+          "confidence": 0.9672
+        },
+        {
+          "text": ":",
+          "confidence": 0.769
+        },
+        {
+          "text": "|",
+          "confidence": 0.8938
+        },
+        {
+          "text": "Г",
+          "confidence": 0.855
+        },
+        {
+          "text": "|",
+          "confidence": 0.7888
+        },
+        {
+          "text": "ххх",
+          "confidence": 0.297
+        },
+        {
+          "text": "_",
+          "confidence": 0.5401
+        },
+        {
+          "text": "ч",
+          "confidence": 0.7685
+        },
+        {
+          "text": "В",
+          "confidence": 0.23
+        },
+        {
+          "text": "T",
+          "confidence": 0.0784
+        },
+        {
+          "text": "кеке",
+          "confidence": 0.2384
+        },
+        {
+          "text": "кенденене",
+          "confidence": 0.0
+        },
+        {
+          "text": "каас",
+          "confidence": 0.0
+        },
+        {
+          "text": "e",
+          "confidence": 0.4033
+        },
+        {
+          "text": "=",
+          "confidence": 0.9468
+        },
+        {
+          "text": "\"’;Qw",
+          "confidence": 0.4658
+        },
+        {
+          "text": ";",
+          "confidence": 0.5387
+        },
+        {
+          "text": "\"'",
+          "confidence": 0.5356
+        },
+        {
+          "text": "’-’—",
+          "confidence": 0.6411
+        },
+        {
+          "text": "13",
+          "confidence": 0.8591
+        },
+        {
+          "text": "|",
+          "confidence": 0.895
+        },
+        {
+          "text": "]",
+          "confidence": 0.6239
+        },
+        {
+          "text": "ы",
+          "confidence": 0.6862
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7303
+        },
+        {
+          "text": "‘”\\\"-‘",
+          "confidence": 0.3941
+        },
+        {
+          "text": "e",
+          "confidence": 0.2526
+        },
+        {
+          "text": ":",
+          "confidence": 0.1754
+        },
+        {
+          "text": "да",
+          "confidence": 0.1984
+        },
+        {
+          "text": "“",
+          "confidence": 0.6161
+        },
+        {
+          "text": "ш",
+          "confidence": 0.2611
+        },
+        {
+          "text": "4",
+          "confidence": 0.4184
+        },
+        {
+          "text": "екеф",
+          "confidence": 0.2304
+        },
+        {
+          "text": "`",
+          "confidence": 0.8716
+        },
+        {
+          "text": "‘-",
+          "confidence": 0.5395
+        },
+        {
+          "text": "Ж.",
+          "confidence": 0.3504
+        },
+        {
+          "text": "7",
+          "confidence": 0.5897
+        },
+        {
+          "text": "oy",
+          "confidence": 0.0963
+        },
+        {
+          "text": "e",
+          "confidence": 0.1548
+        },
+        {
+          "text": "h\"..“",
+          "confidence": 0.3468
+        },
+        {
+          "text": ",",
+          "confidence": 0.524
+        },
+        {
+          "text": "e",
+          "confidence": 0.3884
+        },
+        {
+          "text": ".Ч“т",
+          "confidence": 0.515
+        },
+        {
+          "text": "х",
+          "confidence": 0.3808
+        },
+        {
+          "text": "e",
+          "confidence": 0.1348
+        },
+        {
+          "text": "R",
+          "confidence": 0.1348
+        },
+        {
+          "text": "BT",
+          "confidence": 0.1272
+        },
+        {
+          "text": "IS0",
+          "confidence": 0.2406
+        },
+        {
+          "text": "G",
+          "confidence": 0.2235
+        },
+        {
+          "text": "сеск",
+          "confidence": 0.1477
+        },
+        {
+          "text": "А",
+          "confidence": 0.3867
+        },
+        {
+          "text": "e",
+          "confidence": 0.3865
+        },
+        {
+          "text": "(PR",
+          "confidence": 0.1256
+        },
+        {
+          "text": "ва",
+          "confidence": 0.1409
+        },
+        {
+          "text": "А",
+          "confidence": 0.0731
+        },
+        {
+          "text": "Ll",
+          "confidence": 0.2267
+        },
+        {
+          "text": "MR",
+          "confidence": 0.2908
+        },
+        {
+          "text": "аа",
+          "confidence": 0.0
+        },
+        {
+          "text": "а",
+          "confidence": 0.0238
+        },
+        {
+          "text": "T",
+          "confidence": 0.3038
+        },
+        {
+          "text": "3",
+          "confidence": 0.7065
+        },
+        {
+          "text": "В,",
+          "confidence": 0.5299
+        },
+        {
+          "text": "|",
+          "confidence": 0.9206
+        },
+        {
+          "text": "|",
+          "confidence": 0.7869
+        },
+        {
+          "text": "ool",
+          "confidence": 0.2076
+        },
+        {
+          "text": "а",
+          "confidence": 0.1844
+        },
+        {
+          "text": "х“”:%ы?т",
+          "confidence": 0.3832
+        },
+        {
+          "text": "R",
+          "confidence": 0.2282
+        },
+        {
+          "text": "З",
+          "confidence": 0.0486
+        },
+        {
+          "text": "~",
+          "confidence": 0.8394
+        },
+        {
+          "text": "І",
+          "confidence": 0.6339
+        },
+        {
+          "text": "|",
+          "confidence": 0.8608
+        },
+        {
+          "text": "By",
+          "confidence": 0.675
+        },
+        {
+          "text": ".",
+          "confidence": 0.3619
+        },
+        {
+          "text": "%",
+          "confidence": 0.8729
+        },
+        {
+          "text": "Ұ",
+          "confidence": 0.3539
+        },
+        {
+          "text": "Ty",
+          "confidence": 0.1082
+        },
+        {
+          "text": "*",
+          "confidence": 0.7729
+        },
+        {
+          "text": "|",
+          "confidence": 0.6062
+        },
+        {
+          "text": "A",
+          "confidence": 0.2789
+        },
+        {
+          "text": "St",
+          "confidence": 0.2712
+        },
+        {
+          "text": "шае",
+          "confidence": 0.0
+        },
+        {
+          "text": "ЗЬ",
+          "confidence": 0.0904
+        },
+        {
+          "text": "оао",
+          "confidence": 0.0
+        },
+        {
+          "text": "а",
+          "confidence": 0.3363
+        },
+        {
+          "text": "A",
+          "confidence": 0.1849
+        },
+        {
+          "text": "<5.",
+          "confidence": 0.0
+        },
+        {
+          "text": "і",
+          "confidence": 0.6421
+        },
+        {
+          "text": "1",
+          "confidence": 0.9298
+        },
+        {
+          "text": "1",
+          "confidence": 0.9598
+        },
+        {
+          "text": "Т",
+          "confidence": 0.3109
+        },
+        {
+          "text": "|",
+          "confidence": 0.8652
+        },
+        {
+          "text": "\\_r",
+          "confidence": 0.3065
+        },
+        {
+          "text": "“”.",
+          "confidence": 0.5206
+        },
+        {
+          "text": ":1",
+          "confidence": 0.7803
+        },
+        {
+          "text": "Ёщ",
+          "confidence": 0.5132
+        },
+        {
+          "text": "дг",
+          "confidence": 0.5639
+        },
+        {
+          "text": "|",
+          "confidence": 0.5055
+        },
+        {
+          "text": "“.",
+          "confidence": 0.5484
+        },
+        {
+          "text": "“Ү",
+          "confidence": 0.4384
+        },
+        {
+          "text": "|",
+          "confidence": 0.5527
+        },
+        {
+          "text": "|",
+          "confidence": 0.5029
+        },
+        {
+          "text": "ив",
+          "confidence": 0.4263
+        },
+        {
+          "text": "“",
+          "confidence": 0.6422
+        },
+        {
+          "text": "hL",
+          "confidence": 0.5414
+        },
+        {
+          "text": "ШШе",
+          "confidence": 0.4543
+        },
+        {
+          "text": "-",
+          "confidence": 0.7133
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5153
+        },
+        {
+          "text": "ъ",
+          "confidence": 0.6722
+        },
+        {
+          "text": "Е",
+          "confidence": 0.3585
+        },
+        {
+          "text": "=",
+          "confidence": 0.9694
+        },
+        {
+          "text": "5",
+          "confidence": 0.5478
+        },
+        {
+          "text": "=",
+          "confidence": 0.8161
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000017_32.00.jpg",
+      "timestamp": 32.0,
+      "text": "- І | | п“і % 1 1 | il ! І | І т 2 Е - | ! Щ] “Н | — т ‚° \\ | р !1 1І !1 11 Юа “ %“ТІ | :‘#LA\"\" | ‘ - “. І | , І | - | Г'т : | ‘\\ | і\\ Д қ 1 Р % I ! 7\\\\\\5 U1 | % | ] T‘ 1 Ж 1 1 | | т й 1 | і 4 - е “ ‘ . m … ‘л | L' 1 1 ‘ Ү | ! ! | L!' _’ | ;‘ ‘ [‘ і}\\ Т { 4 - | 2111 ИЕ І 1 | Г І 1 | || ) | е] i \\ | Н… | ‘I‘ \\ | | ‘ Ч : v 1 Ё B І В - ) ’ . ! i | щ Е 1 1 - ‘ ! | | , H | ;;: Г_Т | : | ) N | ‘\\ В , ! І | ‘ | ЛН f г”-, :Jwbu ` ‘ ‚ @ | ‘ | [ ъ\\ ТІ | | | | \" | % ‘ І : \\ PIRAMIDA 111 I 4 | 'П\\ Ъ_ | С1 Ш | Ш ! / ' -- 1 вЗ ШЕ & і * . . . Ч\"' i | 1 ‘ Г | “( 1 к ) Ш 1 | ‹ 1 ‘ ST . 4 в | Г = | Ш ПЕ . ; - ь --” йоск ||”||‘ Й ‘3 \\‘ '\\ ' і І і \" ' . i 1 ЕГПГН RN | 1Ы Щ ›Ъ | \\u| і [ ! n“ Н “ | | ’ Bl - | ШЕ ' AR з iR R Ш ГІІ П | | | Ё Й !»!Ы | \" | \\ ‘\\‘ | - [ | ! 1 Ч | | } | “ LlH Е ‘ }‘ ] | | !І “ ; | H i | ) | ’:‘ 1 1 1 | ' “ | П| Т n} | ‘ Е 5 < ‘ “uu {3 | I ‘ | \\‘ -е ЖТІР!!! ‘ ) і к1 к-с ‘*ﬁT ﬁi!il&J я ;Ё_ а рн оо B ОЧО | П ; ! ! |",
+      "items": [
+        {
+          "text": "-",
+          "confidence": 0.7099
+        },
+        {
+          "text": "І",
+          "confidence": 0.8427
+        },
+        {
+          "text": "|",
+          "confidence": 0.852
+        },
+        {
+          "text": "|",
+          "confidence": 0.4087
+        },
+        {
+          "text": "п“і",
+          "confidence": 0.5509
+        },
+        {
+          "text": "%",
+          "confidence": 0.3776
+        },
+        {
+          "text": "1",
+          "confidence": 0.7727
+        },
+        {
+          "text": "1",
+          "confidence": 0.8926
+        },
+        {
+          "text": "|",
+          "confidence": 0.6195
+        },
+        {
+          "text": "il",
+          "confidence": 0.9259
+        },
+        {
+          "text": "!",
+          "confidence": 0.9089
+        },
+        {
+          "text": "І",
+          "confidence": 0.9397
+        },
+        {
+          "text": "|",
+          "confidence": 0.5752
+        },
+        {
+          "text": "І",
+          "confidence": 0.3918
+        },
+        {
+          "text": "т",
+          "confidence": 0.0
+        },
+        {
+          "text": "2",
+          "confidence": 0.248
+        },
+        {
+          "text": "Е",
+          "confidence": 0.4651
+        },
+        {
+          "text": "-",
+          "confidence": 0.6312
+        },
+        {
+          "text": "|",
+          "confidence": 0.6013
+        },
+        {
+          "text": "!",
+          "confidence": 0.7312
+        },
+        {
+          "text": "Щ]",
+          "confidence": 0.6448
+        },
+        {
+          "text": "“Н",
+          "confidence": 0.6013
+        },
+        {
+          "text": "|",
+          "confidence": 0.8553
+        },
+        {
+          "text": "—",
+          "confidence": 0.4876
+        },
+        {
+          "text": "т",
+          "confidence": 0.6418
+        },
+        {
+          "text": "‚°",
+          "confidence": 0.4708
+        },
+        {
+          "text": "\\",
+          "confidence": 0.4708
+        },
+        {
+          "text": "|",
+          "confidence": 0.7422
+        },
+        {
+          "text": "р",
+          "confidence": 0.1426
+        },
+        {
+          "text": "!1",
+          "confidence": 0.2799
+        },
+        {
+          "text": "1І",
+          "confidence": 0.4363
+        },
+        {
+          "text": "!1",
+          "confidence": 0.6949
+        },
+        {
+          "text": "11",
+          "confidence": 0.8008
+        },
+        {
+          "text": "Юа",
+          "confidence": 0.1056
+        },
+        {
+          "text": "“",
+          "confidence": 0.4685
+        },
+        {
+          "text": "%“ТІ",
+          "confidence": 0.4069
+        },
+        {
+          "text": "|",
+          "confidence": 0.8648
+        },
+        {
+          "text": ":‘#LA\"\"",
+          "confidence": 0.316
+        },
+        {
+          "text": "|",
+          "confidence": 0.8682
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4307
+        },
+        {
+          "text": "-",
+          "confidence": 0.9058
+        },
+        {
+          "text": "“.",
+          "confidence": 0.5344
+        },
+        {
+          "text": "І",
+          "confidence": 0.5602
+        },
+        {
+          "text": "|",
+          "confidence": 0.6906
+        },
+        {
+          "text": ",",
+          "confidence": 0.6126
+        },
+        {
+          "text": "І",
+          "confidence": 0.7556
+        },
+        {
+          "text": "|",
+          "confidence": 0.7999
+        },
+        {
+          "text": "-",
+          "confidence": 0.9108
+        },
+        {
+          "text": "|",
+          "confidence": 0.6586
+        },
+        {
+          "text": "Г'т",
+          "confidence": 0.5247
+        },
+        {
+          "text": ":",
+          "confidence": 0.4052
+        },
+        {
+          "text": "|",
+          "confidence": 0.728
+        },
+        {
+          "text": "‘\\",
+          "confidence": 0.4405
+        },
+        {
+          "text": "|",
+          "confidence": 0.7652
+        },
+        {
+          "text": "і\\",
+          "confidence": 0.5631
+        },
+        {
+          "text": "Д",
+          "confidence": 0.4579
+        },
+        {
+          "text": "қ",
+          "confidence": 0.7088
+        },
+        {
+          "text": "1",
+          "confidence": 0.8381
+        },
+        {
+          "text": "Р",
+          "confidence": 0.4702
+        },
+        {
+          "text": "%",
+          "confidence": 0.3895
+        },
+        {
+          "text": "I",
+          "confidence": 0.3431
+        },
+        {
+          "text": "!",
+          "confidence": 0.6609
+        },
+        {
+          "text": "7\\\\\\5",
+          "confidence": 0.2279
+        },
+        {
+          "text": "U1",
+          "confidence": 0.512
+        },
+        {
+          "text": "|",
+          "confidence": 0.7333
+        },
+        {
+          "text": "%",
+          "confidence": 0.9487
+        },
+        {
+          "text": "|",
+          "confidence": 0.6134
+        },
+        {
+          "text": "]",
+          "confidence": 0.7003
+        },
+        {
+          "text": "T‘",
+          "confidence": 0.6532
+        },
+        {
+          "text": "1",
+          "confidence": 0.75
+        },
+        {
+          "text": "Ж",
+          "confidence": 0.1958
+        },
+        {
+          "text": "1",
+          "confidence": 0.7725
+        },
+        {
+          "text": "1",
+          "confidence": 0.5299
+        },
+        {
+          "text": "|",
+          "confidence": 0.8776
+        },
+        {
+          "text": "|",
+          "confidence": 0.7178
+        },
+        {
+          "text": "т",
+          "confidence": 0.3878
+        },
+        {
+          "text": "й",
+          "confidence": 0.7502
+        },
+        {
+          "text": "1",
+          "confidence": 0.3114
+        },
+        {
+          "text": "|",
+          "confidence": 0.9388
+        },
+        {
+          "text": "і",
+          "confidence": 0.8445
+        },
+        {
+          "text": "4",
+          "confidence": 0.967
+        },
+        {
+          "text": "-",
+          "confidence": 0.7336
+        },
+        {
+          "text": "е",
+          "confidence": 0.5299
+        },
+        {
+          "text": "“",
+          "confidence": 0.6044
+        },
+        {
+          "text": "‘",
+          "confidence": 0.44
+        },
+        {
+          "text": ".",
+          "confidence": 0.8541
+        },
+        {
+          "text": "m",
+          "confidence": 0.6129
+        },
+        {
+          "text": "…",
+          "confidence": 0.4777
+        },
+        {
+          "text": "‘л",
+          "confidence": 0.3849
+        },
+        {
+          "text": "|",
+          "confidence": 0.7177
+        },
+        {
+          "text": "L'",
+          "confidence": 0.6217
+        },
+        {
+          "text": "1",
+          "confidence": 0.839
+        },
+        {
+          "text": "1",
+          "confidence": 0.9312
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4366
+        },
+        {
+          "text": "Ү",
+          "confidence": 0.9124
+        },
+        {
+          "text": "|",
+          "confidence": 0.8807
+        },
+        {
+          "text": "!",
+          "confidence": 0.6969
+        },
+        {
+          "text": "!",
+          "confidence": 0.6658
+        },
+        {
+          "text": "|",
+          "confidence": 0.8851
+        },
+        {
+          "text": "L!'",
+          "confidence": 0.6439
+        },
+        {
+          "text": "_’",
+          "confidence": 0.5962
+        },
+        {
+          "text": "|",
+          "confidence": 0.7877
+        },
+        {
+          "text": ";‘",
+          "confidence": 0.3772
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4544
+        },
+        {
+          "text": "[‘",
+          "confidence": 0.2367
+        },
+        {
+          "text": "і}\\",
+          "confidence": 0.4165
+        },
+        {
+          "text": "Т",
+          "confidence": 0.6873
+        },
+        {
+          "text": "{",
+          "confidence": 0.4215
+        },
+        {
+          "text": "4",
+          "confidence": 0.8699
+        },
+        {
+          "text": "-",
+          "confidence": 0.494
+        },
+        {
+          "text": "|",
+          "confidence": 0.9204
+        },
+        {
+          "text": "2111",
+          "confidence": 0.7714
+        },
+        {
+          "text": "ИЕ",
+          "confidence": 0.1486
+        },
+        {
+          "text": "І",
+          "confidence": 0.9102
+        },
+        {
+          "text": "1",
+          "confidence": 0.8062
+        },
+        {
+          "text": "|",
+          "confidence": 0.8998
+        },
+        {
+          "text": "Г",
+          "confidence": 0.6342
+        },
+        {
+          "text": "І",
+          "confidence": 0.1554
+        },
+        {
+          "text": "1",
+          "confidence": 0.9415
+        },
+        {
+          "text": "|",
+          "confidence": 0.8723
+        },
+        {
+          "text": "||",
+          "confidence": 0.5905
+        },
+        {
+          "text": ")",
+          "confidence": 0.8145
+        },
+        {
+          "text": "|",
+          "confidence": 0.6717
+        },
+        {
+          "text": "е]",
+          "confidence": 0.4731
+        },
+        {
+          "text": "i",
+          "confidence": 0.3895
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6487
+        },
+        {
+          "text": "|",
+          "confidence": 0.9193
+        },
+        {
+          "text": "Н…",
+          "confidence": 0.4784
+        },
+        {
+          "text": "|",
+          "confidence": 0.7637
+        },
+        {
+          "text": "‘I‘",
+          "confidence": 0.391
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5443
+        },
+        {
+          "text": "|",
+          "confidence": 0.4257
+        },
+        {
+          "text": "|",
+          "confidence": 0.6522
+        },
+        {
+          "text": "‘",
+          "confidence": 0.3311
+        },
+        {
+          "text": "Ч",
+          "confidence": 0.3907
+        },
+        {
+          "text": ":",
+          "confidence": 0.2673
+        },
+        {
+          "text": "v",
+          "confidence": 0.5935
+        },
+        {
+          "text": "1",
+          "confidence": 0.4704
+        },
+        {
+          "text": "Ё",
+          "confidence": 0.789
+        },
+        {
+          "text": "B",
+          "confidence": 0.8565
+        },
+        {
+          "text": "І",
+          "confidence": 0.3681
+        },
+        {
+          "text": "В",
+          "confidence": 0.5195
+        },
+        {
+          "text": "-",
+          "confidence": 0.4377
+        },
+        {
+          "text": ")",
+          "confidence": 0.849
+        },
+        {
+          "text": "’",
+          "confidence": 0.5358
+        },
+        {
+          "text": ".",
+          "confidence": 0.7173
+        },
+        {
+          "text": "!",
+          "confidence": 0.9193
+        },
+        {
+          "text": "i",
+          "confidence": 0.8399
+        },
+        {
+          "text": "|",
+          "confidence": 0.921
+        },
+        {
+          "text": "щ",
+          "confidence": 0.4606
+        },
+        {
+          "text": "Е",
+          "confidence": 0.0
+        },
+        {
+          "text": "1",
+          "confidence": 0.3193
+        },
+        {
+          "text": "1",
+          "confidence": 0.8655
+        },
+        {
+          "text": "-",
+          "confidence": 0.6753
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2755
+        },
+        {
+          "text": "!",
+          "confidence": 0.7694
+        },
+        {
+          "text": "|",
+          "confidence": 0.8479
+        },
+        {
+          "text": "|",
+          "confidence": 0.498
+        },
+        {
+          "text": ",",
+          "confidence": 0.7829
+        },
+        {
+          "text": "H",
+          "confidence": 0.7971
+        },
+        {
+          "text": "|",
+          "confidence": 0.7502
+        },
+        {
+          "text": ";;:",
+          "confidence": 0.3995
+        },
+        {
+          "text": "Г_Т",
+          "confidence": 0.4068
+        },
+        {
+          "text": "|",
+          "confidence": 0.7604
+        },
+        {
+          "text": ":",
+          "confidence": 0.8273
+        },
+        {
+          "text": "|",
+          "confidence": 0.7133
+        },
+        {
+          "text": ")",
+          "confidence": 0.8594
+        },
+        {
+          "text": "N",
+          "confidence": 0.598
+        },
+        {
+          "text": "|",
+          "confidence": 0.7845
+        },
+        {
+          "text": "‘\\",
+          "confidence": 0.4644
+        },
+        {
+          "text": "В",
+          "confidence": 0.6664
+        },
+        {
+          "text": ",",
+          "confidence": 0.3478
+        },
+        {
+          "text": "!",
+          "confidence": 0.4067
+        },
+        {
+          "text": "І",
+          "confidence": 0.9113
+        },
+        {
+          "text": "|",
+          "confidence": 0.8119
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5295
+        },
+        {
+          "text": "|",
+          "confidence": 0.6238
+        },
+        {
+          "text": "ЛН",
+          "confidence": 0.5906
+        },
+        {
+          "text": "f",
+          "confidence": 0.6231
+        },
+        {
+          "text": "г”-,",
+          "confidence": 0.4613
+        },
+        {
+          "text": ":Jwbu",
+          "confidence": 0.515
+        },
+        {
+          "text": "`",
+          "confidence": 0.5018
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5119
+        },
+        {
+          "text": "‚",
+          "confidence": 0.5957
+        },
+        {
+          "text": "@",
+          "confidence": 0.7418
+        },
+        {
+          "text": "|",
+          "confidence": 0.6844
+        },
+        {
+          "text": "‘",
+          "confidence": 0.8876
+        },
+        {
+          "text": "|",
+          "confidence": 0.8363
+        },
+        {
+          "text": "[",
+          "confidence": 0.5351
+        },
+        {
+          "text": "ъ\\",
+          "confidence": 0.4463
+        },
+        {
+          "text": "ТІ",
+          "confidence": 0.242
+        },
+        {
+          "text": "|",
+          "confidence": 0.9402
+        },
+        {
+          "text": "|",
+          "confidence": 0.8788
+        },
+        {
+          "text": "|",
+          "confidence": 0.4774
+        },
+        {
+          "text": "|",
+          "confidence": 0.6086
+        },
+        {
+          "text": "\"",
+          "confidence": 0.2523
+        },
+        {
+          "text": "|",
+          "confidence": 0.4744
+        },
+        {
+          "text": "%",
+          "confidence": 0.7914
+        },
+        {
+          "text": "‘",
+          "confidence": 0.8366
+        },
+        {
+          "text": "І",
+          "confidence": 0.4021
+        },
+        {
+          "text": ":",
+          "confidence": 0.3643
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6506
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.9107
+        },
+        {
+          "text": "111",
+          "confidence": 0.6645
+        },
+        {
+          "text": "I",
+          "confidence": 0.8639
+        },
+        {
+          "text": "4",
+          "confidence": 0.9534
+        },
+        {
+          "text": "|",
+          "confidence": 0.8354
+        },
+        {
+          "text": "'П\\",
+          "confidence": 0.3383
+        },
+        {
+          "text": "Ъ_",
+          "confidence": 0.5979
+        },
+        {
+          "text": "|",
+          "confidence": 0.8721
+        },
+        {
+          "text": "С1",
+          "confidence": 0.2164
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.6611
+        },
+        {
+          "text": "|",
+          "confidence": 0.8671
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.3201
+        },
+        {
+          "text": "!",
+          "confidence": 0.6266
+        },
+        {
+          "text": "/",
+          "confidence": 0.6203
+        },
+        {
+          "text": "'",
+          "confidence": 0.6469
+        },
+        {
+          "text": "--",
+          "confidence": 0.8515
+        },
+        {
+          "text": "1",
+          "confidence": 0.7619
+        },
+        {
+          "text": "вЗ",
+          "confidence": 0.1725
+        },
+        {
+          "text": "ШЕ",
+          "confidence": 0.4955
+        },
+        {
+          "text": "&",
+          "confidence": 0.834
+        },
+        {
+          "text": "і",
+          "confidence": 0.5597
+        },
+        {
+          "text": "*",
+          "confidence": 0.4686
+        },
+        {
+          "text": ".",
+          "confidence": 0.9287
+        },
+        {
+          "text": ".",
+          "confidence": 0.7709
+        },
+        {
+          "text": ".",
+          "confidence": 0.2814
+        },
+        {
+          "text": "Ч\"'",
+          "confidence": 0.5654
+        },
+        {
+          "text": "i",
+          "confidence": 0.5869
+        },
+        {
+          "text": "|",
+          "confidence": 0.8638
+        },
+        {
+          "text": "1",
+          "confidence": 0.9374
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5042
+        },
+        {
+          "text": "Г",
+          "confidence": 0.6183
+        },
+        {
+          "text": "|",
+          "confidence": 0.8493
+        },
+        {
+          "text": "“(",
+          "confidence": 0.76
+        },
+        {
+          "text": "1",
+          "confidence": 0.621
+        },
+        {
+          "text": "к",
+          "confidence": 0.5618
+        },
+        {
+          "text": ")",
+          "confidence": 0.4119
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.4778
+        },
+        {
+          "text": "1",
+          "confidence": 0.614
+        },
+        {
+          "text": "|",
+          "confidence": 0.8206
+        },
+        {
+          "text": "‹",
+          "confidence": 0.6568
+        },
+        {
+          "text": "1",
+          "confidence": 0.8921
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5258
+        },
+        {
+          "text": "ST",
+          "confidence": 0.1065
+        },
+        {
+          "text": ".",
+          "confidence": 0.5917
+        },
+        {
+          "text": "4",
+          "confidence": 0.8549
+        },
+        {
+          "text": "в",
+          "confidence": 0.3212
+        },
+        {
+          "text": "|",
+          "confidence": 0.3711
+        },
+        {
+          "text": "Г",
+          "confidence": 0.5047
+        },
+        {
+          "text": "=",
+          "confidence": 0.4038
+        },
+        {
+          "text": "|",
+          "confidence": 0.8844
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.9311
+        },
+        {
+          "text": "ПЕ",
+          "confidence": 0.6481
+        },
+        {
+          "text": ".",
+          "confidence": 0.8809
+        },
+        {
+          "text": ";",
+          "confidence": 0.7324
+        },
+        {
+          "text": "-",
+          "confidence": 0.9587
+        },
+        {
+          "text": "ь",
+          "confidence": 0.8894
+        },
+        {
+          "text": "--”",
+          "confidence": 0.7699
+        },
+        {
+          "text": "йоск",
+          "confidence": 0.0
+        },
+        {
+          "text": "||”||‘",
+          "confidence": 0.4673
+        },
+        {
+          "text": "Й",
+          "confidence": 0.511
+        },
+        {
+          "text": "‘3",
+          "confidence": 0.3505
+        },
+        {
+          "text": "\\‘",
+          "confidence": 0.4191
+        },
+        {
+          "text": "'\\",
+          "confidence": 0.4419
+        },
+        {
+          "text": "'",
+          "confidence": 0.8004
+        },
+        {
+          "text": "і",
+          "confidence": 0.8628
+        },
+        {
+          "text": "І",
+          "confidence": 0.7187
+        },
+        {
+          "text": "і",
+          "confidence": 0.4297
+        },
+        {
+          "text": "\"",
+          "confidence": 0.7829
+        },
+        {
+          "text": "'",
+          "confidence": 0.7603
+        },
+        {
+          "text": ".",
+          "confidence": 0.3113
+        },
+        {
+          "text": "i",
+          "confidence": 0.0
+        },
+        {
+          "text": "1",
+          "confidence": 0.6156
+        },
+        {
+          "text": "ЕГПГН",
+          "confidence": 0.1784
+        },
+        {
+          "text": "RN",
+          "confidence": 0.0117
+        },
+        {
+          "text": "|",
+          "confidence": 0.923
+        },
+        {
+          "text": "1Ы",
+          "confidence": 0.187
+        },
+        {
+          "text": "Щ",
+          "confidence": 0.3321
+        },
+        {
+          "text": "›Ъ",
+          "confidence": 0.4259
+        },
+        {
+          "text": "|",
+          "confidence": 0.542
+        },
+        {
+          "text": "\\u|",
+          "confidence": 0.569
+        },
+        {
+          "text": "і",
+          "confidence": 0.7098
+        },
+        {
+          "text": "[",
+          "confidence": 0.4151
+        },
+        {
+          "text": "!",
+          "confidence": 0.5428
+        },
+        {
+          "text": "n“",
+          "confidence": 0.5204
+        },
+        {
+          "text": "Н",
+          "confidence": 0.6817
+        },
+        {
+          "text": "“",
+          "confidence": 0.4191
+        },
+        {
+          "text": "|",
+          "confidence": 0.8471
+        },
+        {
+          "text": "|",
+          "confidence": 0.6478
+        },
+        {
+          "text": "’",
+          "confidence": 0.5705
+        },
+        {
+          "text": "Bl",
+          "confidence": 0.2587
+        },
+        {
+          "text": "-",
+          "confidence": 0.2313
+        },
+        {
+          "text": "|",
+          "confidence": 0.6369
+        },
+        {
+          "text": "ШЕ",
+          "confidence": 0.5231
+        },
+        {
+          "text": "'",
+          "confidence": 0.655
+        },
+        {
+          "text": "AR",
+          "confidence": 0.4786
+        },
+        {
+          "text": "з",
+          "confidence": 0.2739
+        },
+        {
+          "text": "iR",
+          "confidence": 0.2044
+        },
+        {
+          "text": "R",
+          "confidence": 0.2136
+        },
+        {
+          "text": "Ш",
+          "confidence": 0.8227
+        },
+        {
+          "text": "ГІІ",
+          "confidence": 0.5149
+        },
+        {
+          "text": "П",
+          "confidence": 0.6588
+        },
+        {
+          "text": "|",
+          "confidence": 0.9602
+        },
+        {
+          "text": "|",
+          "confidence": 0.9248
+        },
+        {
+          "text": "|",
+          "confidence": 0.8808
+        },
+        {
+          "text": "Ё",
+          "confidence": 0.4479
+        },
+        {
+          "text": "Й",
+          "confidence": 0.54
+        },
+        {
+          "text": "!»!Ы",
+          "confidence": 0.1639
+        },
+        {
+          "text": "|",
+          "confidence": 0.7572
+        },
+        {
+          "text": "\"",
+          "confidence": 0.3516
+        },
+        {
+          "text": "|",
+          "confidence": 0.7344
+        },
+        {
+          "text": "\\",
+          "confidence": 0.3901
+        },
+        {
+          "text": "‘\\‘",
+          "confidence": 0.2306
+        },
+        {
+          "text": "|",
+          "confidence": 0.9172
+        },
+        {
+          "text": "-",
+          "confidence": 0.8124
+        },
+        {
+          "text": "[",
+          "confidence": 0.6328
+        },
+        {
+          "text": "|",
+          "confidence": 0.6824
+        },
+        {
+          "text": "!",
+          "confidence": 0.6306
+        },
+        {
+          "text": "1",
+          "confidence": 0.6025
+        },
+        {
+          "text": "Ч",
+          "confidence": 0.4624
+        },
+        {
+          "text": "|",
+          "confidence": 0.7905
+        },
+        {
+          "text": "|",
+          "confidence": 0.9317
+        },
+        {
+          "text": "}",
+          "confidence": 0.2611
+        },
+        {
+          "text": "|",
+          "confidence": 0.8841
+        },
+        {
+          "text": "“",
+          "confidence": 0.4644
+        },
+        {
+          "text": "LlH",
+          "confidence": 0.5266
+        },
+        {
+          "text": "Е",
+          "confidence": 0.9285
+        },
+        {
+          "text": "‘",
+          "confidence": 0.3985
+        },
+        {
+          "text": "}‘",
+          "confidence": 0.4191
+        },
+        {
+          "text": "]",
+          "confidence": 0.5966
+        },
+        {
+          "text": "|",
+          "confidence": 0.7722
+        },
+        {
+          "text": "|",
+          "confidence": 0.6071
+        },
+        {
+          "text": "!І",
+          "confidence": 0.2631
+        },
+        {
+          "text": "“",
+          "confidence": 0.4644
+        },
+        {
+          "text": ";",
+          "confidence": 0.4898
+        },
+        {
+          "text": "|",
+          "confidence": 0.9106
+        },
+        {
+          "text": "H",
+          "confidence": 0.5971
+        },
+        {
+          "text": "i",
+          "confidence": 0.3566
+        },
+        {
+          "text": "|",
+          "confidence": 0.9146
+        },
+        {
+          "text": ")",
+          "confidence": 0.6596
+        },
+        {
+          "text": "|",
+          "confidence": 0.9346
+        },
+        {
+          "text": "’:‘",
+          "confidence": 0.4768
+        },
+        {
+          "text": "1",
+          "confidence": 0.7505
+        },
+        {
+          "text": "1",
+          "confidence": 0.6656
+        },
+        {
+          "text": "1",
+          "confidence": 0.6656
+        },
+        {
+          "text": "|",
+          "confidence": 0.8044
+        },
+        {
+          "text": "'",
+          "confidence": 0.4877
+        },
+        {
+          "text": "“",
+          "confidence": 0.6015
+        },
+        {
+          "text": "|",
+          "confidence": 0.8346
+        },
+        {
+          "text": "П|",
+          "confidence": 0.6284
+        },
+        {
+          "text": "Т",
+          "confidence": 0.7749
+        },
+        {
+          "text": "n}",
+          "confidence": 0.2838
+        },
+        {
+          "text": "|",
+          "confidence": 0.7694
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5903
+        },
+        {
+          "text": "Е",
+          "confidence": 0.3327
+        },
+        {
+          "text": "5",
+          "confidence": 0.5011
+        },
+        {
+          "text": "<",
+          "confidence": 0.5345
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2893
+        },
+        {
+          "text": "“uu",
+          "confidence": 0.6359
+        },
+        {
+          "text": "{3",
+          "confidence": 0.5105
+        },
+        {
+          "text": "|",
+          "confidence": 0.8823
+        },
+        {
+          "text": "I",
+          "confidence": 0.7349
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5078
+        },
+        {
+          "text": "|",
+          "confidence": 0.8547
+        },
+        {
+          "text": "\\‘",
+          "confidence": 0.3753
+        },
+        {
+          "text": "-е",
+          "confidence": 0.6681
+        },
+        {
+          "text": "ЖТІР!!!",
+          "confidence": 0.306
+        },
+        {
+          "text": "‘",
+          "confidence": 0.3288
+        },
+        {
+          "text": ")",
+          "confidence": 0.5481
+        },
+        {
+          "text": "і",
+          "confidence": 0.8966
+        },
+        {
+          "text": "к1",
+          "confidence": 0.6514
+        },
+        {
+          "text": "к-с",
+          "confidence": 0.0
+        },
+        {
+          "text": "‘*ﬁT",
+          "confidence": 0.5444
+        },
+        {
+          "text": "ﬁi!il&J",
+          "confidence": 0.4081
+        },
+        {
+          "text": "я",
+          "confidence": 0.4543
+        },
+        {
+          "text": ";Ё_",
+          "confidence": 0.4454
+        },
+        {
+          "text": "а",
+          "confidence": 0.4924
+        },
+        {
+          "text": "рн",
+          "confidence": 0.1616
+        },
+        {
+          "text": "оо",
+          "confidence": 0.0563
+        },
+        {
+          "text": "B",
+          "confidence": 0.278
+        },
+        {
+          "text": "ОЧО",
+          "confidence": 0.1106
+        },
+        {
+          "text": "|",
+          "confidence": 0.9246
+        },
+        {
+          "text": "П",
+          "confidence": 0.4489
+        },
+        {
+          "text": ";",
+          "confidence": 0.5926
+        },
+        {
+          "text": "!",
+          "confidence": 0.8419
+        },
+        {
+          "text": "!",
+          "confidence": 0.4795
+        },
+        {
+          "text": "|",
+          "confidence": 0.7689
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000018_34.00.jpg",
+      "timestamp": 34.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000017_32.00.jpg"
+    },
+    {
+      "frame": "frame_000019_36.00.jpg",
+      "timestamp": 36.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000017_32.00.jpg"
+    },
+    {
+      "frame": "frame_000020_38.00.jpg",
+      "timestamp": 38.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000017_32.00.jpg"
+    },
+    {
+      "frame": "frame_000021_40.00.jpg",
+      "timestamp": 40.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000017_32.00.jpg"
+    },
+    {
+      "frame": "frame_000022_42.00.jpg",
+      "timestamp": 42.0,
+      "text": "ЮРИЙ ЛИ . қ ! | ) Т І І | | о @о а = | | р | ' 1 / . @ І ‘ | | : | В | i ‘ Т «д | | \"г‘и | ! й _› Р \\\\ І | % !» | ‘ H ‘ | ) ( 21 -- Я | : \"1 - |“ | { | 21 1 | | 4 ‘ . | ; | | ‘ “Ч, | | қ | | ‘ il | !. \" 1 | | | \\ 1 | ` ‘Ё 11 | - \" І 1‘ й \\:н‚ i ” | ‘ “ ‘ ) Е | . …\\‚ | С:\" ll Ә ‘ М | | : 1 PIRAMIDA ‚ І 11 1 Н | і / еке *`„ І ‘ : | u‘ Же ” і 4 ‘ \\ І | | L .‘ \\‘ 2020 а ткккке ооа “У . \\ тті 1ОЙ В \" 't:,*i::‘u .'._“ .!:( 45 ' 2",
+      "items": [
+        {
+          "text": "ЮРИЙ",
+          "confidence": 0.894
+        },
+        {
+          "text": "ЛИ",
+          "confidence": 0.9305
+        },
+        {
+          "text": ".",
+          "confidence": 0.9619
+        },
+        {
+          "text": "қ",
+          "confidence": 0.7945
+        },
+        {
+          "text": "!",
+          "confidence": 0.4082
+        },
+        {
+          "text": "|",
+          "confidence": 0.4275
+        },
+        {
+          "text": ")",
+          "confidence": 0.4379
+        },
+        {
+          "text": "Т",
+          "confidence": 0.7284
+        },
+        {
+          "text": "І",
+          "confidence": 0.575
+        },
+        {
+          "text": "І",
+          "confidence": 0.7172
+        },
+        {
+          "text": "|",
+          "confidence": 0.6
+        },
+        {
+          "text": "|",
+          "confidence": 0.446
+        },
+        {
+          "text": "о",
+          "confidence": 0.0
+        },
+        {
+          "text": "@о",
+          "confidence": 0.285
+        },
+        {
+          "text": "а",
+          "confidence": 0.0
+        },
+        {
+          "text": "=",
+          "confidence": 0.6105
+        },
+        {
+          "text": "|",
+          "confidence": 0.5262
+        },
+        {
+          "text": "|",
+          "confidence": 0.8743
+        },
+        {
+          "text": "р",
+          "confidence": 0.8556
+        },
+        {
+          "text": "|",
+          "confidence": 0.7934
+        },
+        {
+          "text": "'",
+          "confidence": 0.6194
+        },
+        {
+          "text": "1",
+          "confidence": 0.6583
+        },
+        {
+          "text": "/",
+          "confidence": 0.4805
+        },
+        {
+          "text": ".",
+          "confidence": 0.5538
+        },
+        {
+          "text": "@",
+          "confidence": 0.6861
+        },
+        {
+          "text": "І",
+          "confidence": 0.6833
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2111
+        },
+        {
+          "text": "|",
+          "confidence": 0.5623
+        },
+        {
+          "text": "|",
+          "confidence": 0.5029
+        },
+        {
+          "text": ":",
+          "confidence": 0.553
+        },
+        {
+          "text": "|",
+          "confidence": 0.828
+        },
+        {
+          "text": "В",
+          "confidence": 0.6324
+        },
+        {
+          "text": "|",
+          "confidence": 0.7774
+        },
+        {
+          "text": "i",
+          "confidence": 0.5711
+        },
+        {
+          "text": "‘",
+          "confidence": 0.3163
+        },
+        {
+          "text": "Т",
+          "confidence": 0.666
+        },
+        {
+          "text": "«д",
+          "confidence": 0.2869
+        },
+        {
+          "text": "|",
+          "confidence": 0.9194
+        },
+        {
+          "text": "|",
+          "confidence": 0.8301
+        },
+        {
+          "text": "\"г‘и",
+          "confidence": 0.6022
+        },
+        {
+          "text": "|",
+          "confidence": 0.8533
+        },
+        {
+          "text": "!",
+          "confidence": 0.5823
+        },
+        {
+          "text": "й",
+          "confidence": 0.767
+        },
+        {
+          "text": "_›",
+          "confidence": 0.2247
+        },
+        {
+          "text": "Р",
+          "confidence": 0.7248
+        },
+        {
+          "text": "\\\\",
+          "confidence": 0.4722
+        },
+        {
+          "text": "І",
+          "confidence": 0.7492
+        },
+        {
+          "text": "|",
+          "confidence": 0.9185
+        },
+        {
+          "text": "%",
+          "confidence": 0.8647
+        },
+        {
+          "text": "!»",
+          "confidence": 0.1713
+        },
+        {
+          "text": "|",
+          "confidence": 0.8424
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2628
+        },
+        {
+          "text": "H",
+          "confidence": 0.5756
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4132
+        },
+        {
+          "text": "|",
+          "confidence": 0.9126
+        },
+        {
+          "text": ")",
+          "confidence": 0.6333
+        },
+        {
+          "text": "(",
+          "confidence": 0.8303
+        },
+        {
+          "text": "21",
+          "confidence": 0.6147
+        },
+        {
+          "text": "--",
+          "confidence": 0.059
+        },
+        {
+          "text": "Я",
+          "confidence": 0.4403
+        },
+        {
+          "text": "|",
+          "confidence": 0.9046
+        },
+        {
+          "text": ":",
+          "confidence": 0.6495
+        },
+        {
+          "text": "\"1",
+          "confidence": 0.1919
+        },
+        {
+          "text": "-",
+          "confidence": 0.6774
+        },
+        {
+          "text": "|“",
+          "confidence": 0.3491
+        },
+        {
+          "text": "|",
+          "confidence": 0.8234
+        },
+        {
+          "text": "{",
+          "confidence": 0.8555
+        },
+        {
+          "text": "|",
+          "confidence": 0.708
+        },
+        {
+          "text": "21",
+          "confidence": 0.8591
+        },
+        {
+          "text": "1",
+          "confidence": 0.9087
+        },
+        {
+          "text": "|",
+          "confidence": 0.9162
+        },
+        {
+          "text": "|",
+          "confidence": 0.7415
+        },
+        {
+          "text": "4",
+          "confidence": 0.7386
+        },
+        {
+          "text": "‘",
+          "confidence": 0.2055
+        },
+        {
+          "text": ".",
+          "confidence": 0.6783
+        },
+        {
+          "text": "|",
+          "confidence": 0.8764
+        },
+        {
+          "text": ";",
+          "confidence": 0.3992
+        },
+        {
+          "text": "|",
+          "confidence": 0.9105
+        },
+        {
+          "text": "|",
+          "confidence": 0.8507
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5172
+        },
+        {
+          "text": "“Ч,",
+          "confidence": 0.1571
+        },
+        {
+          "text": "|",
+          "confidence": 0.8192
+        },
+        {
+          "text": "|",
+          "confidence": 0.8805
+        },
+        {
+          "text": "қ",
+          "confidence": 0.8309
+        },
+        {
+          "text": "|",
+          "confidence": 0.5264
+        },
+        {
+          "text": "|",
+          "confidence": 0.6848
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4539
+        },
+        {
+          "text": "il",
+          "confidence": 0.5736
+        },
+        {
+          "text": "|",
+          "confidence": 0.6021
+        },
+        {
+          "text": "!.",
+          "confidence": 0.3135
+        },
+        {
+          "text": "\"",
+          "confidence": 0.9156
+        },
+        {
+          "text": "1",
+          "confidence": 0.9174
+        },
+        {
+          "text": "|",
+          "confidence": 0.8555
+        },
+        {
+          "text": "|",
+          "confidence": 0.8892
+        },
+        {
+          "text": "|",
+          "confidence": 0.5222
+        },
+        {
+          "text": "\\",
+          "confidence": 0.6031
+        },
+        {
+          "text": "1",
+          "confidence": 0.8346
+        },
+        {
+          "text": "|",
+          "confidence": 0.9251
+        },
+        {
+          "text": "`",
+          "confidence": 0.7911
+        },
+        {
+          "text": "‘Ё",
+          "confidence": 0.5716
+        },
+        {
+          "text": "11",
+          "confidence": 0.8706
+        },
+        {
+          "text": "|",
+          "confidence": 0.9684
+        },
+        {
+          "text": "-",
+          "confidence": 0.2802
+        },
+        {
+          "text": "\"",
+          "confidence": 0.2598
+        },
+        {
+          "text": "І",
+          "confidence": 0.8095
+        },
+        {
+          "text": "1‘",
+          "confidence": 0.3148
+        },
+        {
+          "text": "й",
+          "confidence": 0.7645
+        },
+        {
+          "text": "\\:н‚",
+          "confidence": 0.2937
+        },
+        {
+          "text": "i",
+          "confidence": 0.5317
+        },
+        {
+          "text": "”",
+          "confidence": 0.6423
+        },
+        {
+          "text": "|",
+          "confidence": 0.8134
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4719
+        },
+        {
+          "text": "“",
+          "confidence": 0.6101
+        },
+        {
+          "text": "‘",
+          "confidence": 0.839
+        },
+        {
+          "text": ")",
+          "confidence": 0.7021
+        },
+        {
+          "text": "Е",
+          "confidence": 0.1197
+        },
+        {
+          "text": "|",
+          "confidence": 0.9474
+        },
+        {
+          "text": ".",
+          "confidence": 0.2442
+        },
+        {
+          "text": "…\\‚",
+          "confidence": 0.51
+        },
+        {
+          "text": "|",
+          "confidence": 0.9678
+        },
+        {
+          "text": "С:\"",
+          "confidence": 0.3107
+        },
+        {
+          "text": "ll",
+          "confidence": 0.7763
+        },
+        {
+          "text": "Ә",
+          "confidence": 0.7283
+        },
+        {
+          "text": "‘",
+          "confidence": 0.4723
+        },
+        {
+          "text": "М",
+          "confidence": 0.4082
+        },
+        {
+          "text": "|",
+          "confidence": 0.9115
+        },
+        {
+          "text": "|",
+          "confidence": 0.9066
+        },
+        {
+          "text": ":",
+          "confidence": 0.6555
+        },
+        {
+          "text": "1",
+          "confidence": 0.8476
+        },
+        {
+          "text": "PIRAMIDA",
+          "confidence": 0.9281
+        },
+        {
+          "text": "‚",
+          "confidence": 0.3027
+        },
+        {
+          "text": "І",
+          "confidence": 0.6995
+        },
+        {
+          "text": "11",
+          "confidence": 0.4618
+        },
+        {
+          "text": "1",
+          "confidence": 0.5324
+        },
+        {
+          "text": "Н",
+          "confidence": 0.6944
+        },
+        {
+          "text": "|",
+          "confidence": 0.7704
+        },
+        {
+          "text": "і",
+          "confidence": 0.6105
+        },
+        {
+          "text": "/",
+          "confidence": 0.4418
+        },
+        {
+          "text": "еке",
+          "confidence": 0.2971
+        },
+        {
+          "text": "*`„",
+          "confidence": 0.3141
+        },
+        {
+          "text": "І",
+          "confidence": 0.6366
+        },
+        {
+          "text": "‘",
+          "confidence": 0.3574
+        },
+        {
+          "text": ":",
+          "confidence": 0.832
+        },
+        {
+          "text": "|",
+          "confidence": 0.9556
+        },
+        {
+          "text": "u‘",
+          "confidence": 0.3621
+        },
+        {
+          "text": "Же",
+          "confidence": 0.326
+        },
+        {
+          "text": "”",
+          "confidence": 0.7461
+        },
+        {
+          "text": "і",
+          "confidence": 0.38
+        },
+        {
+          "text": "4",
+          "confidence": 0.5429
+        },
+        {
+          "text": "‘",
+          "confidence": 0.5519
+        },
+        {
+          "text": "\\",
+          "confidence": 0.5619
+        },
+        {
+          "text": "І",
+          "confidence": 0.7325
+        },
+        {
+          "text": "|",
+          "confidence": 0.9324
+        },
+        {
+          "text": "|",
+          "confidence": 0.9283
+        },
+        {
+          "text": "L",
+          "confidence": 0.8079
+        },
+        {
+          "text": ".‘",
+          "confidence": 0.4916
+        },
+        {
+          "text": "\\‘",
+          "confidence": 0.5206
+        },
+        {
+          "text": "2020",
+          "confidence": 0.4959
+        },
+        {
+          "text": "а",
+          "confidence": 0.1731
+        },
+        {
+          "text": "ткккке",
+          "confidence": 0.0
+        },
+        {
+          "text": "ооа",
+          "confidence": 0.0
+        },
+        {
+          "text": "“У",
+          "confidence": 0.6763
+        },
+        {
+          "text": ".",
+          "confidence": 0.6471
+        },
+        {
+          "text": "\\",
+          "confidence": 0.7511
+        },
+        {
+          "text": "тті",
+          "confidence": 0.2737
+        },
+        {
+          "text": "1ОЙ",
+          "confidence": 0.0
+        },
+        {
+          "text": "В",
+          "confidence": 0.0
+        },
+        {
+          "text": "\"",
+          "confidence": 0.3553
+        },
+        {
+          "text": "'t:,*i::‘u",
+          "confidence": 0.4387
+        },
+        {
+          "text": ".'._“",
+          "confidence": 0.4771
+        },
+        {
+          "text": ".!:(",
+          "confidence": 0.5053
+        },
+        {
+          "text": "45",
+          "confidence": 0.0
+        },
+        {
+          "text": "'",
+          "confidence": 0.8237
+        },
+        {
+          "text": "2",
+          "confidence": 0.8757
+        }
+      ],
+      "skipped": false
+    },
+    {
+      "frame": "frame_000023_44.00.jpg",
+      "timestamp": 44.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000022_42.00.jpg"
+    },
+    {
+      "frame": "frame_000024_46.00.jpg",
+      "timestamp": 46.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000022_42.00.jpg"
+    },
+    {
+      "frame": "frame_000025_48.00.jpg",
+      "timestamp": 48.0,
+      "text": "",
+      "items": [],
+      "skipped": true,
+      "duplicate_of": "frame_000022_42.00.jpg"
+    }
+  ],
+  "full_text": "STOP | 'а PIRAMIDA . ‚ МОШЕННИКОВ\nНЮРИЙ ЛИ % “. 11111 ‘ | ' | іі\\ | | “\nІ і | в о : “‘ | Зцүч 1;: | i ! | ; Ф | ) o | ‘ | I | | | Ш І ? | | | & І j ( > 1 оВ : Т . ) ) g \" і І | | : < : Sy i “ % ы І | | ТІ . ) | o | ! 1 ’ к I} | ` ‹ @ І 3 ] ) 1 - ; Ш - 1 J - Т 2 » _ - f `›. — — 3 - ч й | 5 і\" < 2 3 р ` 4 4 - | 1 д* ? \" ь /—\\д „4 —О' Т А“””. „У : 9 ” » ой и ы . --- > \" ‚ \" ? , | ата ¢ | “‘ ГУ . Е ” __\\___:…г _—:— — - ф 1 ) \" ; 1 1 11 13‹3 І _^ | ' „ „ 4 | \\` - -” і ,‘:I:, я PO e аст й - — оа T e e T e i '\\ﬁ\"f ) “ч e e S, В ' ол В оЕа \"\\?ч;“__ it bl а 5 0 8 | 1 | = ” | 1\nӨ ЕШЕЕИИГ!!!!!/ 8 $ТОР_РИВАМЮОА.К7 PIRAMIDA . !! / | ! | \"‘ N » : т 11 І - ж 1 2 1 1 . 1 | _ ГІТ ‚ ІІ І І J “‘ | | |\n— “ ® , 1 ЕТ _ | 1 = 2БапКіге 5 7 | і Опасные сериалы. Мошенники начали красть данные посмотревших «Слово пацана» | . @ Дата публикации: 24.12.2023 13:42 | ! | ‘ | | | \\ \" | i 1 1 8 | Обновлено: 24.12.2023 14:38 2 1522 | | ‘f l, Й | Bpems прочтения: 2 минуты ` С 1 ноября мошенники создали 398 поддельных доменов для просмотра сериала «Слово пацана». Сайты используются для кражи персональных данных и незаметного оформления платных подписок, говорится B / пресс-релизе BI.ZONE Вгапа Protection (есть B распоряжении Банки.ру). B частности, злоумышленников интересуют Ф. И. О. пользователей, номера телефонов и банковская информация.\n\"\" ЮРИЙ Л/ (ф кЕ | »І ( 3 В .. } w‘ % 1 3 . ster R PIRAMIDA ГИІТТИ -\nІШШШШІШ Ш - // ЮРИЙ Л/ .ъ ” ! | | \"\\ ! | J | | PIRAMIDA ) ' ‘_ | 1‘ Д | ' Іп | 1 ( ТЕ і | Г Т ! : |\nҰұҰ?! ! Смотрите лучшее видео по подписке | Эксклюзивный контент На любом устройстве 11 Без рекламы 1 1 | Безлимитный доступ i1l Попробовать за 12 руб. 1! | ЕІЕЛІ і | | | —-Ё%\\ _ g /\\l | 111} J | AKIIBK! .\n| “_ L М i ' Ь & . B В ‘ ! 2 | L ! Й ы Г. % 1 | ! ! 1 ! й ° B \" % i і Г ® ]„н}\" | н…і'\\ \" | І i “‘7 П ‘„‘Г \\ , | | %Ч вВ \" Е | ,! A - IDA KZ | | \\‘,,qt‘ „…к‚ Е ) І | | Ш Ш . ” | | рг ш ь “. Т | 1 ‘1 х; h Т ! Ш | \\ ‘ і \\# Н | ‘ 1 І | ы | ‘ “i, І | [ | 1 ч 1 L i‘ 7 1 “ ‘ ‘\\‘ i ! 1 | ! ¢ ) | - 1 ) g .‘ : | , в R B | 1 \" А | І \"*“ ‘1 ‘ қ 5 i `‚ [ | Н | 4 ! | i \\ ' 1 | | | ) 7 Е | ] | у 2 l ! | т i1 | ) ! i ' % - і » І i‘ і | ‘7|| 1 J | | | ‘| _ ' тт 1 - . @ Ш І І юЕа | , , ? ч „4 в 8 1 Е B 2 3 1 - ( | B8 H ‘ 1 г | І i ; i ‘ В \\ ' і г ЕЗН 0 | | ' 11 ‘Д 7 і | | П ‘ ‘ | | | ') @ l | 1 | | | ‘ [‘ il / ‘ l | N І Щ 1 11 т ж 17 | Ё' 111 | І ! 1‘\\ ) 3 | › @ 1 | 1 [l ) | | ! 2 @ т ] % і , | 2 B 1 | ҮШ 1 ] . “ В ) | =l | 11 ] ; Ш @ | ' ` | J \" \" ' ь 4 Е 1 ’ | Т ` q 1 Е \" М ) . Р ?! ; 2 ‘ lém х ¥ : ‘ | | ’I | | “ f ТЕ | | Г. | | \\ ! ‘ | ) ; \\ Ш i ' | | | ‘ — ИІ 11 ( і . 1 Bl ол 11 ! - \"‘ т | | \\ H І \\ Ц ‘ 1ш 1 ь Е х“ \" Е 17 ы ” I‘ ‘ | Н | : Й 1' | ? Ш ; l І | 11111 | - ! м Il Jz‘ Е ‘\\ ‘ :І JH ‘ | р … Е Ч 1 ғ й ! ‘2° 1 1 [ | | 1 ! . І ІМЕ І 1 ) ж Е | J | 1 | І пп 3 ’ ‘ ‘ | \\‘ | : Ч | | \\ 48 - | ! п y І % | g | І 1 ЕЫ ™ /; к | 1 | „” i ,:W ЭЗ.. -’ R - & | i | J | ‘ < ‘ _і@\"\\_‚.%‚ % , — | ‘ | | < - т. ; ; \\Ё ” 3 5 7 ‘I‘ r\\ﬂ | o - т …“\"\"'* А - -- - , | | ) \\\\ «! 4 ж Ғ у ш ‘,*„!…:‚М Ё'Ё\\УГ:Г` ‚И‘›я_ “ Li“ ;.;' / .…)Ёа | Ч\nЮРИИ ЛИ STOP_PIRAMIDA KZ * РАҮЗЕІ.ЕСТІФ | | Номер карты | VISA Покупка B videohd.online oool (ө) Отправить квитанцию на Е-тай Е-тай | | “3 : | |\n“. ЕТ!!! !!!. PIRAMIDA т І\nЮРИЙ ЛИ STOP_PIRAMIDA.KZ ) І I пА | Ш ‘L 1 e\".““r L‘ ' ];1 WIXL‘J \\W' , К ‘ Ёа_‚\\ ; ; | ( \\Ц' | | | / [ ч ' ' Ь | і \\ ’ І ‘\\ Е | | І | ‘ﬁ‘ % ! т й к | П 21 Т | | i ; 4 - 4 J;- 1 ‘ ¢ N | | | \\ ‘ ; , | ) } \\‘ ! . v ‘i‘ | | ' ч : “ \\ ) | \\ \" 'i\\ | І Р | Ж ‘ E ‘W ; | І 3 › 1 ‘ | | e % ‚ 4 : 1 | | | | | ! э ‘ % “1 : | | ) ! | р 1 w | | | ь i | к 1! ! \\ ! , | | оо -, 4 | . %Ч i | ‘ і і 1 [ J м ) ‘ ‘ Г | | ‘ ‘J \\ i 111 111111 П “--- I ‘\\ \\ ) : . | | ” * | І ‚ ‘ ‹ в і | | Ы | | в ІТІ ' | 1 Терация , ы | | і i й | ) - | | ' | 1 4 | | ‘ | | ' | “ | | | Т Г | : | Г | ххх _ ч В T кеке кенденене каас e = \"’;Qw ; \"' ’-’— 13 | ] ы \\ ‘”\\\"-‘ e : да “ ш 4 екеф ` ‘- Ж. 7 oy e h\"..“ , e .Ч“т х e R BT IS0 G сеск А e (PR ва А Ll MR аа а T 3 В, | | ool а х“”:%ы?т R З ~ І | By . % Ұ Ty * | A St шае ЗЬ оао а A <5. і 1 1 Т | \\_r “”. :1 Ёщ дг | “. “Ү | | ив “ hL ШШе - \\ ъ Е = 5 =\n- І | | п“і % 1 1 | il ! І | І т 2 Е - | ! Щ] “Н | — т ‚° \\ | р !1 1І !1 11 Юа “ %“ТІ | :‘#LA\"\" | ‘ - “. І | , І | - | Г'т : | ‘\\ | і\\ Д қ 1 Р % I ! 7\\\\\\5 U1 | % | ] T‘ 1 Ж 1 1 | | т й 1 | і 4 - е “ ‘ . m … ‘л | L' 1 1 ‘ Ү | ! ! | L!' _’ | ;‘ ‘ [‘ і}\\ Т { 4 - | 2111 ИЕ І 1 | Г І 1 | || ) | е] i \\ | Н… | ‘I‘ \\ | | ‘ Ч : v 1 Ё B І В - ) ’ . ! i | щ Е 1 1 - ‘ ! | | , H | ;;: Г_Т | : | ) N | ‘\\ В , ! І | ‘ | ЛН f г”-, :Jwbu ` ‘ ‚ @ | ‘ | [ ъ\\ ТІ | | | | \" | % ‘ І : \\ PIRAMIDA 111 I 4 | 'П\\ Ъ_ | С1 Ш | Ш ! / ' -- 1 вЗ ШЕ & і * . . . Ч\"' i | 1 ‘ Г | “( 1 к ) Ш 1 | ‹ 1 ‘ ST . 4 в | Г = | Ш ПЕ . ; - ь --” йоск ||”||‘ Й ‘3 \\‘ '\\ ' і І і \" ' . i 1 ЕГПГН RN | 1Ы Щ ›Ъ | \\u| і [ ! n“ Н “ | | ’ Bl - | ШЕ ' AR з iR R Ш ГІІ П | | | Ё Й !»!Ы | \" | \\ ‘\\‘ | - [ | ! 1 Ч | | } | “ LlH Е ‘ }‘ ] | | !І “ ; | H i | ) | ’:‘ 1 1 1 | ' “ | П| Т n} | ‘ Е 5 < ‘ “uu {3 | I ‘ | \\‘ -е ЖТІР!!! ‘ ) і к1 к-с ‘*ﬁT ﬁi!il&J я ;Ё_ а рн оо B ОЧО | П ; ! ! |\nЮРИЙ ЛИ . қ ! | ) Т І І | | о @о а = | | р | ' 1 / . @ І ‘ | | : | В | i ‘ Т «д | | \"г‘и | ! й _› Р \\\\ І | % !» | ‘ H ‘ | ) ( 21 -- Я | : \"1 - |“ | { | 21 1 | | 4 ‘ . | ; | | ‘ “Ч, | | қ | | ‘ il | !. \" 1 | | | \\ 1 | ` ‘Ё 11 | - \" І 1‘ й \\:н‚ i ” | ‘ “ ‘ ) Е | . …\\‚ | С:\" ll Ә ‘ М | | : 1 PIRAMIDA ‚ І 11 1 Н | і / еке *`„ І ‘ : | u‘ Же ” і 4 ‘ \\ І | | L .‘ \\‘ 2020 а ткккке ооа “У . \\ тті 1ОЙ В \" 't:,*i::‘u .'._“ .!:( 45 ' 2",
+  "text_segments": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "STOP | 'а PIRAMIDA . ‚ МОШЕННИКОВ",
+      "confidence": 0.8155,
+      "source_frames": [
+        "frame_000001_0.00.jpg"
+      ]
+    },
+    {
+      "start": 2.0,
+      "end": 2.0,
+      "text": "НЮРИЙ ЛИ % “. 11111 ‘ | ' | іі\\ | | “",
+      "confidence": 0.6714,
+      "source_frames": [
+        "frame_000002_2.00.jpg"
+      ]
+    },
+    {
+      "start": 4.0,
+      "end": 4.0,
+      "text": "І і | в о : “‘ | Зцүч 1;: | i ! | ; Ф | ) o | ‘ | I | | | Ш І ? | | | & І j ( > 1 оВ : Т . ) ) g \" і І | | : < : Sy i “ % ы І | | ТІ . ) | o | ! 1 ’ к I} | ` ‹ @ І 3 ] ) 1 - ; Ш - 1 J - Т 2 » _ - f `›. — — 3 - ч й | 5 і\" < 2 3 р ` 4 4 - | 1 д* ? \" ь /—\\д „4 —О' Т А“””. „У : 9 ” » ой и ы . --- > \" ‚ \" ? , | ата ¢ | “‘ ГУ . Е ” __\\___:…г _—:— — - ф 1 ) \" ; 1 1 11 13‹3 І _^ | ' „ „ 4 | \\` - -” і ,‘:I:, я PO e аст й - — оа T e e T e i '\\ﬁ\"f ) “ч e e S, В ' ол В оЕа \"\\?ч;“__ it bl а 5 0 8 | 1 | = ” | 1",
+      "confidence": 0.6025,
+      "source_frames": [
+        "frame_000003_4.00.jpg"
+      ]
+    },
+    {
+      "start": 6.0,
+      "end": 6.0,
+      "text": "Ө ЕШЕЕИИГ!!!!!/ 8 $ТОР_РИВАМЮОА.К7 PIRAMIDA . !! / | ! | \"‘ N » : т 11 І - ж 1 2 1 1 . 1 | _ ГІТ ‚ ІІ І І J “‘ | | |",
+      "confidence": 0.6059,
+      "source_frames": [
+        "frame_000004_6.00.jpg"
+      ]
+    },
+    {
+      "start": 8.0,
+      "end": 14.0,
+      "text": "— “ ® , 1 ЕТ _ | 1 = 2БапКіге 5 7 | і Опасные сериалы. Мошенники начали красть данные посмотревших «Слово пацана» | . @ Дата публикации: 24.12.2023 13:42 | ! | ‘ | | | \\ \" | i 1 1 8 | Обновлено: 24.12.2023 14:38 2 1522 | | ‘f l, Й | Bpems прочтения: 2 минуты ` С 1 ноября мошенники создали 398 поддельных доменов для просмотра сериала «Слово пацана». Сайты используются для кражи персональных данных и незаметного оформления платных подписок, говорится B / пресс-релизе BI.ZONE Вгапа Protection (есть B распоряжении Банки.ру). B частности, злоумышленников интересуют Ф. И. О. пользователей, номера телефонов и банковская информация.",
+      "confidence": 0.7951,
+      "source_frames": [
+        "frame_000005_8.00.jpg",
+        "frame_000006_10.00.jpg",
+        "frame_000007_12.00.jpg",
+        "frame_000008_14.00.jpg"
+      ]
+    },
+    {
+      "start": 16.0,
+      "end": 16.0,
+      "text": "\"\" ЮРИЙ Л/ (ф кЕ | »І ( 3 В .. } w‘ % 1 3 . ster R PIRAMIDA ГИІТТИ -",
+      "confidence": 0.5705,
+      "source_frames": [
+        "frame_000009_16.00.jpg"
+      ]
+    },
+    {
+      "start": 18.0,
+      "end": 18.0,
+      "text": "ІШШШШІШ Ш - // ЮРИЙ Л/ .ъ ” ! | | \"\\ ! | J | | PIRAMIDA ) ' ‘_ | 1‘ Д | ' Іп | 1 ( ТЕ і | Г Т ! : |",
+      "confidence": 0.6159,
+      "source_frames": [
+        "frame_000010_18.00.jpg"
+      ]
+    },
+    {
+      "start": 20.0,
+      "end": 20.0,
+      "text": "ҰұҰ?! ! Смотрите лучшее видео по подписке | Эксклюзивный контент На любом устройстве 11 Без рекламы 1 1 | Безлимитный доступ i1l Попробовать за 12 руб. 1! | ЕІЕЛІ і | | | —-Ё%\\ _ g /\\l | 111} J | AKIIBK! .",
+      "confidence": 0.7493,
+      "source_frames": [
+        "frame_000011_20.00.jpg"
+      ]
+    },
+    {
+      "start": 22.0,
+      "end": 22.0,
+      "text": "| “_ L М i ' Ь & . B В ‘ ! 2 | L ! Й ы Г. % 1 | ! ! 1 ! й ° B \" % i і Г ® ]„н}\" | н…і'\\ \" | І i “‘7 П ‘„‘Г \\ , | | %Ч вВ \" Е | ,! A - IDA KZ | | \\‘,,qt‘ „…к‚ Е ) І | | Ш Ш . ” | | рг ш ь “. Т | 1 ‘1 х; h Т ! Ш | \\ ‘ і \\# Н | ‘ 1 І | ы | ‘ “i, І | [ | 1 ч 1 L i‘ 7 1 “ ‘ ‘\\‘ i ! 1 | ! ¢ ) | - 1 ) g .‘ : | , в R B | 1 \" А | І \"*“ ‘1 ‘ қ 5 i `‚ [ | Н | 4 ! | i \\ ' 1 | | | ) 7 Е | ] | у 2 l ! | т i1 | ) ! i ' % - і » І i‘ і | ‘7|| 1 J | | | ‘| _ ' тт 1 - . @ Ш І І юЕа | , , ? ч „4 в 8 1 Е B 2 3 1 - ( | B8 H ‘ 1 г | І i ; i ‘ В \\ ' і г ЕЗН 0 | | ' 11 ‘Д 7 і | | П ‘ ‘ | | | ') @ l | 1 | | | ‘ [‘ il / ‘ l | N І Щ 1 11 т ж 17 | Ё' 111 | І ! 1‘\\ ) 3 | › @ 1 | 1 [l ) | | ! 2 @ т ] % і , | 2 B 1 | ҮШ 1 ] . “ В ) | =l | 11 ] ; Ш @ | ' ` | J \" \" ' ь 4 Е 1 ’ | Т ` q 1 Е \" М ) . Р ?! ; 2 ‘ lém х ¥ : ‘ | | ’I | | “ f ТЕ | | Г. | | \\ ! ‘ | ) ; \\ Ш i ' | | | ‘ — ИІ 11 ( і . 1 Bl ол 11 ! - \"‘ т | | \\ H І \\ Ц ‘ 1ш 1 ь Е х“ \" Е 17 ы ” I‘ ‘ | Н | : Й 1' | ? Ш ; l І | 11111 | - ! м Il Jz‘ Е ‘\\ ‘ :І JH ‘ | р … Е Ч 1 ғ й ! ‘2° 1 1 [ | | 1 ! . І ІМЕ І 1 ) ж Е | J | 1 | І пп 3 ’ ‘ ‘ | \\‘ | : Ч | | \\ 48 - | ! п y І % | g | І 1 ЕЫ ™ /; к | 1 | „” i ,:W ЭЗ.. -’ R - & | i | J | ‘ < ‘ _і@\"\\_‚.%‚ % , — | ‘ | | < - т. ; ; \\Ё ” 3 5 7 ‘I‘ r\\ﬂ | o - т …“\"\"'* А - -- - , | | ) \\\\ «! 4 ж Ғ у ш ‘,*„!…:‚М Ё'Ё\\УГ:Г` ‚И‘›я_ “ Li“ ;.;' / .…)Ёа | Ч",
+      "confidence": 0.6235,
+      "source_frames": [
+        "frame_000012_22.00.jpg"
+      ]
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "ЮРИИ ЛИ STOP_PIRAMIDA KZ * РАҮЗЕІ.ЕСТІФ | | Номер карты | VISA Покупка B videohd.online oool (ө) Отправить квитанцию на Е-тай Е-тай | | “3 : | |",
+      "confidence": 0.7624,
+      "source_frames": [
+        "frame_000013_24.00.jpg",
+        "frame_000014_26.00.jpg"
+      ]
+    },
+    {
+      "start": 28.0,
+      "end": 28.0,
+      "text": "“. ЕТ!!! !!!. PIRAMIDA т І",
+      "confidence": 0.5524,
+      "source_frames": [
+        "frame_000015_28.00.jpg"
+      ]
+    },
+    {
+      "start": 30.0,
+      "end": 30.0,
+      "text": "ЮРИЙ ЛИ STOP_PIRAMIDA.KZ ) І I пА | Ш ‘L 1 e\".““r L‘ ' ];1 WIXL‘J \\W' , К ‘ Ёа_‚\\ ; ; | ( \\Ц' | | | / [ ч ' ' Ь | і \\ ’ І ‘\\ Е | | І | ‘ﬁ‘ % ! т й к | П 21 Т | | i ; 4 - 4 J;- 1 ‘ ¢ N | | | \\ ‘ ; , | ) } \\‘ ! . v ‘i‘ | | ' ч : “ \\ ) | \\ \" 'i\\ | І Р | Ж ‘ E ‘W ; | І 3 › 1 ‘ | | e % ‚ 4 : 1 | | | | | ! э ‘ % “1 : | | ) ! | р 1 w | | | ь i | к 1! ! \\ ! , | | оо -, 4 | . %Ч i | ‘ і і 1 [ J м ) ‘ ‘ Г | | ‘ ‘J \\ i 111 111111 П “--- I ‘\\ \\ ) : . | | ” * | І ‚ ‘ ‹ в і | | Ы | | в ІТІ ' | 1 Терация , ы | | і i й | ) - | | ' | 1 4 | | ‘ | | ' | “ | | | Т Г | : | Г | ххх _ ч В T кеке кенденене каас e = \"’;Qw ; \"' ’-’— 13 | ] ы \\ ‘”\\\"-‘ e : да “ ш 4 екеф ` ‘- Ж. 7 oy e h\"..“ , e .Ч“т х e R BT IS0 G сеск А e (PR ва А Ll MR аа а T 3 В, | | ool а х“”:%ы?т R З ~ І | By . % Ұ Ty * | A St шае ЗЬ оао а A <5. і 1 1 Т | \\_r “”. :1 Ёщ дг | “. “Ү | | ив “ hL ШШе - \\ ъ Е = 5 =",
+      "confidence": 0.5792,
+      "source_frames": [
+        "frame_000016_30.00.jpg"
+      ]
+    },
+    {
+      "start": 32.0,
+      "end": 40.0,
+      "text": "- І | | п“і % 1 1 | il ! І | І т 2 Е - | ! Щ] “Н | — т ‚° \\ | р !1 1І !1 11 Юа “ %“ТІ | :‘#LA\"\" | ‘ - “. І | , І | - | Г'т : | ‘\\ | і\\ Д қ 1 Р % I ! 7\\\\\\5 U1 | % | ] T‘ 1 Ж 1 1 | | т й 1 | і 4 - е “ ‘ . m … ‘л | L' 1 1 ‘ Ү | ! ! | L!' _’ | ;‘ ‘ [‘ і}\\ Т { 4 - | 2111 ИЕ І 1 | Г І 1 | || ) | е] i \\ | Н… | ‘I‘ \\ | | ‘ Ч : v 1 Ё B І В - ) ’ . ! i | щ Е 1 1 - ‘ ! | | , H | ;;: Г_Т | : | ) N | ‘\\ В , ! І | ‘ | ЛН f г”-, :Jwbu ` ‘ ‚ @ | ‘ | [ ъ\\ ТІ | | | | \" | % ‘ І : \\ PIRAMIDA 111 I 4 | 'П\\ Ъ_ | С1 Ш | Ш ! / ' -- 1 вЗ ШЕ & і * . . . Ч\"' i | 1 ‘ Г | “( 1 к ) Ш 1 | ‹ 1 ‘ ST . 4 в | Г = | Ш ПЕ . ; - ь --” йоск ||”||‘ Й ‘3 \\‘ '\\ ' і І і \" ' . i 1 ЕГПГН RN | 1Ы Щ ›Ъ | \\u| і [ ! n“ Н “ | | ’ Bl - | ШЕ ' AR з iR R Ш ГІІ П | | | Ё Й !»!Ы | \" | \\ ‘\\‘ | - [ | ! 1 Ч | | } | “ LlH Е ‘ }‘ ] | | !І “ ; | H i | ) | ’:‘ 1 1 1 | ' “ | П| Т n} | ‘ Е 5 < ‘ “uu {3 | I ‘ | \\‘ -е ЖТІР!!! ‘ ) і к1 к-с ‘*ﬁT ﬁi!il&J я ;Ё_ а рн оо B ОЧО | П ; ! ! |",
+      "confidence": 0.5981,
+      "source_frames": [
+        "frame_000017_32.00.jpg",
+        "frame_000018_34.00.jpg",
+        "frame_000019_36.00.jpg",
+        "frame_000020_38.00.jpg",
+        "frame_000021_40.00.jpg"
+      ]
+    },
+    {
+      "start": 42.0,
+      "end": 48.0,
+      "text": "ЮРИЙ ЛИ . қ ! | ) Т І І | | о @о а = | | р | ' 1 / . @ І ‘ | | : | В | i ‘ Т «д | | \"г‘и | ! й _› Р \\\\ І | % !» | ‘ H ‘ | ) ( 21 -- Я | : \"1 - |“ | { | 21 1 | | 4 ‘ . | ; | | ‘ “Ч, | | қ | | ‘ il | !. \" 1 | | | \\ 1 | ` ‘Ё 11 | - \" І 1‘ й \\:н‚ i ” | ‘ “ ‘ ) Е | . …\\‚ | С:\" ll Ә ‘ М | | : 1 PIRAMIDA ‚ І 11 1 Н | і / еке *`„ І ‘ : | u‘ Же ” і 4 ‘ \\ І | | L .‘ \\‘ 2020 а ткккке ооа “У . \\ тті 1ОЙ В \" 't:,*i::‘u .'._“ .!:( 45 ' 2",
+      "confidence": 0.5996,
+      "source_frames": [
+        "frame_000022_42.00.jpg",
+        "frame_000023_44.00.jpg",
+        "frame_000024_46.00.jpg",
+        "frame_000025_48.00.jpg"
+      ]
+    }
+  ]
+}

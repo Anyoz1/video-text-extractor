@@ -1,0 +1,36 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough anti-fraud analysis assistant.
+    *   **Task:** Produce rough anti-fraud summary notes with claims, entities, risks, and timestamped evidence.
+    *   **Input:** JSON data containing video metadata, audio segments, OCR snippets, and pre-extracted entities/risk signals (which are currently empty).
+    *   **Constraints:** Respond in plain text, no JSON. Extract useful claims, entities, risk signals, and timestamped evidence. Do not translate Russian/Kazakh. Do not invent facts. Use only supplied ASR/readable OCR evidence.
+
+2.  **Analyze the Input Data:**
+    *   `video_id`: "1043980681"
+    *   `chunk_id`: 7
+    *   `start`: 54.0, `end`: 70.0 (Video segment time)
+    *   `audio_segments`:
+        *   Segment 1: `start`: 60.14, `end`: 65.14, `text`: "Уважаемый друзья, пожалуйста, не проходите ни по каким ссылкам от неизвестных источников," (Dear friends, please do not go through any links from unknown sources,)
+        *   Segment 2: `start`: 65.14, `end`: 71.14, `text`: "и тогда вы убережете свой персональный информацию и данные в вашей деньги будут сохраненности." (and then you will protect your personal information and data in your money will be preserved.)
+    *   `readable_ocr_snippets`:
+        *   `start`: 54.0, `text`: "STOP_PIRAMIDA.KZ"
+        *   `start`: 68.0, `text`: "STOP_PIRAMIDA.KZ stop_piramida.kz 26 ы 'А -\"1 публикации подписчики ПОДПИСКИ І Ли Юрий 00 ABTOP ЦИФРОВОГО KOHTEHTA 7070 ФРАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ и НЕТОЛЬКО@ K ГОЙ БЕСПЛАТНЫЕ КОНСУЛЬТАЦИИИ ещё T taplink.cc/stoppiramidakz ABTOP 16 х^ х х^ КІЛІШНЕБЕШЕШІ, 33 АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ. ОПРОЕКТЕ (=l а БТӨР оНУ e Й --о AN ey БЕСІРЕДЕЛ М 00 с бе ЫЛс БШЫТАЛТЕЕ р”дспэ.пв“кдд РАСПАКОВКА ү) INVESTGURU WOMAN INVEST ре 7Е/ N Y S"
+    *   `extracted_entities`: Currently empty (phones, urls, telegram, banks, amounts, promo_codes).
+    *   `risk_signals`: Currently empty.
+
+3.  **Identify Claims, Entities, Risks, and Evidence:**
+    *   **Claims:**
+        *   Warning against clicking links from unknown sources.
+        *   Claim that doing so protects personal info and money.
+        *   Context suggests a warning about financial pyramids and scammers (based on OCR text "РАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ").
+    *   **Entities:**
+        *   URL: `STOP_PIRAMIDA.KZ` (appears in OCR and likely the domain).
+        *   URL: `taplink.cc/stoppiramidakz` (appears in OCR).
+        *   Name: "Юрий" (Yuri) - mentioned in OCR ("Ли Юрий").
+        *   Name: "ABTOP" (Author/Owner - likely "АВТОР" or similar, OCR is messy).
+        *   Language: Russian/Kazakh (OCR contains Kazakh characters like "КІЛІШНЕБЕШЕШІ", "АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ").
+    *   **Risks:**
+        *   Phishing/Link Safety: Warning about unknown links.
+        *   Financial Scam: Mention of "ФИНАНСОВЫХ ПИРАМИД" (Financial Pyramids) and "МОШЕННИКОВ" (Scammers).
+        *   Data

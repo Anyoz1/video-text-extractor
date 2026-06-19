@@ -1,0 +1,31 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Input:** JSON-like data containing `video_id`, `chunk_id`, `start`, `end`, `audio_segments` (ASR text), `readable_ocr_snippets` (OCR text), `extracted_entities`, `risk_signals`.
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+
+2.  **Analyze the Input Data:**
+    *   **Time Range:** 34.0s to 50.14s.
+    *   **ASR Text:** "Далее мы рандомно заполняем предоставленным нам поля, и в итоге нам выходит вот такой окно, где необходимо дополнительно заполнить все данные банковской карты,"
+        *   *Correction:* "рандомно" is likely "случайно" or "по очереди" or just "заполняем". "предоставленным нам поля" -> "предоставленным нам полям" (grammar). "выходит вот такой окно" -> "выходит вот такое окно" (grammar).
+        *   *Meaning:* "Next we randomly fill in the fields provided to us, and in the end we get such a window where it is necessary to additionally fill in all the data of the bank card,"
+        *   *Context:* Seems like a tutorial on filling out a form, possibly for a bank card or payment.
+    *   **OCR Text:** Contains a mix of Russian and Kazakh text, likely from a screen capture.
+        *   Snippet 1: "..J услуги и қомпағии же/ СУЛ,4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК ТАРИФЫ. ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки История запросов Адреса доставки Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана Информация о посы TR SRS e AR еее e аа Ы ИО і TOMIDI WY Ь к 0051.К2/5егуіс Полный маршрут пәсолки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность сервисо трек-номера, либо дождитесь прибытия почтового отправления на территорию Казахстана n в"
+        *   *Observation:* This looks like a menu or a status page from a tracking service (likely "Moy Posylki" or similar).
+        *   *Key Entities:*
+            *   Bank names: "МОЙБАНК" (MoyBank).
+            *   Tracking Number: "531849320".
+            *   Service names: "ПОЧТОВЫЕ УСЛУГИ", "ПЛАТЕЖИ", "ИНТЕРНЕТ БАНКИНГ", "Услуги и сервисы Мой посылки".
+            *   Kazakh text: "қомпағии же/ СУЛ" (likely "компания же/СУЛ" or similar, maybe "компания" + "же"?), "пәсолки" (посылки).
+            *   Unclear OCR: "еее e аа Ы ИО і TOMIDI WY Ь к 0051.К2/5егуіс". This looks like garbled text, possibly from a logo or watermark.
+        *   *Relevance to Transcript:* The OCR text seems to be background or a separate screen (tracking info) while the ASR talks about filling a bank card window. The OCR text mentions "531849320" which is a tracking number. The ASR mentions filling a bank card window.
+    *   **Entities:** None extracted in the input JSON (phones, urls, telegram, banks, amounts, promo_codes are empty lists). I need to check if I should extract them or just preserve

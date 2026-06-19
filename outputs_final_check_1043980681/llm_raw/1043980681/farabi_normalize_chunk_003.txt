@@ -1,0 +1,32 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+    *   **Input:** JSON data containing ASR segments (audio text), OCR snippets (text from images/screens), and extracted entities.
+
+2.  **Analyze the Input Data:**
+    *   **ASR Segments:**
+        1.  17.5 - 23.02: "но для его получения необходимо уточнить номер дома и для этого нужно пройти вот по этой ссылке." (But to get it, you need to clarify the house number and for this you need to go through this link.)
+        2.  23.02 - 29.14: "Мы проходим по этой ссылке и якобы Коспочта, нам сообщает трек номер." (We go through this link and supposedly Kospost, it tells us the track number.) -> *Note: "Коспочта" is likely "Коспочта" (Kospost) or a scam name. "Коспочта" is a known scam term in Russian/Kazakh context (often associated with "Kospost" or similar fake tracking services).*
+        3.  29.14 - 38.34: "Мы будем этот трек номер на оригинал сайта Коспочта и данный сайта говорит, что такое трек номер не существует, данный виден и неправильно." (We will check this track number on the original Kospost site and this site says that such a track number does not exist, this is visible and incorrect.) -> *Note: "Мы будем этот трек номер на оригинал сайта Коспочта" seems like a transcription error. Likely "Мы заходим на оригинал сайта Коспочта" (We go to the original Kospost site).*
+    *   **OCR Snippets:**
+        1.  22.0: "STOP_PIRAMIDA.KZ" -> *This is a warning label, likely from a security tool or the user's own note, but in context of the video, it might be a URL shown on screen.*
+        2.  24.0: "о АААа ОСЫТЕГЛТЕМЕЖРКЫЛЫ ЕТЕМІ? ЖӘНЕ БЙ ФҮШИНГ" -> *This looks like garbled Kazakh text, possibly from a scam page or a captcha/verification screen.*
+        3.  26.0: "POST.KZ Қызметтерменсервистер Меніңжіберілімдерім Истор Жеткізу жағдайы Сіздің пакет нөміріңіз: 531849320 Жеткізу туралы хабарлама Жеткізу мекен-жайы анық емес болғандықтан, сіздің пакетіңіз жеткізілмейді Сіздің пакетіңіз біздің жұмыс орталығына оралды Сіздің мекен-жайыңызды жаңартыңыз, біз қайтадан 08.04.2024 жеткіземіз 1 ПОШТА БӘГЕ НӨМІР БРД/" -> *This is a mix of Kazakh and Russian. It looks like a tracking page from a scam site (POST.KZ). It mentions a tracking number 531849320. It says delivery address is unclear, package returned to center, will deliver again on 08.04.2024.*
+        4.  30.0: "STOP_PIRAMIDA" -> *Again, likely a warning label.*
+    *   **Entities:**
+        *   URLs: POST.KZ
+        *   Tracking Number: 531849320
+        *   Date: 08.04.2024
+        *   Bank/Amount/Promo: None extracted.
+
+3.  **Determine Corrections:**
+    *   **ASR Correction

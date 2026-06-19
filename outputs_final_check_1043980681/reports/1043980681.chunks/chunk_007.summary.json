@@ -1,0 +1,24 @@
+{
+  "chunk_id": 7,
+  "start": 54.0,
+  "end": 70.0,
+  "status": "partial_llm_text",
+  "llm_output_mode": "reasoning_discarded_fallback",
+  "short_summary": "Уважаемый друзья, пожалуйста, не проходите ни по каким ссылкам от неизвестных источников, и тогда вы убережете свой персональный информацию и данные в вашей деньги будут сохраненности.\nSTOP_PIRAMIDA.KZ\nSTOP_PIRAMIDA.KZ stop_piramida.kz 26 ы 'А -\"1 публикации подписчики ПОДПИСКИ І Ли Юрий 00 ABTOP ЦИФРОВОГО KOHTEHTA 7070 ФРАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ и НЕТОЛЬКО@ K ГОЙ БЕСПЛАТНЫЕ КОНСУЛЬТАЦИИИ ещё T taplink.cc/stoppiramidakz ABTOP 16 х^ х х^ КІЛІШНЕБЕШЕШІ, 33 АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫ",
+  "detailed_summary": "Уважаемый друзья, пожалуйста, не проходите ни по каким ссылкам от неизвестных источников, и тогда вы убережете свой персональный информацию и данные в вашей деньги будут сохраненности.\nSTOP_PIRAMIDA.KZ\nSTOP_PIRAMIDA.KZ stop_piramida.kz 26 ы 'А -\"1 публикации подписчики ПОДПИСКИ І Ли Юрий 00 ABTOP ЦИФРОВОГО KOHTEHTA 7070 ФРАСПАКОВКА ФИНАНСОВЫХ ПИРАМИД И s МОШЕННИКОВ и НЕТОЛЬКО@ K ГОЙ БЕСПЛАТНЫЕ КОНСУЛЬТАЦИИИ ещё T taplink.cc/stoppiramidakz ABTOP 16 х^ х х^ КІЛІШНЕБЕШЕШІ, 33 АҚПАРАТЫҢЫЗДЫ ЕЛҚТАЙСЫЗ. ОПРОЕКТЕ (=l а БТӨР оНУ e Й --о AN ey БЕСІРЕДЕЛ М 00 с бе ЫЛс БШЫТАЛТЕЕ р”дспэ.пв“кдд РАСПАКОВКА ү) INVESTGURU WOMAN INVEST ре 7Е/ N Y S",
+  "key_claims": [],
+  "entities": {
+    "phones": [],
+    "urls": [],
+    "telegram": [],
+    "banks": [],
+    "amounts": [],
+    "promo_codes": []
+  },
+  "risk_signals": [],
+  "evidence_timeline": [],
+  "warnings": [
+    "Deterministic postprocessing used",
+    "Gemini quota exceeded; deterministic fallback used"
+  ]
+}

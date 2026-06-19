@@ -1,0 +1,38 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Summarize one normalized ASR/OCR timeline chunk for fraud prevention.
+    *   Output Format: Valid JSON only. No thinking, markdown, or explanations.
+    *   Constraints: Use only supplied evidence. Do not invent facts or scam types. Preserve important Russian and Kazakh phrases (though the input is mostly Russian).
+    *   Output Keys: `chunk_id`, `start`, `end`, `short_summary`, `key_claims`, `entities`, `risk_signals`, `evidence_timeline`, `warnings`.
+    *   Input Data: A JSON object containing a `task` description, `chunk` metadata (video_id, chunk_id, start, end), and a `timeline` array with audio/OCR events.
+
+2.  **Analyze the Input Data:**
+    *   `chunk_id`: 0
+    *   `start`: 0.0
+    *   `end`: 13.56
+    *   `timeline`:
+        *   Audio (0.0-4.24): "Сегодня у нас интересная распаковка и распаковывая мы связь между популярным сериалом" (Today we have an interesting unboxing and unboxing we connect between a popular series)
+        *   OCR (0.0-0.0): "МОШЕННИК" (SCAMMER)
+        *   Audio (4.24-9.2): "флого пацанной кровь на свальти и деятельность у машинников. По сообщениям портала банки рун," (flogo patcanny blood on swalty and activity at machinny. According to portal banks run,) -> *Note: This ASR seems garbled/low quality ("флого пацанной" likely refers to "Слово пацана" contextually, "машинников" likely refers to scammers).*
+        *   OCR (8.0-14.0): "Мошенники начали красть данные посмотревших «Слово пацана» i 1 1 8 Обновлено: 24.12.2023 14:38 2 1522 f l, Й Bpems прочтения: 2 минуты С 1 ноября мошенники создали 398 поддельных доменов для просмотра сериала «Слово пацана». Сайты используются для кражи персональных данных и незаметного оформления платных подписок, говорится B пресс-релизе BI.ZONE Вгапа Protection (есть B распоряжении Банки.ру). B частности, злоумышленников интересуют Ф. пользователей, номера телефонов и банковская информация." (Scammers started stealing data of viewers of "Slovo Patcany" ... Updated: 24.12.2023 ... Since Nov 1 scammers created 398 fake domains for watching series "Slovo Patcany". Sites used for stealing personal data and invisible payment subscriptions, said in press release BI.ZONE ... In particular, scammers are interested in F. users, phone numbers and bank information.)
+        *   Audio (9.2-13.56): "на последнее время машинники создали 400 сайтов, где можно посмотреть популярные сериалы," (recently machinny created 400 sites where you can watch popular series,)
+
+3.  **Extract Information for JSON Fields:**
+    *   `chunk_id`: 0
+    *   `start`: 0.0
+    *   `end`: 13.56
+    *   `short_summary`: Needs to capture the core message: Scammers created fake domains/sites for the series "Слово пацана" to steal data.
+    *   `key_claims`:
+        *   Scammers created 398 fake domains (OCR).
+        *   Sites used for stealing personal data and payment subscriptions (OCR).
+        *   Scammers interested in phone numbers and bank info (OCR).
+        *   Recently created 400 sites (Audio).
+    *   `entities`:
+        *   "Слово пацана" (Series name)
+        *   "МОШЕННИК" (OCR text)
+        *   "BI.ZONE" (Source)
+        *   "Банки.ру" (Source)
+        *   "398 поддельных доменов" (398 fake domains)
+        *   "400 сайтов" (400 sites)
+    *  

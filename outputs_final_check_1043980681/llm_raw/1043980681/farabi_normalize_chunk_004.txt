@@ -1,0 +1,31 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Role:** Rough ASR/OCR correction assistant.
+    *   **Input:** JSON-like data containing `video_id`, `chunk_id`, `start`, `end`, `audio_segments` (empty), `readable_ocr_snippets` (text), `extracted_entities` (empty), `risk_signals` (empty).
+    *   **Task:** Produce a useful corrected transcript draft and note uncertain OCR text.
+    *   **Constraints:**
+        *   Respond in plain text.
+        *   Do not worry about JSON.
+        *   Do not translate Russian/Kazakh.
+        *   Preserve URLs, phones, Telegram usernames, amounts, bank names, promo codes.
+        *   Mark uncertain OCR text as uncertain.
+        *   Focus on useful facts and corrected transcript.
+
+2.  **Analyze the Input Data:**
+    *   `start`: 32.0, `end`: 32.0 (This is a single timestamp, likely a screenshot or static image OCR, not audio).
+    *   `readable_ocr_snippets`: Contains a block of text that looks like a screenshot of a website or app interface (likely a tracking page for a courier service).
+    *   `text`: "STOP_PIRAMIDA.KZ 4 ПОЧТОВЫЕ УСЛУГИ ПЛАТЕЖИ МОЙБАНК TAPYIObI ИНВЕСТИЦИИ FULFILLMENT ПАРТНЕРСТВО ИНТЕРНЕТ БАНКИНГ Услуги и сервисы Мой посылки История запросов Адреса доставки Найти посылку 531849320 росз: RF270145546CN Информация о посы Полный маршрут посылки кі S НОО а се а O қ т S ТЕ) hitps//post kz/servic Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность cepauco трек-номера, либо дождитесь прибытия почтового отправления на территорию"
+    *   `extracted_entities`: Empty (needs to be populated based on the text).
+    *   `risk_signals`: Empty.
+
+3.  **Process the OCR Text:**
+    *   The text appears to be a mix of navigation menus, headers, and a specific tracking result.
+    *   **Header/Menu:** "STOP_PIRAMIDA.KZ" (URL), "4 ПОЧТОВЫЕ УСЛУГИ", "ПЛАТЕЖИ", "МОЙБАНК", "TAPYIObI" (likely "ТАПЫ" or "ТРАНСФЕР" or similar, looks like OCR error), "ИНВЕСТИЦИИ", "FULFILLMENT", "ПАРТНЕРСТВО", "ИНТЕРНЕТ БАНКИНГ".
+    *   **Sub-menu:** "Услуги и сервисы", "Мой посылки", "История запросов", "Адреса доставки", "Найти посылку".
+    *   **Tracking Info:** "531849320", "росз: RF270145546CN".
+    *   **Title:** "Информация о посы", "Полный маршрут посылки".
+    *   **URL:** "hitps//post kz/servic" (likely "https://post.kz/service" or similar, OCR error "hitps" -> "https", "kz/servic" -> "post.kz/service").
+    *   **Status Message:** "Полный маршрут посылки Отсутствует информация по данному трек номеру 531849320. Проверьте правильность cepauco трек-номера, либо дождитесь прибытия почтового отправления на территорию".
+    *   **OCR Errors/Uncertainties:**
+        *   "TAPYIObI" -> Likely "ТРАНСФЕРЫ" or "ТРАНСФЕРЫ" or "ТРАНСФЕРЫ" (Wait, looking at context "МОЙБАНК", "ИНВЕСТИЦИИ", "FULFILLMENT", "ПАРТНЕРСТВО", "ИНТЕРНЕТ БАНКИНГ". "TAPYIObI" looks like "ТРАНСФЕРЫ" or "ТРАНСФЕРЫ". Actually, "TAPYIObI" -> "ТРАНСФЕРЫ" is a stretch.
